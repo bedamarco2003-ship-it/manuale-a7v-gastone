@@ -9,7 +9,38 @@
   const CHIAVE_SENZA = "a7v-domande-senza-risposta";
 
   const $ = id => document.getElementById(id);
-  const chat = $("chat"), scorri = $("scorri"), campo = $("domanda"), finestra = $("indice");
+  const chat = $("chat"), scorri = $("scorri"), campo = $("domanda"), finestra = $("indice"), voceBtn = $("voce-btn");
+  let bottoneVoceAttivo = null, fermaAscolto = null;
+
+  function fermaLettura() {
+    window.Voce?.ferma();
+    if (bottoneVoceAttivo) {
+      bottoneVoceAttivo.textContent = "🔊 Ascolta";
+      bottoneVoceAttivo.classList.remove("attivo");
+      bottoneVoceAttivo = null;
+    }
+  }
+
+  function testoDaLeggere(s) {
+    const parti = [s.titolo, s.breve];
+    if (s.impostazioni) parti.push(s.impostazioni.map(([k, v]) => `${k}: ${v}`).join(". "));
+    if (s.passi) parti.push(s.passi.join(" "));
+    if (s.trucco) parti.push("Consiglio: " + s.trucco);
+    return parti.join(". ");
+  }
+
+  function avviaLettura(btn, testo) {
+    if (bottoneVoceAttivo === btn) { fermaLettura(); return; }
+    fermaLettura();
+    bottoneVoceAttivo = btn;
+    btn.textContent = "⏹ Stop";
+    btn.classList.add("attivo");
+    window.Voce.parla(testo, () => {
+      if (bottoneVoceAttivo === btn) fermaLettura();
+    }, () => {
+      if (bottoneVoceAttivo === btn) fermaLettura();
+    });
+  }
 
   // crea un elemento; il testo passa sempre da textContent
   function el(tag, classe, testo) {
@@ -35,9 +66,18 @@
     return box;
   }
 
-  function rispostaScheda(s, altre) {
+  function rispostaScheda(s, altre, autoLeggi) {
     const r = el("article", "msg risposta");
-    r.append(el("h3", "", s.titolo), el("p", "breve", s.breve));
+    const testa = el("div", "testa-risposta");
+    testa.append(el("h3", "", s.titolo));
+    if (window.Voce?.letturaSupportata()) {
+      const btn = el("button", "btn-ascolta", "🔊 Ascolta");
+      btn.type = "button";
+      btn.addEventListener("click", () => avviaLettura(btn, testoDaLeggere(s)));
+      testa.append(btn);
+      if (autoLeggi) setTimeout(() => avviaLettura(btn, testoDaLeggere(s)), 80);
+    }
+    r.append(testa, el("p", "breve", s.breve));
 
     if (s.immagini && s.immagini.length) {
       s.immagini.forEach(item => {
@@ -112,16 +152,19 @@
     try { localStorage.setItem(CHIAVE_SENZA, JSON.stringify(lista.slice(-30))); } catch { /* memoria non disponibile */ }
   }
 
-  function chiedi(domanda) {
+  function chiedi(domanda, autoLeggi) {
+    fermaLettura();
     const { trovato, risultati } = window.Cerca.cerca(indice, domanda);
     const schede = risultati.map(r => r.scheda);
     if (trovato) {
       // propone le alternative solo se quasi altrettanto pertinenti
       const altre = risultati.slice(1).filter(r => r.punti >= risultati[0].punti * 0.6).map(r => r.scheda);
-      mostra(domanda, rispostaScheda(schede[0], altre));
+      mostra(domanda, rispostaScheda(schede[0], altre, autoLeggi));
     } else {
       segna(domanda);
-      mostra(domanda, rispostaNonSo(schede.slice(0, 3)));
+      const r = rispostaNonSo(schede.slice(0, 3));
+      mostra(domanda, r);
+      if (autoLeggi && window.Voce?.letturaSupportata()) window.Voce.parla("Questa non la so ancora, Gastone.");
     }
   }
 
@@ -159,10 +202,40 @@
   $("apri-indice").addEventListener("click", () => { riempiIndice(); finestra.showModal(); finestra.scrollTop = 0; });
   $("chiudi-indice").addEventListener("click", () => finestra.close());
   $("home").addEventListener("click", () => {
+    fermaLettura();
     chat.textContent = "";
     document.body.classList.remove("in-chat");
     scorri.scrollTop = 0;
   });
+
+  if (voceBtn && window.Voce) {
+    const resetAscolto = () => {
+      fermaAscolto = null;
+      voceBtn.classList.remove("in-ascolto");
+      voceBtn.setAttribute("aria-label", "Chiedi a voce");
+      campo.placeholder = "Es. quando uso ISO AUTO?";
+    };
+    voceBtn.addEventListener("click", () => {
+      if (fermaAscolto) { fermaAscolto(); resetAscolto(); return; }
+      fermaLettura();
+      voceBtn.classList.add("in-ascolto");
+      voceBtn.setAttribute("aria-label", "Ferma ascolto");
+      campo.placeholder = "Sto ascoltando…";
+      fermaAscolto = window.Voce.ascolta({
+        onTesto: testo => {
+          resetAscolto();
+          campo.value = "";
+          chiedi(testo, true);
+        },
+        onFine: resetAscolto,
+        onErrore: msg => {
+          resetAscolto();
+          campo.placeholder = msg;
+          setTimeout(() => { campo.placeholder = "Es. quando uso ISO AUTO?"; }, 3500);
+        }
+      });
+    });
+  }
 
   SUGGERITE.forEach(id => $("suggerimenti").append(bottoneScheda(perId.get(id))));
 
