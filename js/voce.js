@@ -162,11 +162,11 @@
         }
       };
       rec.onerror = ev => {
-        const codice = ev?.error || "";
+        const codice = ev?.error || "sconosciuto";
         if (codice === "aborted") { callbacks.onFine?.(); return; }
-        let msg = "Non sono riuscito a sentire la voce. Riprova.";
+        let msg = `Microfono non riuscito (${codice}). Riprova.`;
         if (codice === "not-allowed" || codice === "service-not-allowed") {
-          msg = "Microfono bloccato: consenti il microfono nelle impostazioni del browser.";
+          msg = `Microfono bloccato (${codice}): consenti il microfono nelle impostazioni del browser.`;
         } else if (codice === "network") {
           msg = "Per parlare serve internet attivo (oppure usa il microfono della tastiera).";
         } else if (codice === "no-speech") {

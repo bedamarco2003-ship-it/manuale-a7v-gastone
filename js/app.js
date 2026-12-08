@@ -228,7 +228,6 @@
     voceBtn.addEventListener("click", () => {
       if (fermaAscolto) { fermaAscolto(); resetAscolto(); mostraStato(""); return; }
       fermaLettura();
-      window.Voce.sbloccaAudio();
       voceBtn.classList.add("in-ascolto");
       voceBtn.setAttribute("aria-label", "Ferma ascolto");
       mostraStato("Sto ascoltando, parla pure…");
