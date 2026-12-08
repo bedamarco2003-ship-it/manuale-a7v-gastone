@@ -598,18 +598,41 @@
     {
       id: "pre-acquisizione",
       cat: "Scatto",
-      titolo: "Pre-acquisizione: non perdere l'attimo",
-      chiavi: ["pre acquisizione", "pre capture", "perdo l'attimo", "scatto in ritardo", "arrivo tardi"],
-      breve: "Salva anche le foto di un attimo PRIMA di premere fino in fondo (fino a 1 secondo).",
+      titolo: "Prescatto (Pre-acquisizione): salvare le foto di un attimo prima",
+      chiavi: [
+        "prescatto",
+        "pre scatto",
+        "pre acquisizione",
+        "pre capture",
+        "impost pre acquisiz",
+        "scattare prima di premere",
+        "salvare foto prima dello scatto",
+        "perdo l'attimo",
+        "non perdere l'attimo",
+        "uccello che decolla",
+        "arrivo tardi",
+        "quanti secondi indietro pre scatto",
+        "quanti secondi prima prescatto",
+        "non si attiva pre acquisizione",
+        "prescatto tasto af on"
+      ],
+      breve: "Registra fino a 1 secondo PRIMA che tu prema fino in fondo il pulsante, mentre lo tieni premuto a metà (o premi AF-ON).",
+      impostazioni: [
+        ["Requisiti obbligatori", "Tipo di scatto su Ottur.re elettron. + Modo avanzam. su Scatto Multiplo"],
+        ["Pre-acquisizione", "Attiv."],
+        ["Tempo reg. pre-acq.", "da 0.03 secondi a 1.0 secondo (quanto torna indietro)"],
+        ["Inizio att. pre-acquis.", "Ott. prem. metà, Tasto ass. AF (AF-ON) oppure Validi entrambi"]
+      ],
       passi: [
-        "Metti Tipo di scatto su elettronico e modo avanzamento su Scatto multiplo.",
-        "Attiva la Pre-acquisizione.",
-        "Tieni premuto a metà e aspetta; al momento giusto premi fino in fondo."
+        "Imposta Tipo di scatto su Ottur.re elettron. (MENU → Ripresa → Scatto/Silenz. → Tipo di scatto).",
+        "Metti il modo di avanzamento su Scatto Multiplo (lato sinistro della rotellina).",
+        "Attiva la funzione dal percorso qui sotto e scegli quanti secondi salvare prima (es. 0.5 o 1.0 sec).",
+        "Inquadra tenendo premuto a metà; quando accade l'azione premi fino in fondo e trovi salvato anche l'attimo precedente."
       ],
       dove: "MENU → Ripresa → Modo avanzam. → Impost. pre-acquisiz.",
-      trucco: "Perfetta per uccelli che decollano, tuffi, candeline. Spegnila dopo.",
-      pagine: [281],
-      vedi: ["raffica", "animali"]
+      trucco: "Perfetto per uccelli che decollano, tuffi o candeline. Spegnila quando non ti serve perché consuma più batteria, scalda prima e riempie la scheda in fretta.",
+      pagine: [281, 282],
+      vedi: ["raffica", "silenzioso", "animali"]
     },
     {
       id: "autoscatto",
