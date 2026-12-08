@@ -74,6 +74,21 @@
   }
 
   async function parla(testo, onFine, onErrore) {
+    const pulito = formattaPerVoce(testo);
+    if (typeof window !== "undefined" && typeof window.AndroidVoice?.speak === "function") {
+      window._onAndroidTtsDone = () => {
+        delete window._onAndroidTtsDone;
+        delete window._onAndroidTtsError;
+        onFine?.();
+      };
+      window._onAndroidTtsError = () => {
+        delete window._onAndroidTtsDone;
+        delete window._onAndroidTtsError;
+        onErrore?.();
+      };
+      window.AndroidVoice.speak(pulito);
+      return;
+    }
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
       onErrore?.();
       return;
@@ -81,7 +96,7 @@
     try {
       const synth = window.speechSynthesis;
       synth.cancel();
-      const frase = new SpeechSynthesisUtterance(formattaPerVoce(testo));
+      const frase = new SpeechSynthesisUtterance(pulito);
       frase.lang = "it-IT";
       frase.rate = 0.98;
       frase.pitch = 1.02;
@@ -97,6 +112,11 @@
 
   function ferma() {
     try {
+      if (typeof window !== "undefined" && typeof window.AndroidVoice?.stopSpeaking === "function") {
+        delete window._onAndroidTtsDone;
+        delete window._onAndroidTtsError;
+        window.AndroidVoice.stopSpeaking();
+      }
       if (typeof window !== "undefined" && "speechSynthesis" in window) {
         window.speechSynthesis.cancel();
       }
@@ -215,5 +235,12 @@
     }
   }
 
-  root.Voce = { parla, ferma, sbloccaAudio, ascolta, ascoltoSupportato, letturaSupportata: () => typeof window !== "undefined" && "speechSynthesis" in window };
+  root.Voce = {
+    parla,
+    ferma,
+    sbloccaAudio,
+    ascolta,
+    ascoltoSupportato,
+    letturaSupportata: () => (typeof window !== "undefined" && (typeof window.AndroidVoice?.speak === "function" || "speechSynthesis" in window))
+  };
 })(typeof window !== "undefined" ? window : globalThis);
