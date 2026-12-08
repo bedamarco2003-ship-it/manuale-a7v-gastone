@@ -209,6 +209,16 @@
   });
 
   if (voceBtn && window.Voce) {
+    const statoVoce = $("stato-voce");
+    let timerStato = null;
+    const mostraStato = (testo, errore) => {
+      clearTimeout(timerStato);
+      if (!testo) { statoVoce.hidden = true; statoVoce.textContent = ""; statoVoce.classList.remove("errore"); return; }
+      statoVoce.textContent = testo;
+      statoVoce.classList.toggle("errore", !!errore);
+      statoVoce.hidden = false;
+      if (errore) timerStato = setTimeout(() => mostraStato(""), 5000);
+    };
     const resetAscolto = () => {
       fermaAscolto = null;
       voceBtn.classList.remove("in-ascolto");
@@ -216,22 +226,29 @@
       campo.placeholder = "Es. quando uso ISO AUTO?";
     };
     voceBtn.addEventListener("click", () => {
-      if (fermaAscolto) { fermaAscolto(); resetAscolto(); return; }
+      if (fermaAscolto) { fermaAscolto(); resetAscolto(); mostraStato(""); return; }
       fermaLettura();
+      window.Voce.sbloccaAudio();
       voceBtn.classList.add("in-ascolto");
       voceBtn.setAttribute("aria-label", "Ferma ascolto");
-      campo.placeholder = "Sto ascoltando…";
+      mostraStato("Sto ascoltando, parla pure…");
       fermaAscolto = window.Voce.ascolta({
+        onAvvio: () => mostraStato("Sto ascoltando, parla pure…"),
+        onParziale: testo => { campo.value = testo; },
         onTesto: testo => {
           resetAscolto();
+          mostraStato("");
           campo.value = "";
           chiedi(testo, true);
         },
-        onFine: resetAscolto,
-        onErrore: msg => {
+        onFine: () => {
           resetAscolto();
-          campo.placeholder = msg;
-          setTimeout(() => { campo.placeholder = "Es. quando uso ISO AUTO?"; }, 3500);
+          if (!statoVoce.classList.contains("errore")) mostraStato("");
+        },
+        onErrore: (msg, apriTastiera) => {
+          resetAscolto();
+          mostraStato(msg, true);
+          if (apriTastiera) campo.focus();
         }
       });
     });

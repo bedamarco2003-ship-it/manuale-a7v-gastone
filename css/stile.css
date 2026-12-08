@@ -26,13 +26,23 @@ body {
   position: fixed;
   inset: 0;
   top: calc(52px + env(safe-area-inset-top));
-  background: url("../img/sfondo.svg?v=12") center top / cover no-repeat;
+  background: url("../img/sfondo.svg?v=13") center top / cover no-repeat;
   z-index: -1;
   transition: opacity .4s;
 }
 body.in-chat #sfondo { opacity: .45; }
 
-header, #scorri, #modulo { width: 100%; max-width: 560px; margin-inline: auto; }
+header, #scorri, #stato-voce {
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 6px 16px 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--luce);
+}
+#stato-voce.errore { color: #ff9c8e; }
+#modulo { width: 100%; max-width: 560px; margin-inline: auto; }
 
 header {
   display: flex;
@@ -156,6 +166,16 @@ body.in-chat #benvenuto { display: none; }
 .risposta .figura img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .risposta .figura figcaption { margin-top: 6px; font-size: 13px; line-height: 1.35; color: #333; }
 
+#stato-voce {
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 6px 16px 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--luce);
+}
+#stato-voce.errore { color: #ff9c8e; }
 #modulo {
   display: flex;
   gap: 8px;

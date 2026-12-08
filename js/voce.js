@@ -114,34 +114,85 @@
     return costruttoreAscolto() !== null;
   }
 
+  function sbloccaAudio() {
+    try {
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        const u = new SpeechSynthesisUtterance("");
+        u.volume = 0;
+        window.speechSynthesis.speak(u);
+      }
+    } catch {
+      // ignora
+    }
+  }
+
   function ascolta(callbacks) {
     const Ctor = costruttoreAscolto();
     if (!Ctor) {
-      callbacks.onErrore?.("Tocca la casella di testo e usa il microfono della tastiera per dettare.");
+      callbacks.onErrore?.("Su questo browser usa il microfono della tastiera per dettare.", true);
       return null;
     }
     try {
       const rec = new Ctor();
       rec.lang = "it-IT";
-      rec.interimResults = false;
+      rec.continuous = false;
+      rec.interimResults = true;
       rec.maxAlternatives = 1;
+      let inviato = false;
+      let ultimoTesto = "";
+
+      rec.onstart = () => callbacks.onAvvio?.();
       rec.onresult = ev => {
-        const testo = ev.results?.[0]?.[0]?.transcript?.trim();
-        if (testo) callbacks.onTesto?.(testo);
+        let finale = "";
+        let parziale = "";
+        for (let i = ev.resultIndex; i < ev.results.length; i++) {
+          const r = ev.results[i];
+          const txt = r[0]?.transcript || "";
+          if (r.isFinal) finale += txt;
+          else parziale += txt;
+        }
+        const visibile = (finale || parziale).trim();
+        if (visibile) {
+          ultimoTesto = visibile;
+          callbacks.onParziale?.(visibile);
+        }
+        if (finale.trim() && !inviato) {
+          inviato = true;
+          callbacks.onTesto?.(finale.trim());
+        }
       };
-      rec.onerror = () => {
-        callbacks.onErrore?.("Non sono riuscito a sentire la voce. Controlla il permesso del microfono e riprova.");
+      rec.onerror = ev => {
+        const codice = ev?.error || "";
+        if (codice === "aborted") { callbacks.onFine?.(); return; }
+        let msg = "Non sono riuscito a sentire la voce. Riprova.";
+        if (codice === "not-allowed" || codice === "service-not-allowed") {
+          msg = "Microfono bloccato: consenti il microfono nelle impostazioni del browser.";
+        } else if (codice === "network") {
+          msg = "Per parlare serve internet attivo (oppure usa il microfono della tastiera).";
+        } else if (codice === "no-speech") {
+          msg = "Non ho sentito nulla: tocca il microfono e parla subito.";
+        } else if (codice === "audio-capture") {
+          msg = "Microfono non trovato o occupato da un'altra app.";
+        }
+        callbacks.onErrore?.(msg, false);
       };
-      rec.onend = () => callbacks.onFine?.();
+      rec.onend = () => {
+        if (!inviato && ultimoTesto) {
+          inviato = true;
+          callbacks.onTesto?.(ultimoTesto);
+        } else {
+          callbacks.onFine?.();
+        }
+      };
       rec.start();
       return () => {
         try { rec.stop(); } catch { /* ignora */ }
       };
     } catch {
-      callbacks.onErrore?.("Impossibile avviare il microfono su questo dispositivo.");
+      callbacks.onErrore?.("Microfono non disponibile qui: usa il microfono della tastiera.", true);
       return null;
     }
   }
 
-  root.Voce = { parla, ferma, ascolta, ascoltoSupportato, letturaSupportata: () => typeof window !== "undefined" && "speechSynthesis" in window };
+  root.Voce = { parla, ferma, sbloccaAudio, ascolta, ascoltoSupportato, letturaSupportata: () => typeof window !== "undefined" && "speechSynthesis" in window };
 })(typeof window !== "undefined" ? window : globalThis);
