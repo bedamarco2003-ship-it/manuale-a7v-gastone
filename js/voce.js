@@ -111,7 +111,7 @@
   }
 
   function ascoltoSupportato() {
-    return costruttoreAscolto() !== null;
+    return (typeof window !== "undefined" && typeof window.AndroidVoice?.startSpeechToText === "function") || costruttoreAscolto() !== null;
   }
 
   function sbloccaAudio() {
@@ -127,6 +127,27 @@
   }
 
   function ascolta(callbacks) {
+    if (typeof window !== "undefined" && typeof window.AndroidVoice?.startSpeechToText === "function") {
+      let annullato = false;
+      window._onAndroidVoiceResult = testo => {
+        delete window._onAndroidVoiceResult;
+        delete window._onAndroidVoiceError;
+        if (annullato) return;
+        const pulito = String(testo || "").trim();
+        if (pulito) callbacks.onTesto?.(pulito);
+        else callbacks.onFine?.();
+      };
+      window._onAndroidVoiceError = msg => {
+        delete window._onAndroidVoiceResult;
+        delete window._onAndroidVoiceError;
+        if (annullato) return;
+        if (msg) callbacks.onErrore?.(msg, false);
+        else callbacks.onFine?.();
+      };
+      window.AndroidVoice.startSpeechToText();
+      return () => { annullato = true; };
+    }
+
     const Ctor = costruttoreAscolto();
     if (!Ctor) {
       callbacks.onErrore?.("Su questo browser usa il microfono della tastiera per dettare.", true);
