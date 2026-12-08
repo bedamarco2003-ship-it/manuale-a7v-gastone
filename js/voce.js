@@ -33,17 +33,193 @@
     return punti;
   }
 
+  const ABBREVIAZIONI_COMPOSTE = [
+    [/Ottur\. a tend\. ant\. el\./gi, "Otturatore a tendina anteriore elettronica"],
+    [/Ottur\.re elettron\./gi, "Otturatore elettronico"],
+    [/F\.co man\. dir\. cont\./gi, "Fuoco manuale diretto continuo"],
+    [/ISO AUTO Min\. VO/gi, "ISO automatico minimo velocità otturatore"],
+    [/Imp\. T\. pers\.\/Man\./gi, "Impostazione tasto personalizzato e manopola"],
+    [/Imp\. vis\. Live View/gi, "Impostazione visualizzazione Live View"],
+    [/Imp\. supp\. registr\./gi, "Impostazione supporti registrazione"],
+    [/Impost\. pre-acquisiz\./gi, "Impostazione pre-acquisizione"],
+    [/Tempo reg\. pre-acq\./gi, "Tempo registrazione pre-acquisizione"],
+    [/Inizio att\. pre-acquis\./gi, "Inizio attivazione pre-acquisizione"],
+    [/Ott\. prem\. metà/gi, "Otturatore premuto a metà"],
+    [/Tasto ass\. AF/gi, "Tasto assegnato autofocus"],
+    [/Modo mis\.esp\./gi, "Modo misurazione esposizione"],
+    [/mis\.esp\./gi, "misurazione esposizione"],
+    [/Ottimizz\. gm\. din\./gi, "Ottimizzatore gamma dinamica"],
+    [/Effetto pelle morb\./gi, "Effetto pelle morbida"],
+    [/Vis(?:ual)?\. eff\. cont\./gi, "Visualizzazione effetto contorno"],
+    [/Vis\. eff\. contorno/gi, "Visualizzazione effetto contorno"],
+    [/Liv\. eff\. contorno/gi, "Livello effetto contorno"],
+    [/Col\. eff\. contorno/gi, "Colore effetto contorno"],
+    [/Ingrandim\. mes\. fuo\./gi, "Ingrandimento messa a fuoco"],
+    [/Ing\. mes\. fc\. in MF/gi, "Ingrandimento messa a fuoco in fuoco manuale"],
+    [/Ricon\. sogg\./gi, "Riconoscimento soggetto"],
+    [/Sel\. occh\. dx\/sx/gi, "Selezione occhio destro o sinistro"],
+    [/Revis\.autom\./gi, "Revisione automatica"],
+    [/Segnali audio \(ripr\.\)/gi, "Segnali audio riproduzione"],
+    [/Segnale audio \(i\.\/f\.\)/gi, "Segnale audio inizio e fine"],
+    [/Blocco parti operaz\./gi, "Blocco parti operative"],
+    [/Funz\. anti-polvere/gi, "Funzione antipolvere"],
+    [/Funz\. ripr\. interv\./gi, "Funzione ripresa intervallata"],
+    [/Esp\. a forc\. cont\./gi, "Esposizione a forcella continua"],
+    [/Ordin\.to registr\./gi, "Ordinamento registrazione"],
+    [/Registr\. simult\./gi, "Registrazione simultanea"],
+    [/Temp\. ali\. DIS\. auto\./gi, "Tempo alimentazione disattivata automatica"],
+    [/DISP \(Vis\. sch\.\)/gi, "DISP visualizzazione schermo"],
+    [/Mem\. imp\. ripr\./gi, "Memoria impostazioni ripresa"],
+    [/Selez\.\/Promem\./gi, "Selezione e promemoria"],
+    [/Opzione imp\. al\./gi, "Opzione impostazione alimentazione"],
+    [/Opzione imp\./gi, "Opzione impostazione"],
+    [/Opzione ripr\./gi, "Opzione riproduzione"],
+    [/Opzione visualiz\./gi, "Opzione visualizzazione"],
+    [/Visualizz\. ripresa/gi, "Visualizzazione ripresa"],
+    [/Vis\. linea griglia/gi, "Visualizzazione linea griglia"],
+    [/Sel\. mirino\/monitor/gi, "Selezione mirino o monitor"],
+    [/Funzion(?:amen)?\. tattile/gi, "Funzionamento tattile"],
+    [/Personalizz\. man\./gi, "Personalizzazione manopole"],
+    [/Qualità im\.\/Reg\./gi, "Qualità immagine e registrazione"],
+    [/Rapp\.aspetto/gi, "Rapporto aspetto"],
+    [/Modo avanzam\./gi, "Modo avanzamento"],
+    [/Scatto\/Silenz\./gi, "Scatto e silenzioso"],
+    [/Colore\/Tonalità/gi, "Colore e tonalità"],
+    [/Bilanc\. bianco/gi, "Bilanciamento bianco"],
+    [/Assis\. mes\. a fuo\./gi, "Assistente messa a fuoco"],
+    [/Monitoraggio lumin\./gi, "Monitoraggio luminoso"],
+    [/Espos\. lunga NR/gi, "Esposizione lunga riduzione rumore"],
+    [/ISO alta NR/gi, "ISO alta riduzione rumore"],
+    [/Scatta senza ob\./gi, "Scatta senza obiettivo"],
+    [/Aum\. vel\. sc\. mu\./gi, "Aumento velocità scatto multiplo"],
+    [/Tempo solegg\./gi, "Tempo soleggiato"],
+    [/Istogramma & Liv\./gi, "Istogramma e livella"],
+    [/Modo mes\. a fuo\./gi, "Modo messa a fuoco"],
+    [/Area mes\. a fuo\./gi, "Area messa a fuoco"]
+  ];
+
+  const ABBREVIAZIONI_PAROLE = {
+    es: "ad esempio",
+    pag: "pagina",
+    sec: "secondi",
+    min: "minuti",
+    ecc: "eccetera",
+    attiv: "attivato",
+    disattiv: "disattivato",
+    autom: "automatico",
+    auto: "automatica",
+    impostaz: "impostazione",
+    impost: "impostazione",
+    imp: "impostazione",
+    registr: "registrazione",
+    reg: "registrazione",
+    ripr: "riproduzione",
+    riprist: "ripristino",
+    ricon: "riconoscimento",
+    funz: "funzione",
+    funzionamen: "funzionamento",
+    funzion: "funzionamento",
+    personalizz: "personalizzazione",
+    personaliz: "personalizzazione",
+    pers: "personalizzato",
+    man: "manuale",
+    mes: "messa",
+    fuo: "fuoco",
+    fc: "fuoco",
+    avanzam: "avanzamento",
+    ingrandim: "ingrandimento",
+    ing: "ingrandimento",
+    inseguim: "inseguimento",
+    visualizz: "visualizzazione",
+    visualiz: "visualizzazione",
+    visual: "visualizzazione",
+    vis: "visualizzazione",
+    esposiz: "esposizione",
+    espos: "esposizione",
+    esp: "esposizione",
+    imm: "immagine",
+    im: "immagine",
+    qual: "qualità",
+    rapp: "rapporto",
+    supp: "supporti",
+    selez: "selezione",
+    sel: "selezione",
+    silenz: "silenzioso",
+    sil: "silenzioso",
+    simult: "simultanea",
+    ottur: "otturatore",
+    ott: "otturatore",
+    tend: "tendina",
+    ant: "anteriore",
+    elettron: "elettronico",
+    el: "elettronico",
+    cont: "continuo",
+    eff: "effetto",
+    liv: "livello",
+    col: "colore",
+    morb: "morbida",
+    mot: "motivo",
+    gm: "gamma",
+    din: "dinamica",
+    ottimizz: "ottimizzatore",
+    bilanc: "bilanciamento",
+    comp: "compensazione",
+    conn: "connessione",
+    canc: "cancellazione",
+    promem: "promemoria",
+    operaz: "operative",
+    lumin: "luminoso",
+    solegg: "soleggiato",
+    temp: "tempo",
+    ali: "alimentazione",
+    dis: "disattivata",
+    ob: "obiettivo",
+    occh: "occhio",
+    sogg: "soggetto",
+    sch: "schermo",
+    reim: "reimpostazione",
+    rem: "remota",
+    interv: "intervallata",
+    forc: "forcella",
+    acquisiz: "acquisizione",
+    acquis: "acquisizione",
+    acq: "acquisizione",
+    ass: "assegnato",
+    att: "attivazione",
+    prem: "premuto",
+    assis: "assistente",
+    mem: "memoria",
+    sinc: "sincronizzazione",
+    stabilizz: "stabilizzazione",
+    dir: "diretto",
+    int: "intervallo"
+  };
+
   function formattaPerVoce(testo) {
-    return String(testo || "")
+    let out = String(testo || "")
       .replace(/💡/g, "")
       .replace(/→/g, ", poi ")
-      .replace(/\s·\s/g, ", ")
+      .replace(/\s·\s/g, ", ");
+
+    for (const [re, espanso] of ABBREVIAZIONI_COMPOSTE) {
+      out = out.replace(re, espanso);
+    }
+
+    // Espande qualsiasi parola abbreviata che termina con il punto (es. "Attiv.", "pag.", "es.")
+    out = out.replace(/\b([A-Za-zÀ-ÿ]+)\./g, (match, parola) => {
+      const trovata = ABBREVIAZIONI_PAROLE[parola.toLowerCase()];
+      return trovata ? trovata : match;
+    });
+
+    return out
       .replace(/\bF(\d+(?:[.,]\d+)?)\b/g, "effe $1")
       .replace(/\bmm\b/gi, "millimetri")
       .replace(/\bAF-C\b/g, "A F continuo")
       .replace(/\bAF-S\b/g, "A F singolo")
       .replace(/\bAF-A\b/g, "A F automatico")
       .replace(/\bMF\b/g, "fuoco manuale")
+      .replace(/\bdx\b/gi, "destro")
+      .replace(/\bsx\b/gi, "sinistro")
       .replace(/(\d+)\s*\/\s*(\d+)/g, "$1 su $2")
       .replace(/[–—]/g, " a ")
       .replace(/["«»]/g, "")
@@ -235,12 +411,15 @@
     }
   }
 
-  root.Voce = {
+  const API = {
     parla,
     ferma,
     sbloccaAudio,
     ascolta,
     ascoltoSupportato,
+    formattaPerVoce,
     letturaSupportata: () => (typeof window !== "undefined" && (typeof window.AndroidVoice?.speak === "function" || "speechSynthesis" in window))
   };
+  root.Voce = API;
+  if (typeof module !== "undefined") module.exports = API;
 })(typeof window !== "undefined" ? window : globalThis);
