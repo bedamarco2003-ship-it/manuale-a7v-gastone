@@ -39,6 +39,19 @@
     const r = el("article", "msg risposta");
     r.append(el("h3", "", s.titolo), el("p", "breve", s.breve));
 
+    if (s.immagini && s.immagini.length) {
+      s.immagini.forEach(item => {
+        const fig = el("figure", "figura");
+        const img = document.createElement("img");
+        img.src = item.src;
+        img.alt = item.didascalia || s.titolo;
+        img.loading = "lazy";
+        fig.append(img);
+        if (item.didascalia) fig.append(el("figcaption", "", item.didascalia));
+        r.append(fig);
+      });
+    }
+
     if (s.impostazioni) {
       r.append(el("h4", "", "Le impostazioni"));
       const dl = el("dl");

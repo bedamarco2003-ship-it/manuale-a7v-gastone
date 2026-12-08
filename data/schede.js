@@ -14,6 +14,10 @@
       titolo: "Appena presa in mano: da dove comincio?",
       chiavi: ["da dove comincio", "come inizio", "prima volta", "non ho mai usato sony", "appena comprata", "impostazioni base", "impostazioni iniziali", "principiante", "come si usa"],
       breve: "Parti semplice: manopola su A, ISO AUTO, fuoco continuo. Bastano per il 90% delle foto.",
+      immagini: [
+        { src: "img/guida/leva-foto-filmato.png", didascalia: "Leva Foto / Filmato / S&Q sotto la manopola del modo (Guida Sony, pag. 67)." },
+        { src: "img/guida/manopola-modi.png", didascalia: "Manopola del modo: scegli A per iniziare (Guida Sony, pag. 67)." }
+      ],
       passi: [
         "Carica la batteria, inserisci la scheda nello slot 1 e formattala nella fotocamera.",
         "Sopra: leva su foto (non filmato) e manopola del modo su A.",
@@ -32,6 +36,11 @@
       titolo: "A cosa servono tasti e manopole?",
       chiavi: ["tasti", "pulsanti", "manopole", "rotellina", "ghiere", "a cosa serve il tasto", "dove sono i comandi", "joystick"],
       breve: "Con le manopole cambi i valori, con i tasti richiami le funzioni.",
+      immagini: [
+        { src: "img/guida/a7v-anteriore.png", didascalia: "Davanti: 1 Pulsante di scatto, 2 ON/OFF, 3 Manopola anteriore, 4 Sblocco obiettivo, 6 Illuminatore AF (Guida Sony, pag. 42)." },
+        { src: "img/guida/a7v-posteriore.png", didascalia: "Dietro: 1 Mirino, 3 C3, 4 MENU, 5 Monitor, 7 Diottria, 8 AF-ON, 9 Joystick, 11 Fn, 13 Rotellina di controllo (Guida Sony, pag. 44)." },
+        { src: "img/guida/a7v-superiore.png", didascalia: "Sopra: 1 Leva Foto/Filmato/S&Q, 2 Manopola del modo, 3-4 Manopole posteriori L e R, 5 MOVIE, 6 C2, 7 Slitta flash (Guida Sony, pag. 47)." }
+      ],
       impostazioni: [
         ["Manopola anteriore e posteriore L", "diaframma e tempo"],
         ["Manopola posteriore R", "foto più chiara o più scura (va sbloccata col tasto al centro)"],
@@ -54,6 +63,9 @@
       titolo: "Come cambio le cose in fretta, senza cercare nei menu?",
       chiavi: ["menu rapido", "tasto fn", "troppi menu", "menu complicato", "mi perdo nel menu", "veloce"],
       breve: "Premi Fn: compare un menu con le 12 funzioni che usi di più.",
+      immagini: [
+        { src: "img/guida/menu-fn.png", didascalia: "Menu rapido Fn: scegli la funzione e cambia valore con la manopola (Guida Sony, pag. 76)." }
+      ],
       passi: [
         "Premi il tasto Fn (dietro).",
         "Scegli la funzione con la rotellina o toccando lo schermo.",
@@ -86,6 +98,9 @@
       titolo: "Posso salvare le mie impostazioni preferite? (posizioni 1, 2, 3)",
       chiavi: ["salvare impostazioni", "memorizzare impostazioni", "posizione 1 2 3", "manopola 1 2 3", "memoria impostazioni", "preset"],
       breve: "Sì: prepari la fotocamera come ti piace e la salvi sulla manopola in 1, 2 o 3.",
+      immagini: [
+        { src: "img/guida/manopola-modi.png", didascalia: "Posizioni 1, 2 e 3 sulla manopola del modo per richiamare le tue memorie (Guida Sony, pag. 67)." }
+      ],
       passi: [
         "Imposta tutto come lo vuoi (modo, ISO, fuoco, scatto).",
         "Apri il percorso qui sotto e scegli il numero 1, 2 o 3.",
@@ -102,6 +117,9 @@
       titolo: "Batteria: come si carica e quanto dura?",
       chiavi: ["batteria", "caricare", "ricarica", "quanto dura la batteria", "usb", "power bank", "si scarica"],
       breve: "Si carica dentro la fotocamera con un cavo USB-C. Dura circa 750 foto usando lo schermo, 630 col mirino.",
+      immagini: [
+        { src: "img/guida/batteria-usb.png", didascalia: "Collega il cavo USB-C al lato della fotocamera per caricare la batteria (Guida Sony, pag. 94)." }
+      ],
       passi: [
         "Spegni la fotocamera.",
         "Collega un cavo USB-C a un caricatore USB-PD (18 W o più).",
@@ -117,6 +135,9 @@
       titolo: "Che scheda di memoria devo usare?",
       chiavi: ["scheda di memoria", "scheda sd", "cfexpress", "quale scheda", "slot", "due schede", "memory card"],
       breve: "Slot 1: CFexpress Type A oppure SD. Slot 2: solo SD.",
+      immagini: [
+        { src: "img/guida/schede-slot.png", didascalia: "Sportello laterale: Slot 1 (CFexpress Type A o SD) e Slot 2 (solo SD) (Guida Sony, pag. 104)." }
+      ],
       passi: [
         "Per le foto va benissimo una buona SD UHS-II.",
         "Per i video 4K serve almeno una SDXC V60 (per i formati più pesanti V90 o CFexpress).",
@@ -144,6 +165,9 @@
       titolo: "Come monto e smonto l'obiettivo?",
       chiavi: ["montare obiettivo", "smontare obiettivo", "cambiare lente", "cambiare obiettivo", "polvere sensore"],
       breve: "A fotocamera spenta, allinea i due segni bianchi e ruota fino al clic.",
+      immagini: [
+        { src: "img/guida/obiettivo-montaggio.png", didascalia: "Allinea i due segni bianchi su corpo e obiettivo e ruota fino al clic (Guida Sony, pag. 107)." }
+      ],
       passi: [
         "Spegni la fotocamera.",
         "Tienila con l'attacco rivolto verso il basso, così entra meno polvere.",
@@ -162,6 +186,9 @@
       titolo: "AUTO, P, A, S, M: quale modo uso e quando?",
       chiavi: ["modi di scatto", "modo di scatto", "quale modo", "p a s m", "manopola del modo", "differenza tra a s m", "modalita"],
       breve: "Scegli in base a cosa ti interessa controllare.",
+      immagini: [
+        { src: "img/guida/manopola-modi.png", didascalia: "Manopola del modo: AUTO, P, A, S, M e memorie 1, 2, 3 (Guida Sony, pag. 67)." }
+      ],
       impostazioni: [
         ["AUTO", "non vuoi pensare a niente"],
         ["P", "decide lei tempo e diaframma, tu puoi cambiare ISO e colori"],
@@ -344,6 +371,10 @@
       titolo: "Come leggo l'istogramma?",
       chiavi: ["istogramma", "grafico", "leggere esposizione", "grafico sullo schermo", "controllare esposizione col grafico", "esposizione giusta istogramma"],
       breve: "È un grafico della luce: a sinistra gli scuri, a destra i chiari.",
+      immagini: [
+        { src: "img/guida/schermo-disp.png", didascalia: "Premi DISP in alto sulla rotellina per far comparire istogramma e livella (Guida Sony, pag. 80)." },
+        { src: "img/guida/schermo-icone.png", didascalia: "Le informazioni e le icone visibili sullo schermo durante lo scatto (Guida Sony, pag. 53)." }
+      ],
       passi: [
         "Picco schiacciato a destra = stai bruciando: scurisci.",
         "Picco schiacciato a sinistra = ombre nere: schiarisci.",
@@ -993,6 +1024,9 @@
       titolo: "Come faccio un video?",
       chiavi: ["video", "filmato", "registrare video", "4k", "riprendere"],
       breve: "Porta la leva su filmato e premi il tasto MOVIE.",
+      immagini: [
+        { src: "img/guida/leva-foto-filmato.png", didascalia: "Sposta la leva su Filmato tenendo premuto il tasto di sblocco davanti (Guida Sony, pag. 67)." }
+      ],
       passi: [
         "Tieni premuto lo sblocco e gira la leva su filmato.",
         "Manopola su AUTO o P per iniziare.",
@@ -1015,6 +1049,9 @@
       titolo: "Rallentatore e time-lapse (S&Q)",
       chiavi: ["rallentatore", "slow motion", "s&q", "time lapse", "timelapse", "accelerato", "intervallo"],
       breve: "Metti la leva su S&Q e scegli se rallentare o accelerare.",
+      immagini: [
+        { src: "img/guida/leva-foto-filmato.png", didascalia: "Sposta la leva su S&Q tenendo premuto il tasto di sblocco davanti (Guida Sony, pag. 67)." }
+      ],
       passi: [
         "Leva su S&Q.",
         "Scegli Movimento L&R (rallentato o accelerato) oppure Time-lapse.",
@@ -1213,6 +1250,9 @@
       titolo: "Vedo sfocato nel mirino ma la foto viene nitida",
       chiavi: ["vedo sfocato nel mirino", "regolare il mirino", "diottria", "rotellina vicino al mirino", "occhiali mirino", "mirino sfuocato"],
       breve: "Devi regolare la piccola rotellina della diottria sul lato del mirino, come gli occhiali da vista.",
+      immagini: [
+        { src: "img/guida/a7v-posteriore.png", didascalia: "Il numero 7 indica la rotellina di regolazione diottria sul lato del mirino (Guida Sony, pag. 44)." }
+      ],
       passi: [
         "Accendi la fotocamera e guarda dentro il mirino.",
         "Gira la rotellina piccola sul lato del mirino finché le scritte e i numeri dentro al mirino non diventano perfettamente nitidi.",
@@ -1260,6 +1300,9 @@
       titolo: "Come attivo la griglia o la livella per fare foto dritte?",
       chiavi: ["griglia sullo schermo", "linea griglia", "livella elettronica", "bolla per foto dritte", "orizzonte storto", "regola dei terzi"],
       breve: "La griglia si attiva dal menu Ripresa; la livella compare premendo più volte il tasto DISP.",
+      immagini: [
+        { src: "img/guida/schermo-disp.png", didascalia: "Premi in alto sulla rotellina (DISP) per cambiare vista sullo schermo e mostrare la livella (Guida Sony, pag. 80)." }
+      ],
       passi: [
         "Per la griglia: apri il percorso qui sotto e scegli Attiv. (puoi anche scegliere Tipo linea griglia).",
         "Per la livella: mentre inquadri, premi in alto sulla rotellina dietro (DISP) finché compare l'indicatore di livellamento (diventa verde quando è dritto)."
@@ -1447,6 +1490,9 @@
       titolo: "La lucina per mettere a fuoco al buio (Illuminatore AF)",
       chiavi: ["lucina davanti che si accende", "illuminatore af", "luce messa a fuoco al buio", "togliere luce rossa autofocus", "non mette a fuoco al buio"],
       breve: "Quando c'è poca luce, la fotocamera può accendere una lucina davanti per aiutare l'autofocus (puoi anche spegnerla).",
+      immagini: [
+        { src: "img/guida/a7v-anteriore.png", didascalia: "Il numero 6 davanti indica l'illuminatore AF / spia dell'autoscatto (Guida Sony, pag. 42)." }
+      ],
       passi: [
         "Apri il percorso qui sotto.",
         "Scegli Automatico se vuoi aiuto al buio, oppure Disattiv. se dà fastidio alle persone (o a teatro/cerimonie)."

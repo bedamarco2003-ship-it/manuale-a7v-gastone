@@ -1,8 +1,12 @@
 // Fa funzionare l'app senza internet. Prima la rete (così gli aggiornamenti arrivano subito), poi la copia salvata.
 // Se aggiungi un file all'app, mettilo in FILE e aumenta il numero di versione.
-const CACHE = "a7v-gastone-v4";
+const CACHE = "a7v-gastone-v5";
 const FILE = ["./", "index.html", "css/stile.css", "js/app.js", "js/cerca.js", "data/schede.js",
-  "img/sfondo.svg", "img/icona-192.png", "img/icona-512.png", "manifest.webmanifest"];
+  "img/sfondo.svg", "img/icona-192.png", "img/icona-512.png", "manifest.webmanifest",
+  "img/guida/a7v-anteriore.png", "img/guida/a7v-posteriore.png", "img/guida/a7v-superiore.png",
+  "img/guida/schermo-icone.png", "img/guida/leva-foto-filmato.png", "img/guida/manopola-modi.png",
+  "img/guida/menu-fn.png", "img/guida/schermo-disp.png", "img/guida/batteria-usb.png",
+  "img/guida/schede-slot.png", "img/guida/obiettivo-montaggio.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILE)).then(() => self.skipWaiting()));

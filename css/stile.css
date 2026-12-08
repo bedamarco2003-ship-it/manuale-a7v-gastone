@@ -103,6 +103,15 @@ body.in-chat #benvenuto { display: none; }
 .risposta .fonte { margin-top: 12px; font-size: 12px; color: var(--tenue); }
 .risposta .chips { justify-content: flex-start; margin-top: 8px; }
 .risposta .chips .chip { font-size: 14px; border-radius: 14px; }
+.risposta .figura {
+  margin: 12px 0;
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px;
+  color: #222;
+}
+.risposta .figura img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.risposta .figura figcaption { margin-top: 6px; font-size: 13px; line-height: 1.35; color: #333; }
 
 #modulo {
   display: flex;
