@@ -130,7 +130,7 @@
       id: "formattare",
       cat: "Primi passi",
       titolo: "Come formatto la scheda?",
-      chiavi: ["formattare", "formattazione", "cancellare tutta la scheda", "svuotare la scheda"],
+      chiavi: ["formattare", "formattazione", "cancellare tutta la scheda", "svuotare la scheda", "formattare scheda", "inizializzare scheda", "pulire scheda sd"],
       breve: "Formattare cancella TUTTO per sempre: prima salva le foto sul computer.",
       passi: ["Salva le foto altrove.", "Apri il percorso qui sotto.", "Scegli lo slot e conferma."],
       dove: "MENU → Ripresa → Supporti → Formatta",
@@ -190,7 +190,7 @@
       id: "modo-p",
       cat: "Modi della manopola",
       titolo: "Modo P: cos'è?",
-      chiavi: ["modo p", "programma", "program auto"],
+      chiavi: ["modo p", "programma", "program auto", "quando uso modo p", "differenza tra auto e p", "modalita programma"],
       breve: "Un automatico che ti lascia decidere ISO, colori e luminosità.",
       passi: ["Manopola su P.", "Scatta normalmente.", "Gira la manopola anteriore per provare altre coppie tempo/diaframma."],
       pagine: [140],
@@ -234,7 +234,7 @@
       id: "modo-m",
       cat: "Modi della manopola",
       titolo: "Modo M (manuale): decidi tutto tu",
-      chiavi: ["modo m", "manuale", "esposizione manuale"],
+      chiavi: ["modo m", "manuale", "esposizione manuale", "quando uso modo m", "come si usa il manuale", "regolare tutto a mano"],
       breve: "Scegli tu diaframma e tempo; l'ISO puoi lasciarlo in AUTO.",
       passi: [
         "Manopola su M.",
@@ -293,7 +293,7 @@
       id: "iso-minimo-tempo",
       cat: "Luce ed esposizione",
       titolo: "ISO AUTO Min. VO: evitare foto mosse in A e P",
-      chiavi: ["iso auto min vo", "tempo minimo", "tempo troppo lento in a", "iso auto tempo minimo"],
+      chiavi: ["iso auto min vo", "tempo minimo", "tempo troppo lento in a", "iso auto tempo minimo", "evitare foto mosse in automatico", "limite tempo di scatto"],
       breve: "Dice alla fotocamera sotto quale tempo deve alzare gli ISO invece di rallentare.",
       passi: [
         "Vale solo in P e A con ISO AUTO.",
@@ -342,7 +342,7 @@
       id: "istogramma",
       cat: "Luce ed esposizione",
       titolo: "Come leggo l'istogramma?",
-      chiavi: ["istogramma", "grafico", "leggere esposizione"],
+      chiavi: ["istogramma", "grafico", "leggere esposizione", "grafico sullo schermo", "controllare esposizione col grafico", "esposizione giusta istogramma"],
       breve: "È un grafico della luce: a sinistra gli scuri, a destra i chiari.",
       passi: [
         "Picco schiacciato a destra = stai bruciando: scurisci.",
@@ -390,7 +390,7 @@
       id: "ael",
       cat: "Luce ed esposizione",
       titolo: "Blocco dell'esposizione (tasto AEL)",
-      chiavi: ["ael", "blocco esposizione", "bloccare esposizione"],
+      chiavi: ["ael", "blocco esposizione", "bloccare esposizione", "a cosa serve ael", "bloccare la luce", "mantenere esposizione uguale"],
       breve: "Misuri la luce in un punto, la blocchi e poi ricomponi la foto.",
       passi: ["Punta la zona con la luce giusta.", "Tieni premuto AEL.", "Ricomponi e scatta."],
       pagine: [84, 240],
@@ -584,7 +584,7 @@
       id: "autoscatto",
       cat: "Scatto",
       titolo: "Come metto l'autoscatto?",
-      chiavi: ["autoscatto", "timer", "foto di gruppo con me", "entrare nella foto"],
+      chiavi: ["autoscatto", "timer", "foto di gruppo con me", "entrare nella foto", "scatto ritardato", "impostare 2 secondi 10 secondi", "scattare da solo"],
       breve: "10 o 5 secondi per entrare nella foto, 2 secondi per non muovere la fotocamera.",
       passi: ["Premi il lato sinistro della rotellina.", "Scegli Autoscatto e i secondi.", "Alla fine torna su Scatto singolo."],
       pagine: [284],
@@ -617,7 +617,7 @@
       id: "stabilizzatore",
       cat: "Scatto",
       titolo: "Lo stabilizzatore (SteadyShot): quando acceso?",
-      chiavi: ["stabilizzatore", "stabilizzazione", "steadyshot", "treppiede"],
+      chiavi: ["stabilizzatore", "stabilizzazione", "steadyshot", "treppiede", "a cosa serve steadyshot", "togliere il tremolio", "quando disattivare stabilizzatore"],
       breve: "Acceso a mano libera, spento sul treppiede.",
       dove: "MENU → Ripresa → Stabilizz. imm. → SteadyShot (se l'obiettivo ha un interruttore, si usa quello)",
       trucco: "Compensa il tremolio delle tue mani, NON il movimento del soggetto.",
@@ -665,7 +665,7 @@
       id: "sfondo-sfocato",
       cat: "Come ottenere...",
       titolo: "Come faccio lo sfondo sfocato (bokeh)?",
-      chiavi: ["sfondo sfocato", "sfocare lo sfondo", "bokeh", "effetto sfocato dietro"],
+      chiavi: ["sfondo sfocato", "sfocare lo sfondo", "bokeh", "effetto sfocato dietro", "sfocare dietro al soggetto", "ritratto con sfondo sfocato", "come faccio il bokeh"],
       breve: "Quattro cose: F piccolo, zoom lungo, tu vicino al soggetto, sfondo lontano.",
       passi: [
         "Manopola su A e scegli il numero F più piccolo.",
@@ -698,7 +698,7 @@
       id: "tramonto",
       cat: "Come ottenere...",
       titolo: "Impostazioni per un tramonto",
-      chiavi: ["tramonto", "alba", "cielo rosso", "sole che scende"],
+      chiavi: ["tramonto", "alba", "cielo rosso", "sole che scende", "fotografare il tramonto", "impostazioni tramonto", "foto al sole che tramonta"],
       breve: "Scurisci un po' per tenere i colori intensi.",
       impostazioni: [
         ["Modo", "A, F8"],
@@ -794,7 +794,7 @@
       id: "stelle",
       cat: "Come ottenere...",
       titolo: "Cielo stellato",
-      chiavi: ["stelle", "cielo stellato", "via lattea", "astrofotografia"],
+      chiavi: ["stelle", "cielo stellato", "via lattea", "astrofotografia", "fotografare le stelle", "foto notturna al cielo", "come scattare le stelle"],
       breve: "Treppiede, tutto manuale, lontano dalle luci della città.",
       impostazioni: [
         ["Modo", "M"],
@@ -813,7 +813,7 @@
       id: "fuochi",
       cat: "Come ottenere...",
       titolo: "Fuochi d'artificio",
-      chiavi: ["fuochi d'artificio", "fuochi artificiali", "botti", "capodanno"],
+      chiavi: ["fuochi d'artificio", "fuochi artificiali", "botti", "capodanno", "fotografare fuochi d'artificio", "impostazioni fuochi", "scattare i fuochi"],
       breve: "Treppiede, esposizione lunga, fuoco manuale.",
       impostazioni: [
         ["Modo", "M"],
@@ -1029,7 +1029,7 @@
       id: "flash",
       cat: "File, video e telefono",
       titolo: "Il flash: serve? Come si usa?",
-      chiavi: ["flash", "lampo", "occhi rossi"],
+      chiavi: ["flash", "lampo", "occhi rossi", "come uso il flash", "quando serve il flash", "ridurre occhi rossi"],
       breve: "La A7 V non ha un flash incorporato: va comprato a parte e montato sulla slitta.",
       impostazioni: [
         ["Flash autom.", "scatta solo se serve"],
@@ -1083,7 +1083,7 @@
       id: "si-spegne",
       cat: "Problemi",
       titolo: "La fotocamera si spegne da sola",
-      chiavi: ["si spegne da sola", "si spegne", "spegnimento automatico", "schermo nero"],
+      chiavi: ["si spegne da sola", "si spegne", "spegnimento automatico", "schermo nero", "risparmio energia", "allungare tempo spegnimento", "la macchina va in standby"],
       breve: "Di solito è il risparmio energia, oppure la batteria è scarica.",
       passi: [
         "Premi a metà il pulsante di scatto per risvegliarla.",
@@ -1116,7 +1116,7 @@
       id: "luna",
       cat: "Come ottenere...",
       titolo: "Fotografare la luna",
-      chiavi: ["luna", "luna piena"],
+      chiavi: ["luna", "luna piena", "come fotografo la luna", "impostazioni per la luna", "la luna viene bianca", "foto alla luna"],
       breve: "La luna è molto luminosa: se lasci fare all'automatico diventa una macchia bianca.",
       impostazioni: [
         ["Modo", "M"],
@@ -1160,6 +1160,467 @@
       trucco: "Salvala sulla posizione 1 della manopola.",
       consiglio: true,
       vedi: ["memorie", "batteria"]
+    },
+    /* ───────────── BASI E PRINCIPIANTI ───────────── */
+    {
+      id: "diaframma-spiegato",
+      cat: "Luce ed esposizione",
+      titolo: "Cos'è il diaframma (f/2.8, f/8...) e cosa cambia?",
+      chiavi: ["cos'e il diaframma", "cosa significa f2.8", "numero f piccolo o grande", "apertura diaframma", "differenza tra f2.8 e f8", "piu piccolo il numero piu sfoca"],
+      breve: "È l'apertura dentro l'obiettivo: regola quanta luce entra e quanto viene sfocato lo sfondo.",
+      impostazioni: [
+        ["Numero piccolo (F1.8, F2.8)", "entra tanta luce e lo sfondo dietro si sfoca molto"],
+        ["Numero medio (F5.6, F8)", "nitido quasi tutto, ideale per gruppi e paesaggi"],
+        ["Numero grande (F11, F16)", "entra poca luce, tutto a fuoco da vicino a lontano"]
+      ],
+      trucco: "Sembra al contrario: numero f piccolo = buco grande; numero f grande = buco stretto.",
+      consiglio: true,
+      vedi: ["modo-a", "sfondo-sfocato", "paesaggio"]
+    },
+    {
+      id: "tempo-spiegato",
+      cat: "Luce ed esposizione",
+      titolo: "Cos'è il tempo di scatto (1/1000, 1/30...)?",
+      chiavi: ["cos'e il tempo di scatto", "velocita dell'otturatore", "cosa significa 1/1000", "tempo lungo o corto", "tempo veloce o lento", "frazioni di secondo"],
+      breve: "È per quanto tempo resta aperto l'otturatore: decide se fermi il movimento o se viene mosso.",
+      impostazioni: [
+        ["Tempo veloce (1/1000, 1/500)", "congela chi corre, bambini, sport e uccelli"],
+        ["Tempo medio (1/125, 1/60)", "va bene per persone ferme e passeggiate"],
+        ["Tempo lento (1/15, 1 sec)", "serve il treppiede: fa venire l'acqua effetto seta e le scie"]
+      ],
+      trucco: "A mano libera cerca di non scendere sotto 1/60 con obiettivi normali, altrimenti la foto viene mossa.",
+      consiglio: true,
+      vedi: ["modo-s", "sport", "mosso"]
+    },
+    {
+      id: "triangolo-esposizione",
+      cat: "Luce ed esposizione",
+      titolo: "Come lavorano insieme diaframma, tempo e ISO?",
+      chiavi: ["triangolo dell'esposizione", "esposizione corretta", "diaframma tempo iso", "come si bilanciano", "regolare la luce", "rapporto tra iso diaframma tempo"],
+      breve: "Sono i tre rubinetti della luce: se ne chiudi uno, un altro deve aprirsi per mantenere la foto né troppo chiara né troppo scura.",
+      impostazioni: [
+        ["Diaframma (F)", "regola la luce e quanto è sfocato lo sfondo"],
+        ["Tempo (1/x)", "regola la luce e se fermi il movimento"],
+        ["ISO", "amplifica la luce al buio, ma se esageri aggiunge grana"]
+      ],
+      trucco: "In Modo A con ISO AUTO scegli tu solo il diaframma: la fotocamera bilancia tempo e ISO da sola.",
+      consiglio: true,
+      vedi: ["modo-a", "modo-s", "iso", "iso-auto"]
+    },
+    {
+      id: "diottria",
+      cat: "Primi passi",
+      titolo: "Vedo sfocato nel mirino ma la foto viene nitida",
+      chiavi: ["vedo sfocato nel mirino", "regolare il mirino", "diottria", "rotellina vicino al mirino", "occhiali mirino", "mirino sfuocato"],
+      breve: "Devi regolare la piccola rotellina della diottria sul lato del mirino, come gli occhiali da vista.",
+      passi: [
+        "Accendi la fotocamera e guarda dentro il mirino.",
+        "Gira la rotellina piccola sul lato del mirino finché le scritte e i numeri dentro al mirino non diventano perfettamente nitidi.",
+        "Fatto una volta, non la tocchi più (a meno che non metti o togli gli occhiali)."
+      ],
+      trucco: "Questo regola solo quello che vede il tuo occhio nel mirino, non cambia la messa a fuoco della foto.",
+      pagine: [168],
+      vedi: ["mirino-monitor", "non-mette-a-fuoco"]
+    },
+    {
+      id: "cibo-piatti",
+      cat: "Come ottenere...",
+      titolo: "Fotografare cibo e piatti al ristorante",
+      chiavi: ["fotografare cibo", "foto ai piatti", "cibo al ristorante", "food photography", "foto di una torta", "piatto sfocato"],
+      breve: "Usa la luce della finestra (niente flash!) e apri il diaframma per sfocare il tavolo dietro.",
+      impostazioni: [
+        ["Modo", "A, diaframma F2.8 o F4"],
+        ["ISO", "AUTO (con tempo minimo 1/60)"],
+        ["Fuoco", "AF singolo sul punto più vicino del piatto"],
+        ["Luce", "vicino a una finestra, evita il flash diretto"]
+      ],
+      trucco: "Se i colori sembrano troppo gialli per le luci del locale, controlla il bilanciamento del bianco.",
+      consiglio: true,
+      vedi: ["buio-interni", "macro", "bianco"]
+    },
+    {
+      id: "architettura",
+      cat: "Come ottenere...",
+      titolo: "Fotografare palazzi, chiese ed edifici dritti",
+      chiavi: ["fotografare palazzi", "edifici dritti", "architettura", "chiese", "linee storte", "palazzi storti"],
+      breve: "Tieni la fotocamera ben dritta con la livella e chiudi un po' il diaframma per avere tutto nitido.",
+      impostazioni: [
+        ["Modo", "A, diaframma F8 o F11"],
+        ["ISO", "100 (o AUTO se sei dentro una chiesa)"],
+        ["Schermo", "premi DISP finché vedi la livella (bolla) e la griglia"]
+      ],
+      trucco: "Se inclini troppo la fotocamera verso l'alto i palazzi sembrano cadere indietro: fai qualche passo indietro e tienila più dritta.",
+      consiglio: true,
+      vedi: ["griglia-livella", "paesaggio"]
+    },
+    /* ───────────── MENU PRINCIPALI A7 V ───────────── */
+    {
+      id: "griglia-livella",
+      cat: "Primi passi",
+      titolo: "Come attivo la griglia o la livella per fare foto dritte?",
+      chiavi: ["griglia sullo schermo", "linea griglia", "livella elettronica", "bolla per foto dritte", "orizzonte storto", "regola dei terzi"],
+      breve: "La griglia si attiva dal menu Ripresa; la livella compare premendo più volte il tasto DISP.",
+      passi: [
+        "Per la griglia: apri il percorso qui sotto e scegli Attiv. (puoi anche scegliere Tipo linea griglia).",
+        "Per la livella: mentre inquadri, premi in alto sulla rotellina dietro (DISP) finché compare l'indicatore di livellamento (diventa verde quando è dritto)."
+      ],
+      dove: "MENU → Ripresa → Visualizz. ripresa → Vis. linea griglia",
+      trucco: "La griglia dei terzi aiuta a non mettere sempre il soggetto al centro e a tenere dritto l'orizzonte.",
+      pagine: [80, 395, 396],
+      vedi: ["tasti", "architettura"]
+    },
+    {
+      id: "mirino-monitor",
+      cat: "Primi passi",
+      titolo: "Come passo dal mirino allo schermo dietro (o regolo la luminosità)?",
+      chiavi: ["passare da mirino a schermo", "mirino o monitor", "schermo non si accende", "luminosita schermo", "luminosita monitor", "tempo soleggiato"],
+      breve: "Di solito passa in automatico quando avvicini l'occhio al mirino, ma puoi forzarlo o regolare la luminosità sotto il sole.",
+      passi: [
+        "Per scegliere tra automatico, solo mirino o solo schermo: apri Sel. mirino/monitor.",
+        "Se fuori al sole non vedi bene lo schermo: imposta Luminosità monitor su Tempo solegg."
+      ],
+      dove: "MENU → Impostazione → Mirino/Monitor → Sel. mirino/monitor",
+      trucco: "Ricorda di rimettere Luminosità monitor su Manuale quando rientri al chiuso, altrimenti consuma più batteria.",
+      pagine: [457, 553],
+      vedi: ["diottria", "si-spegne"]
+    },
+    {
+      id: "pulizia-sensore",
+      cat: "Problemi",
+      titolo: "Macchie scure o puntini sulle foto: come pulisco il sensore?",
+      chiavi: ["pulire il sensore", "polvere sul sensore", "macchie scure sulle foto", "puntini neri nelle foto", "funzione anti polvere", "pulizia sensore"],
+      breve: "La fotocamera ha una vibrazione interna per staccare la polvere, poi puoi soffiare con una pompetta.",
+      passi: [
+        "Controlla che la batteria sia almeno al 51%.",
+        "Apri il percorso qui sotto e premi Immissione: il sensore vibra per staccare la polvere.",
+        "Con la fotocamera rivolta verso il basso, togli l'obiettivo e soffia delicatamente con una pompetta ad aria (mai soffiare con la bocca)."
+      ],
+      dove: "MENU → Impostazione → Opzione imp. → Funz. anti-polvere → Pulizia del sensore",
+      trucco: "Non toccare mai il sensore con le dita o con panni qualsiasi.",
+      pagine: [38],
+      vedi: ["obiettivo"]
+    },
+    {
+      id: "aspetto-personale",
+      cat: "Luce ed esposizione",
+      titolo: "Posso scegliere colori pronti o bianco e nero (Asp. personale)?",
+      chiavi: ["bianco e nero", "filtri colore", "aspetto personale", "creative look", "colori piu vivaci", "foto in bianco e nero"],
+      breve: "Sì: in Asp. personale trovi profili già pronti (Standard, Vivido, Ritratto, Bianco e Nero, ecc.) per le tue foto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli un profilo (es. ST Standard, VV Vivido, BW Bianco e nero) e premi OK.",
+        "Se vuoi, spingendo a destra sulla rotellina puoi regolare contrasto, saturazione e nitidezza."
+      ],
+      dove: "MENU → Esposizione/Colore → Colore/Tonalità → Asp. personale",
+      trucco: "Se scatti in RAW+JPEG, l'effetto si vede subito sul JPEG ma il RAW conserva comunque tutti i colori originali.",
+      pagine: [264],
+      vedi: ["raw-jpeg", "bianco"]
+    },
+    {
+      id: "pelle-morbida",
+      cat: "Come ottenere...",
+      titolo: "Pelle più liscia e uniforme nei ritratti (Effetto pelle morb.)",
+      chiavi: ["pelle morbida", "pelle liscia", "togliere rughe ritratto", "effetto bellezza", "levigare la pelle", "ritratto pelle uniforme"],
+      breve: "Attenua leggermente imperfezioni e rughe sul viso quando la fotocamera riconosce un volto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. e scegli il livello: Basso, Medio o Alto."
+      ],
+      dove: "MENU → Esposizione/Colore → Colore/Tonalità → Effetto pelle morb.",
+      trucco: "Funziona solo quando scatti in JPEG o HEIF (non si applica se scatti solo in RAW).",
+      pagine: [272],
+      vedi: ["ritratto", "raw-jpeg"]
+    },
+    {
+      id: "rapporto-aspetto",
+      cat: "File, video e telefono",
+      titolo: "Foto quadrate 1:1 o panoramiche 16:9 (Rapp.aspetto)",
+      chiavi: ["rapporto aspetto", "foto quadrate", "formato 16:9", "formato 3:2", "foto per instagram", "cambiare proporzioni foto"],
+      breve: "Di base scatta in 3:2 (formato classico), ma puoi impostare 16:9, 4:3 o 1:1 quadrato.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli tra 3:2 (usa tutto il sensore), 4:3, 16:9 (schermo TV/telefono) o 1:1 (quadrato)."
+      ],
+      dove: "MENU → Ripresa → Qualità im./Reg. → Rapp.aspetto",
+      trucco: "Se scatti in 3:2 puoi sempre ritagliare dopo senza perdere nulla all'inizio; 16:9 e 1:1 tagliano già in ripresa.",
+      pagine: [313],
+      vedi: ["raw-jpeg", "ritaglio-indice"]
+    },
+    {
+      id: "slot-registrazione",
+      cat: "Primi passi",
+      titolo: "Scegliere su quale scheda salvare o fare la copia doppia",
+      chiavi: ["quale slot usa", "salvare su due schede", "salvo su due schede insieme", "salvare su due schede insieme", "salvare su entrambe", "copia di backup schede", "slot 1 o slot 2", "registrazione simultanea", "raw su una scheda jpeg sull'altra"],
+      breve: "Puoi decidere se salvare sullo Slot 1, sullo Slot 2, su entrambi insieme (copia di sicurezza) oppure separare RAW e JPEG.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Slot 1, Slot 2, Registr. simult. (copia identica su tutte e due) oppure Ordin.to registr. (formati diversi sui due slot)."
+      ],
+      dove: "MENU → Ripresa → Supporti → Imp. supp. registr. → Supp. registraz.",
+      trucco: "Per eventi importanti come cerimonie o viaggi, Registr. simult. ti mette al sicuro se una scheda si guasta.",
+      pagine: [517],
+      vedi: ["schede", "formattare"]
+    },
+    {
+      id: "bracketing",
+      cat: "Scatto",
+      titolo: "Fare più foto con esposizioni diverse (bracketing / HDR)",
+      chiavi: ["bracketing", "foto piu chiara e piu scura insieme", "hdr", "esposizione a forcella", "esp a forc cont", "salvare ombre e luci"],
+      breve: "Scatta automaticamente una serie di foto (una normale, una più scura, una più chiara) per scegliere la migliore o unirle.",
+      passi: [
+        "Premi a sinistra sulla rotellina dietro (Modo avanzam.) e scegli Esp. a forc. cont.",
+        "Con il lato destro della rotellina scegli quanti scatti fare e di quanto variare la luce.",
+        "Tieni premuto il pulsante di scatto finché non ha finito tutta la serie."
+      ],
+      dove: "MENU → Ripresa → Modo avanzam. → Modo avanzam.",
+      trucco: "Utile quando hai un cielo molto luminoso e un primo piano scuro e non sei sicuro dell'esposizione.",
+      pagine: [286],
+      vedi: ["avanzamento", "alte-luci"]
+    },
+    {
+      id: "intervallometro",
+      cat: "Scatto",
+      titolo: "Scattare foto automatiche a intervalli regolari (Funz. ripr. interv.)",
+      chiavi: ["intervallometro", "scatti automatici ogni tot secondi", "ripresa intervallata", "funz ripr interv", "foto ogni 5 secondi", "sequenza automatica"],
+      breve: "Fa scattare la fotocamera da sola ogni tot secondi per creare sequenze o time-lapse in alta qualità.",
+      passi: [
+        "Metti la fotocamera su un treppiede.",
+        "Apri il percorso qui sotto, attiva Ripresa intervallata e imposta ogni quanti secondi scattare e quante foto fare.",
+        "Premi il pulsante di scatto per avviare la sequenza."
+      ],
+      dove: "MENU → Ripresa → Modo avanzam. → Funz. ripr. interv.",
+      trucco: "Se vuoi direttamente un video accelerato già pronto in camera, usa invece la manopola su S&Q (vedi Time-lapse).",
+      pagine: [299],
+      vedi: ["rallentatore"]
+    },
+    {
+      id: "live-view",
+      cat: "Luce ed esposizione",
+      titolo: "Lo schermo non mostra la luminosità reale (Imp. vis. Live View)",
+      chiavi: ["schermo troppo scuro in manuale", "anteprima esposizione", "live view", "imp vis live view", "non vedo cosa inquadro al buio", "schermo nero con flash"],
+      breve: "Di norma lo schermo mostra la foto esattamente chiara o scura come verrà; puoi disattivarlo quando usi flash da studio o al buio.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Lascia Eff. imp. attivato per vedere subito l'effetto di esposizione e colori.",
+        "Scegli Eff. imp. disattiv. se usi un flash da studio in manuale e lo schermo diventa troppo buio per inquadrare."
+      ],
+      dove: "MENU → Ripresa → Visualizz. ripresa → Imp. vis. Live View",
+      trucco: "Se vedi l'icona VIEW barrata sullo schermo, la luminosità che vedi non corrisponde alla foto finale.",
+      pagine: [397],
+      vedi: ["modo-m", "flash"]
+    },
+    {
+      id: "focus-peaking",
+      cat: "Messa a fuoco",
+      titolo: "Evidenziare a colori cosa è a fuoco in manuale (Visual. eff. cont.)",
+      chiavi: ["focus peaking", "contorni colorati fuoco", "visual eff cont", "vedere cosa e a fuoco in manuale", "picco messa a fuoco", "aiuto fuoco manuale"],
+      breve: "Colora di rosso, giallo o blu i bordi delle cose che sono esattamente a fuoco mentre giri l'anello sull'obiettivo.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta Vis. eff. contorno su Attiv.",
+        "Scegli Col. eff. contorno (es. Rosso o Giallo, molto visibili) e Liv. eff. contorno su Medio."
+      ],
+      dove: "MENU → Messa a fuoco → Visual. eff. cont.",
+      trucco: "Fantastico per macro, stelle, o obiettivi vintage messi a fuoco a mano.",
+      pagine: [228],
+      vedi: ["fuoco-manuale", "ingrandimento-fuoco"]
+    },
+    {
+      id: "ingrandimento-fuoco",
+      cat: "Messa a fuoco",
+      titolo: "Ingrandire l'immagine per mettere a fuoco con precisione",
+      chiavi: ["ingrandire per mettere a fuoco", "ingrandisco per mettere a fuoco", "zoom messa a fuoco", "ingrandim mes fuo", "controllare fuoco da vicino", "lente ingrandimento fuoco", "fuoco preciso"],
+      breve: "Ingrandisce un dettaglio sullo schermo o nel mirino mentre metti a fuoco a mano, poi torna normale quando scatti.",
+      passi: [
+        "Apri il percorso qui sotto (oppure tocca due volte sullo schermo durante la messa a fuoco manuale).",
+        "Premi al centro del joystick per ingrandire e spostati con il joystick sul punto che vuoi nitido.",
+        "Gira l'anello dell'obiettivo finché il dettaglio è perfetto, poi scatta."
+      ],
+      dove: "MENU → Messa a fuoco → Assis. mes. a fuo. → Ingrandim. mes. fuo.",
+      trucco: "Se attivi Ing. mes. fc. in MF, l'immagine si ingrandisce da sola appena tocchi l'anello del fuoco.",
+      pagine: [222],
+      vedi: ["fuoco-manuale", "focus-peaking"]
+    },
+    {
+      id: "illuminatore-af",
+      cat: "Messa a fuoco",
+      titolo: "La lucina per mettere a fuoco al buio (Illuminatore AF)",
+      chiavi: ["lucina davanti che si accende", "illuminatore af", "luce messa a fuoco al buio", "togliere luce rossa autofocus", "non mette a fuoco al buio"],
+      breve: "Quando c'è poca luce, la fotocamera può accendere una lucina davanti per aiutare l'autofocus (puoi anche spegnerla).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Automatico se vuoi aiuto al buio, oppure Disattiv. se dà fastidio alle persone (o a teatro/cerimonie)."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → Illuminatore AF",
+      trucco: "Funziona solo in AF singolo (AF-S) o con soggetto fermo, non durante l'inseguimento in AF continuo.",
+      pagine: [215],
+      vedi: ["non-mette-a-fuoco", "silenzioso"]
+    },
+    {
+      id: "occhio-dx-sx",
+      cat: "Messa a fuoco",
+      titolo: "Scegliere l'occhio destro o sinistro (Sel. occh. dx/sx)",
+      chiavi: ["occhio destro o sinistro", "cambiare occhio a fuoco", "sel occh dx sx", "mette a fuoco l'occhio sbagliato", "scegliere quale occhio"],
+      breve: "Puoi decidere se la fotocamera deve agganciare l'occhio destro, il sinistro o scegliere in automatico.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Automatico (di solito prende l'occhio più vicino a te), Occhio destro oppure Occhio sinistro."
+      ],
+      dove: "MENU → Messa a fuoco → Ricon. soggetto → Sel. occh. dx/sx",
+      trucco: "Nei ritratti di profilo, scegli l'occhio più vicino all'obiettivo.",
+      pagine: [178],
+      vedi: ["occhio", "ritratto"]
+    },
+    {
+      id: "touch-tattile",
+      cat: "Primi passi",
+      titolo: "Toccare lo schermo per mettere a fuoco o scattare (Funzionamen. tattile)",
+      chiavi: ["touch screen", "toccare lo schermo", "mettere a fuoco col dito", "scattare toccando lo schermo", "disattivare touch", "funzionamento tattile"],
+      breve: "Puoi usare lo schermo come un telefono per scegliere dove mettere a fuoco, seguire un soggetto o scattare.",
+      passi: [
+        "Apri il percorso qui sotto per attivare o disattivare le funzioni touch.",
+        "Sullo schermo di ripresa, l'icona in alto a destra ti fa scegliere tra Messa a fuoco tattile, Inseguim. tattile o Otturatore tattile."
+      ],
+      dove: "MENU → Impostazione → Funzion. tattile → Funzionamen. tattile",
+      trucco: "Se tocchi lo schermo per sbaglio col naso mentre guardi nel mirino, puoi disattivare il touch qui.",
+      pagine: [334],
+      vedi: ["fuoco-area", "inseguimento"]
+    },
+    {
+      id: "revis-autom",
+      cat: "Primi passi",
+      titolo: "Vedere subito la foto appena scattata sullo schermo (Revis.autom.)",
+      chiavi: ["vedere subito la foto", "anteprima dopo scatto", "revisione automatica", "quanto resta la foto sullo schermo", "non vedo la foto appena fatta"],
+      breve: "Puoi scegliere se vedere la foto appena scattata per 2, 5 o 10 secondi, oppure passare subito allo scatto successivo.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli 2 sec., 5 sec., 10 sec. oppure Disattiv."
+      ],
+      dove: "MENU → Impostazione → Opzione visualiz. → Revis.autom.",
+      trucco: "Mettere 2 sec. è comodo per controllare al volo; Disattiv. fa risparmiare batteria e ti lascia subito pronto a riscattare.",
+      pagine: [393],
+      vedi: ["rivedere-cancellare"]
+    },
+    {
+      id: "suoni-bip",
+      cat: "Primi passi",
+      titolo: "Togliere il 'bip' quando mette a fuoco o si accende",
+      chiavi: ["togliere il bip", "tolgo il bip", "bip quando mette a fuoco", "disattivare suoni", "suono messa a fuoco", "segnali audio", "bip fastidioso", "suono accensione"],
+      breve: "Puoi spegnere i suoni elettronici di messa a fuoco, autoscatto e accensione senza dover cambiare tipo di otturatore.",
+      passi: [
+        "Per il bip di messa a fuoco e autoscatto: apri Segnali audio (ripr.) e scegli Disattiv.",
+        "Per il suono quando accendi o spegni: apri Segnale audio (i./f.) e scegli Disattiv."
+      ],
+      dove: "MENU → Impostazione → Opzione suono → Segnali audio (ripr.)",
+      trucco: "In AF continuo (AF-C) il bip di messa a fuoco non suona mai. Con Modo silenzioso attivo tutti i bip si spengono da soli.",
+      pagine: [576, 577],
+      vedi: ["silenzioso"]
+    },
+    {
+      id: "blocco-comandi",
+      cat: "Problemi",
+      titolo: "Bloccare ghiere e manopole per non spostarle per sbaglio",
+      chiavi: ["bloccare ghiera", "bloccare manopole", "sposto le impostazioni per sbaglio", "blocco tasti", "blocco parti operaz", "tenere premuto fn"],
+      breve: "Puoi bloccare manopole, rotellina e joystick tenendo premuto il tasto Fn.",
+      passi: [
+        "Apri il percorso qui sotto e scegli cosa vuoi bloccare (es. Man.la+ Rotella oppure Tutti).",
+        "Durante l'uso, tieni premuto il tasto Fn finché sullo schermo appare 'Bloccata.'.",
+        "Per sbloccare, tieni premuto di nuovo Fn."
+      ],
+      dove: "MENU → Impostazione → Personalizz. man. → Blocco parti operaz.",
+      trucco: "Per bloccare quasi tutto subito, tieni premuti insieme MENU e Fn per 5 secondi.",
+      pagine: [454],
+      vedi: ["tasti", "menu-fn"]
+    },
+    {
+      id: "proteggi-foto",
+      cat: "Primi passi",
+      titolo: "Proteggere le foto preferite per non cancellarle (Proteggi)",
+      chiavi: ["proteggere foto", "non cancellare per sbaglio", "lucchetto sulle foto", "bloccare foto", "togliere protezione foto"],
+      breve: "Mette un lucchetto sulle foto scelte così non possono essere eliminate col tasto cestino.",
+      passi: [
+        "Apri il percorso qui sotto (oppure mentre guardi una foto premi il tasto C3, che di base fa questo).",
+        "Scegli le foto da proteggere e conferma."
+      ],
+      dove: "MENU → Riproduzione → Selez./Promem. → Proteggi",
+      trucco: "Attenzione: la formattazione della scheda cancella comunque tutto, anche le foto protette!",
+      pagine: [494],
+      vedi: ["rivedere-cancellare", "formattare"]
+    },
+    {
+      id: "ritaglio-indice",
+      cat: "Primi passi",
+      titolo: "Ritagliare una foto o vederne tante insieme (Ritaglio / Indice)",
+      chiavi: ["ritagliare una foto", "tagliare foto in camera", "vedere tante foto insieme", "indice immagini", "griglia foto scattate", "sfogliare tante foto"],
+      breve: "In riproduzione puoi vedere 9 o 30 foto alla volta per trovarle prima, e puoi ritagliare una foto JPEG salvandone una copia.",
+      passi: [
+        "Per vedere tante foto insieme: premi Play, poi usa Indice immagini (o pizzica verso l'interno sullo schermo).",
+        "Per ritagliare un JPEG: apri MENU → Riproduzione → Modifica → Ritaglio, scegli la foto e inquadra il taglio."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Indice immagini",
+      trucco: "Il ritaglio salva una foto nuova e lascia intatto l'originale; non funziona sui file RAW.",
+      pagine: [483, 501],
+      vedi: ["rivedere-cancellare", "raw-jpeg"]
+    },
+    {
+      id: "iso-alta-nr",
+      cat: "Luce ed esposizione",
+      titolo: "Ridurre il rumore ad alti ISO nella fotocamera (ISO alta NR)",
+      chiavi: ["riduzione rumore iso", "iso alta nr", "togliere grana in camera", "foto meno sgranate", "ridurre disturbo alti iso"],
+      breve: "Ammorbidisce la grana nelle foto JPEG scattate con ISO molto alti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Normale (standard) o Basso (più dettagli, meno effetto 'plastica') oppure Disattiv."
+      ],
+      dove: "MENU → Ripresa → Qualità im./Reg. → ISO alta NR",
+      trucco: "Agisce sui file JPEG/HEIF; se scatti in RAW puoi pulire la grana molto meglio al computer.",
+      pagine: [391],
+      vedi: ["grana", "iso", "raw-jpeg"]
+    },
+    {
+      id: "scatta-senza-ob",
+      cat: "Problemi",
+      titolo: "Scattare con obiettivi manuali senza contatti (Scatta senza ob.)",
+      chiavi: ["scatta senza obiettivo", "obiettivo manuale vintage", "adattatore obiettivo vecchio", "non scatta con lente manuale", "telescopio", "scatta senza ob"],
+      breve: "Di base la fotocamera blocca lo scatto se non riconosce un obiettivo elettronico: qui lo sblocchi.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Abilita."
+      ],
+      dove: "MENU → Ripresa → Scatto/Silenz. → Scatta senza ob.",
+      trucco: "Con obiettivi completamente manuali dovrai regolare diaframma sull'obiettivo e messa a fuoco a mano.",
+      pagine: [356],
+      vedi: ["non-scatta", "focus-peaking"]
+    },
+    {
+      id: "scatta-senza-scheda",
+      cat: "Problemi",
+      titolo: "Evitare di scattare senza scheda inserita (Scatta senza scheda)",
+      chiavi: ["scatta senza scheda", "senza scheda sd", "evitare di scattare senza scheda", "ho scattato senza sd", "bloccare scatto senza memoria", "avviso nessuna scheda", "scatta a vuoto"],
+      breve: "Impedisce alla fotocamera di scattare a vuoto quando ti sei dimenticato la scheda di memoria a casa.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Disabilita: così se manca la scheda non ti fa scattare e te ne accorgi subito."
+      ],
+      dove: "MENU → Ripresa → Scatto/Silenz. → Scatta senza scheda",
+      trucco: "Tienilo sempre su Disabilita per non rischiare di fare un'intera uscita convinto di salvare le foto.",
+      pagine: [357],
+      vedi: ["schede", "non-scatta"]
+    },
+    {
+      id: "otturatore-prima-tendina",
+      cat: "Scatto",
+      titolo: "Cos'è 'Ottur. a tend. ant. el.' e quando disattivarlo?",
+      chiavi: ["otturatore prima tendina", "tendina anteriore elettronica", "ottur a tend ant el", "cerchi sfocati tagliati", "bokeh tagliato", "luminosita disomogenea"],
+      breve: "Riduce il ritardo quando premi il pulsante, ma con tempi velocissimi e diaframmi molto aperti può tagliare i cerchi dello sfocato.",
+      passi: [
+        "Lascialo su Attiv. nell'uso normale di tutti i giorni.",
+        "Se usi tempi molto veloci (es. 1/4000) a F1.4 o F1.8 e vedi lo sfocato tagliato, imposta su Disattiv. oppure usa Ottur.re elettron."
+      ],
+      dove: "MENU → Ripresa → Scatto/Silenz. → Ottur. a tend. ant. el.",
+      trucco: "Disattivalo anche se monti obiettivi di altre marche con adattatore e vedi la foto esposta a metà.",
+      pagine: [355],
+      vedi: ["silenzioso", "sfondo-sfocato"]
     }
   ];
 
