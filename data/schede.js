@@ -712,7 +712,7 @@
       id: "paesaggio",
       cat: "Come ottenere...",
       titolo: "Impostazioni per un paesaggio",
-      chiavi: ["paesaggio", "paesaggi", "montagna", "mare", "panorama", "tutto nitido"],
+      chiavi: ["paesaggio", "paesaggi", "panorama", "campagna", "colline", "tutto nitido"],
       breve: "Diaframma medio-chiuso, ISO basso, e attenzione al cielo.",
       impostazioni: [
         ["Modo", "A"],
@@ -728,19 +728,20 @@
     {
       id: "tramonto",
       cat: "Come ottenere...",
-      titolo: "Impostazioni per un tramonto",
-      chiavi: ["tramonto", "alba", "cielo rosso", "sole che scende", "fotografare il tramonto", "impostazioni tramonto", "foto al sole che tramonta"],
-      breve: "Scurisci un po' per tenere i colori intensi.",
+      titolo: "Impostazioni per un tramonto o un'alba",
+      chiavi: ["tramonto", "alba", "cielo rosso", "sole che scende", "fotografare il tramonto", "fotografare l'alba", "impostazioni tramonto", "foto al sole che tramonta", "sole che sorge"],
+      breve: "Scurisci un po' per tenere i colori intensi ed evitare che il sole bruci il cielo.",
       impostazioni: [
-        ["Modo", "A, F8"],
-        ["ISO", "100 o AUTO"],
+        ["Modo", "A, F8 (o F11 per raggi del sole più definiti)"],
+        ["ISO", "100 (o AUTO se a mano libera quando cala la luce)"],
         ["Esposizione", "da −0,7 a −1,3"],
-        ["Bilanc. bianco", "Luce giorno o Ombra (più caldo): non Automatico"],
-        ["Formato", "RAW"]
+        ["Bilanc. bianco", "Luce giorno o Ombra (più caldo): evita Automatico che spegne l'arancione"],
+        ["Fuoco", "AF singolo sul punto più luminoso o sull'orizzonte"],
+        ["Formato", "RAW (per recuperare ombre e cielo)"]
       ],
-      trucco: "Resta anche 20 minuti dopo che il sole è sparito: spesso arrivano i colori migliori. Non guardare il sole nel mirino.",
+      trucco: "Resta anche 20 minuti dopo il tramonto (o arriva 30 minuti prima dell'alba): spesso arrivano i colori migliori. Non guardare il sole diretto nel mirino.",
       consiglio: true,
-      vedi: ["alte-luci", "bianco", "controluce"]
+      vedi: ["alte-luci", "bianco", "ora-blu-oro"]
     },
     {
       id: "controluce",
@@ -824,21 +825,21 @@
     {
       id: "stelle",
       cat: "Come ottenere...",
-      titolo: "Cielo stellato",
-      chiavi: ["stelle", "cielo stellato", "via lattea", "astrofotografia", "fotografare le stelle", "foto notturna al cielo", "come scattare le stelle"],
-      breve: "Treppiede, tutto manuale, lontano dalle luci della città.",
+      titolo: "Fotografia notturna alle stelle e Via Lattea",
+      chiavi: ["stelle", "cielo stellato", "via lattea", "astrofotografia", "fotografare le stelle", "fotografia notturna alle stelle", "foto notturna al cielo", "come scattare le stelle", "impostazioni stelle"],
+      breve: "Treppiede stabile, tutto manuale, lontano dalle luci della città.",
       impostazioni: [
         ["Modo", "M"],
-        ["Diaframma", "il più piccolo (F1.8–F2.8)"],
-        ["Tempo", "15 secondi con un 20 mm (più zoomi, più deve essere breve)"],
+        ["Diaframma", "il più piccolo (F1.4–F2.8)"],
+        ["Tempo", "15–20 sec con grandangolo 14–20 mm (con 24 mm max 10–13 sec per non avere stelle strisciate)"],
         ["ISO", "3200 – 6400"],
-        ["Fuoco", "manuale su una stella, ingrandendo"],
-        ["Extra", "autoscatto 2 sec, stabilizzatore spento, RAW"]
+        ["Fuoco", "manuale su una stella luminosa usando Ingrandim. mes. fuo."],
+        ["Extra", "autoscatto 2 sec, SteadyShot spento, Espos. lunga NR su Disattiv. o Attiv., formato RAW"]
       ],
-      trucco: "Se non vedi nulla sullo schermo, c'è la funzione 'Monitoraggio lumin.' da assegnare a un tasto.",
+      trucco: "Se sullo schermo è tutto nero e non riesci a inquadrare, assegna 'Monitoraggio lumin.' a un tasto personalizzato (pag. 401).",
       consiglio: true,
-      pagine: [401],
-      vedi: ["fuoco-manuale", "tasti-personalizzati"]
+      pagine: [390, 401],
+      vedi: ["fuoco-manuale", "ingrandimento-fuoco", "tasti-personalizzati"]
     },
     {
       id: "fuochi",
@@ -1667,6 +1668,264 @@
       trucco: "Disattivalo anche se monti obiettivi di altre marche con adattatore e vedi la foto esposta a metà.",
       pagine: [355],
       vedi: ["silenzioso", "sfondo-sfocato"]
+    },
+    /* ───────────── TECNICHE FOTOGRAFICHE ───────────── */
+    {
+      id: "panning",
+      cat: "Come ottenere...",
+      titolo: "Panning: soggetto nitido e sfondo mosso dalla velocità",
+      chiavi: ["panning", "effetto velocita", "auto in corsa sfondo mosso", "ciclista sfondo mosso", "seguire soggetto con tempo lento", "sfondo scia soggetto fermo"],
+      breve: "Segui il soggetto in movimento ruotando con la fotocamera mentre scatti con un tempo lento.",
+      impostazioni: [
+        ["Modo", "S"],
+        ["Tempo", "1/30 o 1/60 per bici e persone; 1/60 – 1/125 per auto e moto"],
+        ["ISO", "AUTO (o 100 se c'è molto sole)"],
+        ["Fuoco", "AF continuo (AF-C) + Inseguimento"],
+        ["Scatto", "raffica Mid o Hi, SteadyShot acceso"]
+      ],
+      trucco: "Inizia a seguire il soggetto già prima di premere il pulsante e continua il movimento anche dopo lo scatto, come nel tennis.",
+      consiglio: true,
+      vedi: ["modo-s", "inseguimento", "raffica"]
+    },
+    {
+      id: "high-key",
+      cat: "Come ottenere...",
+      titolo: "Foto High Key: luminose, chiare e ariose",
+      chiavi: ["high key", "foto high key", "foto molto luminosa", "sfondo bianco luminoso", "stile luminoso etereo", "ritratto sfondo bianco"],
+      breve: "Tutta la foto è dominata da toni molto chiari e bianchi, senza ombre pesanti.",
+      impostazioni: [
+        ["Modo", "A (F2.8–F4 per ritratti) o M"],
+        ["Esposizione", "compensazione da +1 a +2 (sposta l'istogramma a destra)"],
+        ["Zebre", "attive su 100+ per controllare che il viso non si bruci"],
+        ["Scena", "sfondo bianco o molto luminoso, soggetto illuminato frontalmente da una finestra"]
+      ],
+      trucco: "Lo sfondo può diventare bianco puro, ma il viso del soggetto deve mantenere i dettagli su occhi e labbra.",
+      consiglio: true,
+      vedi: ["compensazione", "zebre", "istogramma"]
+    },
+    {
+      id: "low-key",
+      cat: "Come ottenere...",
+      titolo: "Foto Low Key: soggetto illuminato su sfondo scuro",
+      chiavi: ["low key", "foto low key", "sfondo nero drammatico", "ritratto sfondo scuro", "luce laterale drammatica", "foto scura artistica"],
+      breve: "Tutta la foto è scura e solo una parte del soggetto è colpita da una luce decisa.",
+      impostazioni: [
+        ["Modo", "M o A"],
+        ["Esposizione", "compensazione da −1 a −2 (oppure Modo mis.esp. su Spot o Highlight sul viso)"],
+        ["ISO", "100 – 400"],
+        ["Scena", "stanza buia con una sola finestra o lampada laterale; tieni il soggetto lontano dallo sfondo"]
+      ],
+      trucco: "Più il soggetto è vicino alla luce e lontano dal muro dietro, più lo sfondo verrà nero naturalmente.",
+      consiglio: true,
+      vedi: ["misurazione", "compensazione", "controluce"]
+    },
+    {
+      id: "ora-blu-oro",
+      cat: "Come ottenere...",
+      titolo: "Ora d'oro (Golden Hour) e Ora blu (Blue Hour)",
+      chiavi: ["ora blu", "blue hour", "ora d'oro", "golden hour", "luce calda prima del tramonto", "cielo blu dopo il tramonto"],
+      breve: "I due momenti magici del giorno: luce dorata e morbida prima del tramonto, cielo blu intenso subito dopo.",
+      impostazioni: [
+        ["Ora d'oro (ritratti)", "A F2–F4, ISO AUTO, soggetto con il sole di lato o dietro"],
+        ["Ora blu (città/paesaggi)", "A F8, ISO 100 su treppiede, autoscatto 2 sec, SteadyShot spento"],
+        ["Bilanc. bianco", "Luce giorno (così non annulla il caldo dell'ora d'oro né il blu dell'ora blu)"]
+      ],
+      trucco: "Nell'ora blu le luci dei lampioni e dei palazzi si accendono mentre il cielo ha ancora colore: è il momento migliore per le città.",
+      consiglio: true,
+      vedi: ["tramonto", "notte-citta", "bianco"]
+    },
+    {
+      id: "nebbia-pioggia",
+      cat: "Come ottenere...",
+      titolo: "Fotografare con nebbia, foschia o pioggia",
+      chiavi: ["nebbia", "foschia", "pioggia", "gocce di pioggia", "foto sotto la pioggia", "maltempo"],
+      breve: "Con la nebbia schiarisci leggermente per non farla venire grigia; con la pioggia scegli se congelare le gocce o mostrarne le scie.",
+      impostazioni: [
+        ["Nebbia", "A F5.6–F8, compensazione +0,7 / +1, mettere a fuoco un albero o palo vicino"],
+        ["Gocce ferme", "S 1/1000, ISO AUTO"],
+        ["Scie di pioggia", "S 1/60, ISO AUTO, controluce su uno sfondo scuro"]
+      ],
+      trucco: "La A7 V resiste a polvere e umidità ma non è subacquea: usa una copertura antipioggia e asciugala appena rientri.",
+      consiglio: true,
+      vedi: ["neve-spiaggia", "non-mette-a-fuoco"]
+    },
+    {
+      id: "mosso-creativo",
+      cat: "Come ottenere...",
+      titolo: "Mosso creativo: mostrare il movimento (folla, ballo, treni)",
+      chiavi: ["mosso creativo", "effetto mosso voluto", "persone mosse sfondo fermo", "scia persone", "foto movimento artistico"],
+      breve: "Tieni fermo lo sfondo col treppiede e lascia che chi cammina o balla diventi una scia morbida.",
+      impostazioni: [
+        ["Modo", "S"],
+        ["Tempo", "da 1/8 a 1/2 secondo"],
+        ["ISO", "100"],
+        ["Extra", "treppiede + SteadyShot spento, autoscatto 2 sec"]
+      ],
+      trucco: "Funziona benissimo se c'è una persona ferma al centro (nitida) e la folla intorno che si muove.",
+      consiglio: true,
+      vedi: ["modo-s", "acqua-seta", "scie"]
+    },
+    {
+      id: "street-photography",
+      cat: "Come ottenere...",
+      titolo: "Street photography: foto spontanee in strada",
+      chiavi: ["street photography", "foto in strada", "fotografia di strada", "foto spontanee", "passanti"],
+      breve: "Fotocamera pronta, scatto silenzioso e tempi abbastanza veloci per cogliere l'attimo al volo.",
+      impostazioni: [
+        ["Modo", "A (F5.6) oppure S (1/250 – 1/500)"],
+        ["ISO", "AUTO (con ISO AUTO Min. VO su 1/250 se usi il modo A)"],
+        ["Fuoco", "AF continuo, area Ampia, riconoscimento Umano"],
+        ["Otturatore", "Ottur.re elettron. (silenzioso) per non dare nell'occhio"]
+      ],
+      trucco: "Usa lo schermo inclinato all'altezza della vita per inquadrare in modo discreto senza puntare la fotocamera in faccia.",
+      consiglio: true,
+      vedi: ["silenzioso", "iso-minimo-tempo", "viaggio"]
+    },
+    {
+      id: "riflessi-acqua",
+      cat: "Come ottenere...",
+      titolo: "Fotografare riflessi su acqua, pozzanghere o vetri",
+      chiavi: ["riflessi", "pozzanghera", "riflesso nell'acqua", "vetrine", "specchio d'acqua", "foto riflesso"],
+      breve: "Avvicina l'obiettivo il più possibile alla superficie dell'acqua e metti a fuoco il soggetto riflesso.",
+      impostazioni: [
+        ["Modo", "A, F5.6 o F8"],
+        ["ISO", "100 o AUTO"],
+        ["Fuoco", "AF singolo o Spot sul soggetto dentro il riflesso (non sul bordo della pozzanghera)"],
+        ["Schermo", "inclina il monitor verso l'alto per inquadrare rasoterra"]
+      ],
+      trucco: "Con le pozzanghere, capovolgi quasi la fotocamera tenendo l'obiettivo a due dita dall'acqua: il riflesso diventa enorme.",
+      consiglio: true,
+      vedi: ["paesaggio", "fuoco-area"]
+    },
+    {
+      id: "iperfocale",
+      cat: "Messa a fuoco",
+      titolo: "Tutto nitido da vicino all'orizzonte (distanza iperfocale)",
+      chiavi: ["iperfocale", "tutto nitido primo piano sfondo", "profondita di campo massima", "fuoco paesaggio vicino lontano", "mettere a fuoco a un terzo"],
+      breve: "Non mettere a fuoco sull'orizzonte: metti a fuoco a circa un terzo della scena e chiudi a F8 o F11.",
+      impostazioni: [
+        ["Obiettivo", "grandangolo (es. 16–35 mm)"],
+        ["Modo", "A, diaframma F8 o F11"],
+        ["Fuoco", "AF singolo su un punto a circa un terzo dal basso della foto"]
+      ],
+      trucco: "Evita di chiudere oltre F16 perché la foto perde un po' di nitidezza (diffrazione). Puoi controllare col Focus Peaking.",
+      consiglio: true,
+      vedi: ["paesaggio", "diaframma-spiegato", "focus-peaking"]
+    },
+    {
+      id: "lunga-esposizione-giorno",
+      cat: "Come ottenere...",
+      titolo: "Lunga esposizione di giorno (nuvole e acqua mossi con filtro ND)",
+      chiavi: ["lunga esposizione di giorno", "filtro nd", "nuvole mosse", "mare effetto seta di giorno", "esposizione lunga con sole"],
+      breve: "Di giorno c'è troppa luce per tempi lunghi: serve un filtro ND scuro davanti all'obiettivo.",
+      impostazioni: [
+        ["Accessorio", "filtro ND (es. ND64 o ND1000) avvitato sull'obiettivo + treppiede"],
+        ["Modo", "M, F8 o F11, ISO 100"],
+        ["Tempo", "da 2 a 30 secondi (o BULB se serve di più)"],
+        ["Extra", "SteadyShot spento, autoscatto 2 sec"]
+      ],
+      trucco: "Metti a fuoco PRIMA di montare il filtro ND scuro, poi passa a fuoco manuale (MF) così non si sposta più mentre scatti.",
+      consiglio: true,
+      vedi: ["acqua-seta", "fuoco-manuale", "stabilizzatore"]
+    },
+    /* ───────────── NATURA, MONTAGNA E VIAGGI ───────────── */
+    {
+      id: "paesaggio-montagna-lago",
+      cat: "Come ottenere...",
+      titolo: "Paesaggio di montagna o con un lago",
+      chiavi: ["paesaggio montano", "paesaggio di montagna", "montagna", "lago", "fotografare un lago", "montagna e lago", "vette e montagne", "riflesso sul lago"],
+      breve: "Diaframma chiuso per avere nitide sia le rocce vicine che le cime lontane, tenendo d'occhio il cielo e i riflessi sull'acqua.",
+      impostazioni: [
+        ["Modo", "A, diaframma F8 o F11"],
+        ["ISO", "100 (o AUTO se c'è vento e tieni la fotocamera in mano)"],
+        ["Fuoco", "AF singolo su un punto a circa un terzo dal basso della foto"],
+        ["Esposizione", "−0,3 / −0,7 se c'è neve sulle cime o cielo molto luminoso"],
+        ["Luce difficile", "se le valli sono scure e le cime chiare, usa il bracketing (Esp. a forc. cont.)"],
+        ["Formato", "RAW"]
+      ],
+      trucco: "Sul lago al mattino presto l'acqua è piatta come uno specchio; un filtro polarizzatore sull'obiettivo toglie i riflessi abbaglianti e fa risaltare il blu del cielo.",
+      consiglio: true,
+      vedi: ["iperfocale", "bracketing", "riflessi-acqua"]
+    },
+    {
+      id: "bosco-autunno",
+      cat: "Come ottenere...",
+      titolo: "Fotografare un bosco, alberi o foliage in autunno",
+      chiavi: ["bosco", "foresta", "alberi", "foliage", "foglie autunnali", "autunno nel bosco", "raggi di sole tra gli alberi"],
+      breve: "Sotto gli alberi c'è meno luce: usa un bilanciamento del bianco caldo per non spegnere i colori delle foglie.",
+      impostazioni: [
+        ["Modo", "A, F5.6 – F8"],
+        ["ISO", "AUTO (oppure 100 con treppiede e SteadyShot spento)"],
+        ["Bilanc. bianco", "Ombra o Nuvoloso (rende più vivi gialli, rossi e arancioni)"],
+        ["Esposizione", "−0,3 se filtrano raggi di sole tra i rami"]
+      ],
+      trucco: "Le giornate leggermente nuvolose o con un po' di foschia sono le migliori nel bosco: niente ombre dure e colori molto più pieni.",
+      consiglio: true,
+      vedi: ["bianco", "nebbia-pioggia", "paesaggio-montagna-lago"]
+    },
+    {
+      id: "mare-onde",
+      cat: "Come ottenere...",
+      titolo: "Fotografare il mare: onde ferme o acqua morbida",
+      chiavi: ["mare", "onde del mare", "fotografare il mare", "onde sugli scogli", "mare mosso", "schizzi sugli scogli"],
+      breve: "Scegli tu: tempo velocissimo per congelare gli schizzi sugli scogli, oppure tempo lento per rendere l'acqua morbida.",
+      impostazioni: [
+        ["Onde e schizzi fermi", "Modo S, tempo 1/1000 – 1/2000, ISO AUTO, raffica"],
+        ["Acqua morbida (scogli)", "Modo M o S su treppiede, F11, ISO 100, tempo 1/2 – 2 sec (filtro ND se c'è sole)"],
+        ["Esposizione", "−0,3 / −0,7 se c'è tanta schiuma bianca al sole"]
+      ],
+      trucco: "Tieni sempre un panno morbido nello zaino e non cambiare mai obiettivo vicino al mare se c'è vento: la salsedine sporca subito il sensore.",
+      consiglio: true,
+      vedi: ["lunga-esposizione-giorno", "neve-spiaggia", "acqua-seta"]
+    },
+    {
+      id: "fauna-montagna",
+      cat: "Come ottenere...",
+      titolo: "Animali selvatici lontani (camosci, cervi, aquile)",
+      chiavi: ["animali selvatici", "camoscio", "cervo", "aquila", "fauna in montagna", "animali lontani", "fotografare fauna"],
+      breve: "Teleobiettivo, tempo molto veloce per evitare il mosso e riconoscimento soggetto impostato su Animale o Volatile.",
+      impostazioni: [
+        ["Modo", "S"],
+        ["Tempo", "almeno 1/1000 (1/2000 per uccelli in volo)"],
+        ["ISO", "AUTO (fino a 6400–12800 se sei all'alba o al tramonto)"],
+        ["Fuoco", "AF continuo (AF-C) + Inseguimento + Ricon. sogg. su Animale o Volatile"],
+        ["Scatto", "raffica Hi e Pre-acquisizione attiva se aspetti che si muova"]
+      ],
+      trucco: "Usa l'otturatore elettronico silenzioso: in montagna il rumore dell'otturatore meccanico spaventa gli animali al primo scatto.",
+      consiglio: true,
+      vedi: ["animali", "silenzioso", "pre-acquisizione"]
+    },
+    {
+      id: "raggi-sole-stella",
+      cat: "Come ottenere...",
+      titolo: "Effetto stella sul sole o sui lampioni (starburst)",
+      chiavi: ["effetto stella sul sole", "raggi di sole a stella", "starburst", "lampioni a stella", "sole tra le montagne", "luce a stella"],
+      breve: "Chiudi molto il diaframma e fai spuntare appena il sole dietro una cima, un albero o uno spigolo.",
+      impostazioni: [
+        ["Modo", "A (o M)"],
+        ["Diaframma", "F11, F14 o F16"],
+        ["ISO", "100"],
+        ["Esposizione", "−0,7 / −1,3 per non bruciare attorno al sole"]
+      ],
+      trucco: "L'effetto stella viene molto più netto se il sole è semi-nascosto dal bordo di una montagna o da un ramo. Non guardare mai il sole diretto nel mirino ottico: usa lo schermo.",
+      consiglio: true,
+      vedi: ["tramonto", "controluce", "paesaggio-montagna-lago"]
+    },
+    {
+      id: "chiese-musei",
+      cat: "Come ottenere...",
+      titolo: "Dentro chiese, castelli o musei (poca luce e silenzio)",
+      chiavi: ["chiesa", "interno chiesa", "museo", "castello", "foto al chiuso senza flash", "luoghi silenziosi poca luce"],
+      breve: "Niente flash e niente rumore: otturatore elettronico silenzioso, diaframma aperto e stabilizzatore acceso.",
+      impostazioni: [
+        ["Modo", "A (diaframma più aperto possibile, es. F1.8–F4) o S (1/60)"],
+        ["ISO", "AUTO (fino a 6400–12800)"],
+        ["Otturatore", "Ottur.re elettron. (silenzioso) e Illuminatore AF su Disattiv."],
+        ["Stabilizzatore", "SteadyShot acceso; se c'è sfarfallio delle luci LED attiva Anti-flicker"]
+      ],
+      trucco: "Se ti appoggi con i gomiti al busto o a una colonna riesci a scattare nitido anche a 1/30 o 1/15 con gli ISO più bassi.",
+      consiglio: true,
+      vedi: ["silenzioso", "illuminatore-af", "buio-interni"]
     }
   ];
 
