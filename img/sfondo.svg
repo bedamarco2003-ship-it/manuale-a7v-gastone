@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1700" preserveAspectRatio="xMidYMin slice">
+  <!-- Disegno originale: mirrorless in stile A7 V illuminata dall'alto da un faretto -->
+  <defs>
+    <linearGradient id="cono" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2d2" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#ffe6b0" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffdc96" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pozza">
+      <stop offset="0" stop-color="#ffe9bd" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#d9b676" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#55555a"/>
+      <stop offset=".1" stop-color="#2b2b2f"/>
+      <stop offset="1" stop-color="#0d0d0f"/>
+    </linearGradient>
+    <linearGradient id="impugnatura" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0b0d"/>
+      <stop offset=".45" stop-color="#29292d"/>
+      <stop offset="1" stop-color="#0e0e10"/>
+    </linearGradient>
+    <linearGradient id="metallo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d9de"/>
+      <stop offset=".25" stop-color="#6a6a70"/>
+      <stop offset="1" stop-color="#18181b"/>
+    </linearGradient>
+    <radialGradient id="vetro" cx=".45" cy=".36" r=".7">
+      <stop offset="0" stop-color="#2c4166"/>
+      <stop offset=".42" stop-color="#0e1730"/>
+      <stop offset="1" stop-color="#020204"/>
+    </radialGradient>
+    <pattern id="gomma" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".07"/>
+      <circle cx="6.5" cy="6.5" r="1.4" fill="#000" opacity=".4"/>
+    </pattern>
+    <filter id="sfuma" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+
+  <rect width="800" height="1700" fill="#060607"/>
+
+  <!-- fascio di luce -->
+  <path d="M352 62 L448 62 L800 800 L0 800 Z" fill="url(#cono)" filter="url(#sfuma)"/>
+  <path d="M372 62 L428 62 L640 780 L160 780 Z" fill="url(#cono)" opacity=".6" filter="url(#sfuma)"/>
+
+  <!-- faretto -->
+  <g>
+    <rect x="394" y="-20" width="12" height="38" fill="#1c1c20"/>
+    <path d="M370 14 h60 l24 46 h-108 z" fill="url(#corpo)" stroke="#4a4a50" stroke-width="1.5"/>
+    <ellipse cx="400" cy="61" rx="53" ry="9" fill="#fff6dd"/>
+    <ellipse cx="400" cy="63" rx="66" ry="16" fill="#ffeab8" opacity=".45" filter="url(#sfuma)"/>
+  </g>
+
+  <!-- luce sul piano e ombra -->
+  <ellipse cx="400" cy="668" rx="380" ry="92" fill="url(#pozza)"/>
+  <ellipse cx="400" cy="652" rx="270" ry="22" fill="#000" opacity=".8" filter="url(#sfuma)"/>
+
+  <!-- ghiere superiori -->
+  <g fill="url(#corpo)" stroke="#5b5b62" stroke-width="1">
+    <rect x="152" y="333" width="58" height="26" rx="5"/>
+    <rect x="226" y="326" width="82" height="34" rx="5"/>
+    <rect x="545" y="343" width="66" height="17" rx="4"/>
+  </g>
+  <g stroke="#0a0a0b" stroke-width="3">
+    <path d="M160 336v20M168 336v20M176 336v20M184 336v20M192 336v20M200 336v20"/>
+    <path d="M235 330v26M244 330v26M253 330v26M262 330v26M271 330v26M280 330v26M289 330v26M298 330v26"/>
+  </g>
+  <ellipse cx="181" cy="333" rx="21" ry="6" fill="url(#metallo)"/>
+
+  <!-- gobba del mirino e slitta -->
+  <path d="M312 360 L334 292 Q338 284 348 284 L452 284 Q462 284 466 292 L488 360 Z" fill="url(#corpo)"/>
+  <path d="M336 290 Q340 285 350 285 L450 285 Q460 285 464 290" fill="none" stroke="#fff1cf" stroke-width="2.5" opacity=".85"/>
+  <rect x="362" y="272" width="76" height="13" rx="2" fill="url(#metallo)"/>
+  <text x="400" y="335" text-anchor="middle" font-family="'Times New Roman',Georgia,serif" font-size="30" font-weight="bold" letter-spacing="3" fill="#e9e9ec">SONY</text>
+
+  <!-- corpo -->
+  <rect x="152" y="355" width="496" height="288" rx="26" fill="url(#corpo)"/>
+  <path d="M178 357 H622" stroke="#ffeec6" stroke-width="2.5" opacity=".75" stroke-linecap="round"/>
+  <rect x="162" y="414" width="476" height="218" rx="14" fill="url(#gomma)"/>
+
+  <!-- impugnatura (a sinistra, vista di fronte) -->
+  <path d="M138 384 Q142 352 178 352 L222 354 Q246 360 244 396 L236 610 Q232 650 196 650 L170 650 Q140 648 138 614 Z" fill="url(#impugnatura)"/>
+  <path d="M138 384 Q142 352 178 352 L222 354 Q246 360 244 396 L236 610 Q232 650 196 650 L170 650 Q140 648 138 614 Z" fill="url(#gomma)"/>
+  <path d="M146 368 Q158 353 190 354 L224 356" fill="none" stroke="#fff0ca" stroke-width="2.5" opacity=".7"/>
+  <circle cx="190" cy="392" r="11" fill="#050506" stroke="#46464c" stroke-width="2"/>
+
+  <!-- baionetta e obiettivo -->
+  <circle cx="424" cy="504" r="152" fill="#08080a"/>
+  <circle cx="424" cy="504" r="143" fill="url(#metallo)"/>
+  <circle cx="424" cy="504" r="133" fill="#e06a1f"/>
+  <circle cx="424" cy="504" r="127" fill="url(#corpo)"/>
+  <circle cx="424" cy="504" r="113" fill="none" stroke="#050506" stroke-width="18" stroke-dasharray="5 4"/>
+  <circle cx="424" cy="504" r="98" fill="#101013" stroke="#55555c" stroke-width="2"/>
+  <circle cx="424" cy="504" r="76" fill="url(#vetro)" stroke="#000" stroke-width="7"/>
+  <circle cx="424" cy="504" r="44" fill="none" stroke="#5a3f86" stroke-width="2" opacity=".55"/>
+  <circle cx="424" cy="504" r="25" fill="#010102"/>
+  <path d="M372 478 A58 58 0 0 1 450 452" fill="none" stroke="#fff4da" stroke-width="9" stroke-linecap="round" opacity=".75"/>
+  <circle cx="455" cy="535" r="7" fill="#9fc1ff" opacity=".55"/>
+  <path d="M312 433 A133 133 0 0 1 536 433" fill="none" stroke="#fff3d4" stroke-width="3" opacity=".6"/>
+
+  <!-- dettagli -->
+  <circle cx="602" cy="545" r="20" fill="#09090b" stroke="#4b4b52" stroke-width="2"/>
+  <text x="605" y="410" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-style="italic" fill="#e06a1f">α</text>
+  <text x="188" y="622" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="bold" fill="#b9b9c0">7 V</text>
+
+  <!-- riflesso sul piano -->
+  <rect x="170" y="656" width="460" height="70" rx="22" fill="#2a2a2e" opacity=".22" filter="url(#sfuma)"/>
+</svg>

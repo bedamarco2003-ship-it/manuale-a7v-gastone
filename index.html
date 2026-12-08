@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Il manuale A7V per Gastone</title>
+  <meta name="theme-color" content="#060607">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Manuale A7V">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icona-192.png">
+  <link rel="apple-touch-icon" href="img/icona-192.png">
+  <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+  <div id="sfondo" aria-hidden="true"></div>
+
+  <header>
+    <button id="home" class="titolo" type="button">IL MANUALE A7V <span>PER GASTONE</span></button>
+    <button id="apri-indice" class="chip" type="button">Argomenti</button>
+  </header>
+
+  <main id="scorri">
+    <div id="vetrina"></div>
+    <section id="benvenuto">
+      <p>Ciao Gastone! Scrivi la tua domanda sulla A7 V, con parole tue.</p>
+      <div id="suggerimenti" class="chips"></div>
+      <p class="avviso">Guida personale non ufficiale, non legata a Sony.</p>
+    </section>
+    <section id="chat" aria-live="polite"></section>
+  </main>
+
+  <form id="modulo" autocomplete="off">
+    <input id="domanda" type="text" enterkeyhint="send" placeholder="Es. quando uso ISO AUTO?" aria-label="La tua domanda">
+    <button type="submit" aria-label="Invia">➤</button>
+  </form>
+
+  <dialog id="indice">
+    <div class="testa">
+      <h2>Argomenti</h2>
+      <button id="chiudi-indice" class="chip" type="button">Chiudi</button>
+    </div>
+    <div id="elenco"></div>
+  </dialog>
+
+  <script src="data/schede.js"></script>
+  <script src="js/cerca.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
