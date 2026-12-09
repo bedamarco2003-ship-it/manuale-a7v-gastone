@@ -26,7 +26,7 @@ body {
   position: fixed;
   inset: 0;
   top: calc(52px + env(safe-area-inset-top));
-  background: url("../img/sfondo.svg?v=21") center top / cover no-repeat;
+  background: url("../img/sfondo.svg?v=22") center top / cover no-repeat;
   z-index: -1;
   transition: opacity .4s;
 }
@@ -80,7 +80,8 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
   font-size: 15px;
   text-align: left;
 }
-.azioni-testa { display: flex; align-items: center; gap: 6px; }
+.azioni-testa { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.azioni-testa .chip { white-space: nowrap; padding: 7px 12px; font-size: 14px; }
 #torna-home { display: none; border-color: rgba(240, 122, 40, .55); color: var(--luce); }
 body.in-chat #torna-home { display: inline-block; }
 .chip:active { border-color: var(--arancio); }

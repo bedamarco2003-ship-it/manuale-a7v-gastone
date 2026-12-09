@@ -503,7 +503,7 @@
       id: "occhio",
       cat: "Messa a fuoco",
       titolo: "Come metto a fuoco l'occhio (persone, animali, uccelli)?",
-      chiavi: ["occhio", "occhi", "eye af", "riconoscimento soggetto", "riconosce il viso", "volto", "faccia", "soggetto da riconoscere"],
+      chiavi: ["occhio", "occhi", "eye af", "riconoscimento soggetto", "riconoscimento uccello", "riconoscimento volatile", "riconoscimento animale", "riconoscimento persone", "af-c riconoscimento", "riconosce il viso", "volto", "faccia", "soggetto da riconoscere"],
       breve: "La A7 V riconosce da sola il soggetto: basta attivarlo e dirle cosa cercare.",
       passi: [
         "Metti Ricon. sogg. in AF su Attiv.",
