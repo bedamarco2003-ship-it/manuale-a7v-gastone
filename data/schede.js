@@ -80,7 +80,7 @@
       id: "tasti-personalizzati",
       cat: "Primi passi",
       titolo: "Come personalizzo i tasti?",
-      chiavi: ["personalizzare tasti", "tasto c1", "tasto c2", "tasti c", "assegnare funzione a un tasto"],
+      chiavi: ["personalizzare tasti", "tasto c1", "tasto c2", "tasti c", "assegnare funzione a un tasto", "imp t pers man"],
       breve: "Puoi dare a quasi ogni tasto la funzione che vuoi.",
       passi: [
         "Apri il percorso qui sotto.",
@@ -335,7 +335,7 @@
       id: "alte-luci",
       cat: "Luce ed esposizione",
       titolo: "Come faccio a non bruciare le alte luci?",
-      chiavi: ["bruciare le alte luci", "alte luci", "foto bruciata", "sovraesposta", "troppo chiara", "cielo bianco", "bianco senza dettagli", "highlight"],
+      chiavi: ["bruciare le alte luci", "alte luci", "foto bruciata", "sovraesposta", "cielo bianco", "bianco senza dettagli", "highlight"],
       breve: "Una zona bruciata non si recupera: meglio scattare un po' più scuro e schiarire dopo.",
       passi: [
         "Sblocca la manopola posteriore R e vai a −0,7 o −1 quando c'è tanto cielo, neve o un vestito bianco.",
@@ -568,7 +568,7 @@
       id: "avanzamento",
       cat: "Scatto",
       titolo: "Singolo, raffica, autoscatto, bracketing: quando?",
-      chiavi: ["modo di avanzamento", "avanzamento", "modi di scatto raffica singolo", "scatto singolo", "bracketing"],
+      chiavi: ["modo di avanzamento", "avanzamento", "modi di scatto raffica singolo", "scatto singolo", "quale modo avanzamento"],
       breve: "È il 'quante foto fa quando premi'.",
       impostazioni: [
         ["Scatto singolo", "una pressione, una foto"],
@@ -641,7 +641,7 @@
       id: "autoscatto",
       cat: "Scatto",
       titolo: "Come metto l'autoscatto?",
-      chiavi: ["autoscatto", "timer", "foto di gruppo con me", "entrare nella foto", "scatto ritardato", "impostare 2 secondi 10 secondi", "scattare da solo"],
+      chiavi: ["autoscatto", "timer", "autoscatto gruppo", "entrare nella foto", "scatto ritardato", "impostare 2 secondi 10 secondi", "scattare da solo"],
       breve: "10 o 5 secondi per entrare nella foto, 2 secondi per non muovere la fotocamera.",
       passi: ["Premi il lato sinistro della rotellina.", "Scegli Autoscatto e i secondi.", "Alla fine torna su Scatto singolo."],
       pagine: [284],
@@ -651,7 +651,7 @@
       id: "silenzioso",
       cat: "Scatto",
       titolo: "Otturatore meccanico o elettronico? Scattare in silenzio",
-      chiavi: ["silenzioso", "senza rumore", "otturatore elettronico", "otturatore meccanico", "tipo di scatto", "chiesa", "teatro"],
+      chiavi: ["silenzioso", "senza rumore", "otturatore elettronico", "otturatore meccanico", "tipo di scatto", "scattare senza rumore", "chiesa senza rumore"],
       breve: "Meccanico per l'uso normale e col flash; elettronico per il silenzio e la raffica veloce.",
       passi: ["Per il silenzio, attiva il Modo silenzioso."],
       dove: "MENU → Ripresa → Scatto/Silenz. → Impost. modo sil.",
@@ -938,7 +938,7 @@
       id: "macro",
       cat: "Come ottenere...",
       titolo: "Fiori, insetti, oggetti piccoli (macro)",
-      chiavi: ["macro", "fiori", "fiore", "insetti", "oggetti piccoli", "da vicino", "close up", "cibo"],
+      chiavi: ["macro", "fiori", "fiore", "insetti", "oggetti piccoli", "da vicino", "close up", "fotografare dettagli"],
       breve: "Da vicino il fuoco è sottilissimo: chiudi un po' il diaframma.",
       impostazioni: [
         ["Modo", "A, F5.6 – F11"],
@@ -988,7 +988,7 @@
       id: "non-scatta",
       cat: "Problemi",
       titolo: "La fotocamera non scatta",
-      chiavi: ["non scatta", "non fa la foto", "bloccata", "pulsante non funziona", "errore scheda"],
+      chiavi: ["non scatta", "non fa la foto", "non scatta la foto", "bloccata", "pulsante non funziona", "errore scheda"],
       breve: "Di solito è la scheda o il fuoco.",
       passi: [
         "C'è la scheda, nello slot giusto?",
@@ -1004,7 +1004,7 @@
       id: "reset",
       cat: "Problemi",
       titolo: "Ho pasticciato le impostazioni: come torno a come era?",
-      chiavi: ["reset", "ripristinare", "impostazioni di fabbrica", "ho pasticciato", "azzerare", "tornare come prima"],
+      chiavi: ["reset", "ripristinare", "ripristino impostaz", "impostazioni di fabbrica", "ho pasticciato", "azzerare", "tornare come prima"],
       breve: "Puoi ripristinare: le foto sulla scheda NON si cancellano.",
       passi: ["Apri il percorso qui sotto.", "Scegli 'Riprist. impost. fotocamera' (azzera le impostazioni di ripresa).", "'Inizializzazione' azzera proprio tutto."],
       dove: "MENU → Impostazione → Reim./Salva imp. → Ripristino impostaz.",
@@ -1017,7 +1017,7 @@
       id: "raw-jpeg",
       cat: "File, video e telefono",
       titolo: "RAW, JPEG o HEIF: cosa scelgo?",
-      chiavi: ["raw", "jpeg", "jpg", "heif", "formato file", "formato foto", "qualita immagine"],
+      chiavi: ["raw", "jpeg", "jpg", "heif", "formato file", "formato foto", "qualita immagine", "impostaz qual imm"],
       breve: "JPEG è la foto pronta. RAW è il 'negativo' da sistemare sul computer.",
       impostazioni: [
         ["Non ritocchi le foto", "JPEG"],
@@ -1074,7 +1074,7 @@
       id: "rallentatore",
       cat: "File, video e telefono",
       titolo: "Rallentatore e time-lapse (S&Q)",
-      chiavi: ["rallentatore", "slow motion", "s&q", "time lapse", "timelapse", "accelerato", "intervallo"],
+      chiavi: ["rallentatore", "slow motion", "s&q", "impostazioni ler", "time lapse", "timelapse", "accelerato", "intervallo"],
       breve: "Metti la leva su S&Q e scegli se rallentare o accelerare.",
       immagini: [
         { src: "img/guida/leva-foto-filmato.png", didascalia: "Sposta la leva su S&Q tenendo premuto il tasto di sblocco davanti (Guida Sony, pag. 67)." }
@@ -1147,7 +1147,7 @@
       id: "si-spegne",
       cat: "Problemi",
       titolo: "La fotocamera si spegne da sola",
-      chiavi: ["si spegne da sola", "si spegne", "spegnimento automatico", "schermo nero", "risparmio energia", "allungare tempo spegnimento", "la macchina va in standby"],
+      chiavi: ["si spegne da sola", "si spegne", "spegnimento automatico", "temp ali dis auto", "schermo nero", "risparmio energia", "allungare tempo spegnimento", "la macchina va in standby"],
       breve: "Di solito è il risparmio energia, oppure la batteria è scarica.",
       passi: [
         "Premi a metà il pulsante di scatto per risvegliarla.",
@@ -1212,7 +1212,7 @@
       id: "viaggio",
       cat: "Come ottenere...",
       titolo: "Impostazioni tuttofare per viaggi e passeggiate",
-      chiavi: ["viaggio", "vacanza", "vacanze", "passeggiata", "tuttofare", "impostazione per tutto", "foto in strada"],
+      chiavi: ["viaggio", "vacanza", "vacanze", "passeggiata", "tuttofare", "impostazione per tutto", "foto in vacanza"],
       breve: "Una sola configurazione che va bene quasi ovunque.",
       impostazioni: [
         ["Modo", "A, F5.6"],
@@ -1426,7 +1426,7 @@
       id: "slot-registrazione",
       cat: "Primi passi",
       titolo: "Scegliere su quale scheda salvare o fare la copia doppia",
-      chiavi: ["quale slot usa", "salvare su due schede", "salvo su due schede insieme", "salvare su due schede insieme", "salvare su entrambe", "copia di backup schede", "slot 1 o slot 2", "registrazione simultanea", "raw su una scheda jpeg sull'altra"],
+      chiavi: ["quale slot usa", "supp registraz", "imp supp registr", "salvare su due schede", "salvo su due schede insieme", "salvare su due schede insieme", "salvare su entrambe", "copia di backup schede", "slot 1 o slot 2", "registrazione simultanea", "raw su una scheda jpeg sull'altra"],
       breve: "Puoi decidere se salvare sullo Slot 1, sullo Slot 2, su entrambi insieme (copia di sicurezza) oppure separare RAW e JPEG.",
       passi: [
         "Apri il percorso qui sotto.",
@@ -1947,7 +1947,7 @@
       id: "chiese-musei",
       cat: "Come ottenere...",
       titolo: "Dentro chiese, castelli o musei (poca luce e silenzio)",
-      chiavi: ["chiesa", "interno chiesa", "museo", "castello", "foto al chiuso senza flash", "luoghi silenziosi poca luce"],
+      chiavi: ["dentro una chiesa", "interno chiesa", "museo", "castello", "foto al chiuso senza flash", "luoghi silenziosi poca luce"],
       breve: "Niente flash e niente rumore: otturatore elettronico silenzioso, diaframma aperto e stabilizzatore acceso.",
       impostazioni: [
         ["Modo", "A (diaframma più aperto possibile, es. F1.8–F4) o S (1/60)"],

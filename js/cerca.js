@@ -11,7 +11,7 @@
     "va vanno viene vengono vorrei voglio devo deve serve meglio bene sempre mai molto tanto troppo cioe gastone ciao " +
     "impostazioni impostazione impostare imposto settaggi settaggio consigli consiglio ottenere scattare scatto scatti " +
     "foto fotografia fotografare fotocamera macchina sony a7 a7v v mettere metto metti funziona perche sola solo vedo attivo " +
-    "scusa dimmi spiegami capire sapere aiuto aiutami favore").split(" "));
+    "scusa dimmi spiegami capire capisco sapere aiuto aiutami favore trovo trova regolo").split(" "));
 
   // parola scritta dall'utente -> parola usata nelle schede
   const SINONIMI = {
@@ -20,7 +20,19 @@
     volatile: "uccello", volatili: "uccello", rondine: "uccello", pila: "batteria", carica: "caricare",
     ricaricare: "caricare", ricarico: "caricare", carico: "caricare", lente: "obiettivo", ottica: "obiettivo",
     cellulare: "telefono", iphone: "telefono", android: "telefono", filmare: "video", filmino: "video",
-    sfocare: "sfocato", sfuocato: "sfocato", sfuocata: "sfocato", sgranate: "sgranata", cancello: "cancellare", elimino: "eliminare", formatto: "formattare", formatta: "formattare"
+    sfocare: "sfocato", sfuocato: "sfocato", sfuocata: "sfocato", sgranate: "sgranata", cancello: "cancellare", elimino: "eliminare", formatto: "formattare", formatta: "formattare",
+    comp: "compensazione", esposiz: "esposizione", espos: "esposizione", ottimizz: "ottimizzatore",
+    gm: "gamma", din: "dinamica", bilanc: "bilanciamento", pers: "personalizzato", personaliz: "personalizzare",
+    man: "manuale", ricon: "riconoscimento", avanzam: "avanzamento", sil: "silenzioso", silenz: "silenzioso",
+    mes: "messa", fuo: "fuoco", supp: "supporti", registr: "registrazione", ripr: "riproduzione",
+    mem: "memoria", vis: "visualizzazione", visual: "visualizzazione", visualizz: "visualizzazione",
+    impost: "impostazione", impostaz: "impostazione", imp: "impostazione", ottur: "otturatore",
+    tend: "tendina", ant: "anteriore", el: "elettronico", elettron: "elettronico", cont: "continuo",
+    eff: "effetto", morb: "morbida", rapp: "rapporto", ingrandim: "ingrandimento", ing: "ingrandimento",
+    riprist: "ripristino", funz: "funzione", funzionamen: "funzionamento", operaz: "operative",
+    selez: "selezione", sel: "selezione", promem: "promemoria", simult: "simultanea",
+    acq: "acquisizione", acquisiz: "acquisizione", interv: "intervallata", forc: "forcella",
+    autom: "automatico", revis: "revisione", lumin: "luminoso", solegg: "soleggiato"
   };
 
   function normalizza(testo) {
@@ -29,9 +41,12 @@
       .normalize("NFD").replace(/[̀-ͯ]/g, "")
       .replace(/α/g, "a")
       .replace(/\b(a7|alpha ?7) ?(v|5|mark ?5)\b/g, "a7v")
+      .replace(/\bp\s+a\s+s\s+m\b/g, "pasm")
+      .replace(/\bmis\.?\s*esp\b/g, "misurazione esposizione")
       .replace(/\baf[ -]([sca])\b/g, "af$1")
       .replace(/\baps[ -]c\b/g, "apsc")
       .replace(/\bs ?& ?q\b/g, "seq")
+      .replace(/\bl ?& ?r\b/g, "ler")
       .replace(/\bhi ?\+/g, "hipiu")
       .replace(/\b(modo|modalita|in|su|posizione) ([apsm])\b/g, "$1 modo$2")
       .replace(/[^a-z0-9]+/g, " ")
