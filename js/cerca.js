@@ -11,7 +11,8 @@
     "va vanno viene vengono vorrei voglio devo deve serve meglio bene sempre mai molto tanto troppo cioe gastone ciao " +
     "impostazioni impostazione impostare imposto settaggi settaggio consigli consiglio ottenere scattare scatto scatti " +
     "foto fotografia fotografare fotocamera macchina sony a7 a7v v mettere metto metti funziona perche sola solo vedo attivo " +
-    "scusa dimmi spiegami capire capisco sapere aiuto aiutami favore trovo trova regolo").split(" "));
+    "scusa dimmi spiegami capire capisco sapere aiuto aiutami favore trovo trova regolo " +
+    "spiegazione semplice chiede bisogno esattamente rapida conviene configura italiano fammi dici tutto fara").split(" "));
 
   // parola scritta dall'utente -> parola usata nelle schede
   const SINONIMI = {
@@ -32,7 +33,7 @@
     riprist: "ripristino", funz: "funzione", funzionamen: "funzionamento", operaz: "operative",
     selez: "selezione", sel: "selezione", promem: "promemoria", simult: "simultanea",
     acq: "acquisizione", acquisiz: "acquisizione", interv: "intervallata", forc: "forcella",
-    autom: "automatico", revis: "revisione", lumin: "luminoso", solegg: "soleggiato"
+    autom: "automatico", revis: "revisione", lumin: "luminoso", solegg: "soleggiato", conn: "connessione"
   };
 
   function normalizza(testo) {
@@ -66,9 +67,9 @@
       .map(p => radice(SINONIMI[p] || p));
   }
 
-  // distanza <= 1 (un errore di battitura)
+  // distanza <= 1 (un errore di battitura, su parole >= 6 caratteri per evitare falsi positivi)
   function quasiUguali(a, b) {
-    if (a.length < 5 || b.length < 5 || Math.abs(a.length - b.length) > 1) return false;
+    if (a.length < 6 || b.length < 6 || Math.abs(a.length - b.length) > 1) return false;
     let i = 0, j = 0, errori = 0;
     while (i < a.length && j < b.length) {
       if (a[i] === b[j]) { i++; j++; continue; }
@@ -130,7 +131,7 @@
     // Sicuro solo se una buona parte delle parole importanti è conosciuta
     const note = [...insieme].filter(p => indice.freq.has(p)).length;
     const copertura = insieme.size ? note / insieme.size : 1;
-    const trovato = risultati.length > 0 && risultati[0].punti >= 3 && copertura >= 0.34;
+    const trovato = risultati.length > 0 && risultati[0].punti >= 3 && copertura >= 0.45;
 
     return { trovato, risultati: risultati.slice(0, 4) };
   }

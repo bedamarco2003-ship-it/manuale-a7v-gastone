@@ -247,7 +247,7 @@
       id: "modo-s",
       cat: "Modi della manopola",
       titolo: "Modo S (priorità tempi): bloccare o mostrare il movimento",
-      chiavi: ["modo s", "priorita tempi", "tempo di scatto", "tempi di scatto", "velocita otturatore", "che tempo uso"],
+      chiavi: ["modo s", "priorita tempi", "tempo di scatto", "tempi di scatto", "velocita otturatore", "tempo di otturazione"],
       breve: "Tu scegli il tempo, la fotocamera sceglie il diaframma.",
       passi: ["Manopola su S.", "Gira la manopola per scegliere il tempo.", "Con ISO AUTO la luce resta sotto controllo."],
       impostazioni: [
@@ -662,7 +662,7 @@
       id: "autoscatto",
       cat: "Scatto",
       titolo: "Come metto l'autoscatto?",
-      chiavi: ["autoscatto", "timer", "autoscatto gruppo", "entrare nella foto", "scatto ritardato", "impostare 2 secondi 10 secondi", "scattare da solo"],
+      chiavi: ["autoscatto", "timer", "autoscatto gruppo", "entrare nella foto", "scatto ritardato", "impostare 2 secondi 10 secondi", "autoscatto ritardato"],
       breve: "10 o 5 secondi per entrare nella foto, 2 secondi per non muovere la fotocamera.",
       passi: ["Premi il lato sinistro della rotellina.", "Scegli Autoscatto e i secondi.", "Alla fine torna su Scatto singolo."],
       pagine: [284],
@@ -1059,7 +1059,7 @@
       id: "telefono",
       cat: "File, video e telefono",
       titolo: "Come passo le foto al telefono?",
-      chiavi: ["telefono", "smartphone", "passare le foto", "trasferire foto", "bluetooth", "wifi", "creators app", "telecomando"],
+      chiavi: ["telefono", "smartphone", "conn smartphone", "passare le foto", "trasferire foto", "bluetooth", "wifi", "creators app", "telecomando"],
       breve: "Con l'app Sony Creators' App.",
       passi: [
         "Installa Creators' App sul telefono.",
@@ -1243,7 +1243,7 @@
       id: "viaggio",
       cat: "Come ottenere...",
       titolo: "Impostazioni tuttofare per viaggi e passeggiate",
-      chiavi: ["viaggio", "vacanza", "vacanze", "passeggiata", "tuttofare", "impostazione per tutto", "foto in vacanza"],
+      chiavi: ["viaggio", "vacanza", "vacanze", "passeggiata", "tuttofare", "configurazione tuttofare", "foto in vacanza"],
       breve: "Una sola configurazione che va bene quasi ovunque.",
       impostazioni: [
         ["Modo", "A, F5.6"],
@@ -1696,7 +1696,7 @@
       id: "iso-alta-nr",
       cat: "Luce ed esposizione",
       titolo: "Ridurre il rumore ad alti ISO nella fotocamera (ISO alta NR)",
-      chiavi: ["riduzione rumore iso", "iso alta nr", "togliere grana in camera", "foto meno sgranate", "ridurre disturbo alti iso"],
+      chiavi: ["riduzione rumore iso", "iso alta nr", "ridurre rumore in camera", "ridurre grana menu", "ridurre disturbo alti iso"],
       breve: "Ammorbidisce la grana nelle foto JPEG scattate con ISO molto alti.",
       passi: [
         "Apri il percorso qui sotto.",
@@ -2097,6 +2097,479 @@
       trucco: "Nota: se poi formatti quella scheda SD, il file di backup sparisce insieme alle foto. Conservalo su una scheda di scorta o copialo sul PC.",
       pagine: [592],
       vedi: ["reset", "memorie", "tasti-personalizzati"]
+    },
+    /* ───────────── ALTRE FUNZIONI UFFICIALI DEL MANUALE A7 V ───────────── */
+    {
+      id: "compensazione-obiettivo",
+      cat: "Luce ed esposizione",
+      titolo: "Correzione automatica dell'obiettivo (Compens. obiet.)",
+      chiavi: ["compensazione obiettivo", "compens obiet", "vignettatura angoli scuri", "distorsione obiettivo", "aberrazione cromatica", "correggere bordi scuri"],
+      breve: "Corregge automaticamente gli angoli scuri (ombreggiatura), i bordi colorati e la distorsione degli obiettivi Sony.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Lascia Ombreggiatura, Aberraz. crom. e Distorsione su Automatico."
+      ],
+      dove: "MENU → Ripresa → Qualità im./Reg. → Compens. obiet.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.) → Voce 16 (Compens. obiet.)",
+      trucco: "Agisce sui file JPEG/HEIF; per i file RAW la correzione è salvata come dato utile per i programmi sul PC.",
+      pagine: [389],
+      vedi: ["raw-jpeg", "quale-obiettivo"]
+    },
+    {
+      id: "spazio-colore",
+      cat: "File, video e telefono",
+      titolo: "Spazio colore: scelgo sRGB o AdobeRGB?",
+      chiavi: ["spazio colore", "srgb o adobergb", "adobergb", "srgb", "colori spenti sul telefono", "profilo colore foto"],
+      breve: "Per telefono, web e stampe normali usa sempre sRGB; AdobeRGB serve solo a chi stampa in tipografia professionale.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Lascia sRGB (impostazione predefinita): i colori saranno giusti su tutti i telefoni e schermi."
+      ],
+      dove: "MENU → Ripresa → Qualità im./Reg. → Spazio colore",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.) → Voce 15 (Spazio colore)",
+      trucco: "Se metti AdobeRGB per sbaglio e guardi le foto sul telefono, i colori sembrano più spenti.",
+      pagine: [316],
+      vedi: ["raw-jpeg", "telefono"]
+    },
+    {
+      id: "hdr-raw-composito",
+      cat: "Scatto",
+      titolo: "Ripresa per HDR multi-scatto (Imp. Ripr. per HDR)",
+      chiavi: ["imp ripr per hdr", "ripr raw comp", "hdr raw composito", "4 8 16 scatti raw", "gamma dinamica estrema", "unire scatti hdr al pc"],
+      breve: "Scatta in sequenza 4, 8 o 16 foto RAW a esposizioni diverse da unire poi al computer con Imaging Edge Desktop.",
+      passi: [
+        "Metti la fotocamera su un treppiede.",
+        "Apri il percorso qui sotto e imposta Ripresa per HDR su Attiv.",
+        "Scegli il numero di scatti (4, 8 o 16) e premi il pulsante di scatto."
+      ],
+      dove: "MENU → Ripresa → Ripr. RAW comp. → Imp. Ripr. per HDR",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 6 (Ripr. RAW comp.) → Voce 2 (Imp. Ripr. per HDR)",
+      trucco: "La fotocamera non unisce i RAW da sola: per fonderli serve Imaging Edge Desktop sul PC. Se vuoi qualcosa di più rapido, usa il Bracketing.",
+      pagine: [303],
+      vedi: ["bracketing", "raw-jpeg"]
+    },
+    {
+      id: "copyright-exif",
+      cat: "File, video e telefono",
+      titolo: "Mettere il tuo nome dentro ogni foto (Informaz. copyright)",
+      chiavi: ["informaz copyright", "mettere mio nome nelle foto", "autore foto exif", "copyright fotocamera", "scrivere fotografo nei file"],
+      breve: "Puoi scrivere automaticamente il tuo nome e l'avviso di copyright dentro i dati di ogni foto che scatti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta Scrivi inf. copyright su Attiv. e inserisci il tuo nome in Nome fotografo."
+      ],
+      dove: "MENU → Ripresa → File → Informaz. copyright",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 3 (File) → Voce 5 (Informaz. copyright)",
+      trucco: "Non si vede sull'immagine (nessuna scritta sopra la foto), ma resta salvato nei dettagli del file.",
+      pagine: [530],
+      vedi: ["backup-impostazioni"]
+    },
+    {
+      id: "zoom-immagine-nitida",
+      cat: "Primi passi",
+      titolo: "Zoom digitale senza perdere troppa qualità (Intervallo Zoom)",
+      chiavi: ["intervallo zoom", "zoom immagine nitida", "clear image zoom", "zoomare di piu", "zoom digitale", "avvicinare senza teleobiettivo"],
+      breve: "Attivando Zoom imm. nitida puoi zoomare fino a 2x oltre l'obiettivo mantenendo una buona qualità in JPEG.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Zoom imm. nitida (invece di Solo zoom ottico) se vuoi arrivare un po' più vicino.",
+        "Poi usa la voce Zoom subito sopra nel menu per ingrandire."
+      ],
+      dove: "MENU → Ripresa → Zoom → Intervallo Zoom",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 9 (Zoom) → Voce 2 (Intervallo Zoom)",
+      trucco: "Funziona solo se scatti in JPEG o HEIF (non è disponibile quando scatti in RAW).",
+      pagine: [366],
+      vedi: ["quale-obiettivo", "apsc", "raw-jpeg"]
+    },
+    {
+      id: "timer-bulb",
+      cat: "Scatto",
+      titolo: "Pose lunghe oltre 30 secondi senza tenere premuto (Impost. timer BULB)",
+      chiavi: ["impost timer bulb", "posa bulb", "esposizione oltre 30 secondi", "scattare 60 secondi", "timer posa lunga", "bulb automatico"],
+      breve: "Imposti i secondi esatti (da 2 a 900 secondi) e la fotocamera apre e chiude da sola senza dover tenere il dito sul pulsante.",
+      passi: [
+        "Metti la manopola su M e gira il tempo di scatto oltre 30 secondi fino a leggere BULB.",
+        "Apri il percorso qui sotto, metti Timer BULB su Attiv. e scegli i secondi in Tempo di esposiz.",
+        "Premi una volta il pulsante di scatto: parte il conto alla rovescia sullo schermo."
+      ],
+      dove: "MENU → Esposizione/Colore → Esposizione → Impost. timer BULB",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 3 (Esposizione) → Voce 1 (Impost. timer BULB)",
+      trucco: "Usa sempre il treppiede, autoscatto 2 secondi e SteadyShot spento.",
+      pagine: [147],
+      vedi: ["scie", "lunga-esposizione-giorno", "fuochi"]
+    },
+    {
+      id: "ael-otturatore",
+      cat: "Luce ed esposizione",
+      titolo: "Bloccare o no la luce quando premi a metà (AEL con otturat.)",
+      chiavi: ["ael con otturat", "blocca esposizione a meta corsa", "cambia luce quando ricompongo", "esposizione cambia ricomponendo", "tasto scatto blocca luce"],
+      breve: "Decide se premendo a metà il pulsante di scatto la fotocamera blocca anche l'esposizione oppure continua a misurare la luce.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Automatico: blocca la luce solo in AF-S; Attiv.: la blocca sempre quando premi a metà; Disattiv.: continua a misurarla."
+      ],
+      dove: "MENU → Esposizione/Colore → Misurazione esp. → AEL con otturat.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 5 (Misurazione esp.) → Voce 4 (AEL con otturat.)",
+      trucco: "Se scatti con soggetti che entrano ed escono dall'ombra in AF continuo, Disattiv. o Automatico evitano foto troppo scure o bruciate.",
+      pagine: [241],
+      vedi: ["ael", "misurazione"]
+    },
+    {
+      id: "priorita-awb",
+      cat: "Luce ed esposizione",
+      titolo: "Bilanciamento bianco automatico: caldo o neutro (Imp. prio. in AWB)",
+      chiavi: ["imp prio in awb", "priorita bilanciamento bianco automatico", "mantenere luce calda lampadine", "bianchi piu bianchi in casa", "awb ambiente o bianco"],
+      breve: "Sotto luci artificiali gialle puoi decidere se mantenere l'atmosfera calda (Ambiente) o rendere i bianchi più neutri (Bianco).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Standard (equilibrato), Ambiente (tiene il tono caldo delle lampade) oppure Bianco (toglie il giallo)."
+      ],
+      dove: "MENU → Esposizione/Colore → Bilanc. bianco → Imp. prio. in AWB",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 7 (Bilanc. bianco) → Voce 2 (Imp. prio. in AWB)",
+      trucco: "Per cene a lume di candela o interni accoglienti, Ambiente conserva l'atmosfera calda.",
+      pagine: [254],
+      vedi: ["bianco", "buio-interni"]
+    },
+    {
+      id: "profilo-foto",
+      cat: "Luce ed esposizione",
+      titolo: "Cos'è 'Profilo foto' e perché in foto va lasciato spento?",
+      chiavi: ["profilo foto", "picture profile", "slog", "s-log", "colori grigi spenti sbiaditi", "disattivare profilo foto"],
+      breve: "Serve soprattutto ai videomaker professionisti (S-Log/HLG): se lo attivi per sbaglio nelle foto i colori vengono grigi e spenti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Per le foto normali assicurati che sia su Disattiv."
+      ],
+      dove: "MENU → Esposizione/Colore → Colore/Tonalità → Profilo foto",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 8 (Colore/Tonalità) → Voce 3 (Profilo foto)",
+      trucco: "Se vuoi cambiare stile e colori già pronti nelle tue foto, usa invece Asp. personale.",
+      pagine: [267],
+      vedi: ["aspetto-personale", "video"]
+    },
+    {
+      id: "priorita-afc",
+      cat: "Messa a fuoco",
+      titolo: "Scattare solo se è a fuoco o subito (Imp. priorità in AF-C)",
+      chiavi: ["imp priorita in af-c", "priorita af-c", "non scatta finche non e a fuoco", "scatta anche sfocato", "enfasi bilanc", "priorita scatto o fuoco"],
+      breve: "Decidi se in AF continuo la fotocamera deve aspettare che il soggetto sia nitido (AF) o scattare subito quando premi (Scatto).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli AF (meno foto sfocate), Scatto (non perdi l'attimo) oppure Enfasi bilanc. (una via di mezzo)."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → Imp. priorità in AF-C",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 3 (Imp. priorità in AF-C)",
+      trucco: "Per iniziare nello sport e con gli animali, Enfasi bilanc. o AF ti evitano raffiche intere fuori fuoco.",
+      pagine: [214],
+      vedi: ["fuoco-modo", "sport", "non-scatta"]
+    },
+    {
+      id: "limita-aree-af",
+      cat: "Messa a fuoco",
+      titolo: "Nascondere le aree di messa a fuoco che non usi (Lim. area mes. fco)",
+      chiavi: ["lim area mes fco", "limitare aree autofocus", "troppe aree di fuoco", "togliere aree af inutili", "scegliere aree fuoco preferite"],
+      breve: "Puoi togliere la spunta alle aree AF che non usi mai, così quando premi C2 scorri in un attimo solo le 2 o 3 che ti servono.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Togli la spunta dalle aree che non usi (es. tieni solo Ampia, Spot M e Inseguimento)."
+      ],
+      dove: "MENU → Messa a fuoco → Area mes. a fuo. → Lim. area mes. fco",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 2 (Lim. area mes. fco)",
+      trucco: "Rende velocissimo cambiare area di fuoco mentre scatti senza staccare l'occhio dal mirino.",
+      pagine: [194],
+      vedi: ["fuoco-area", "inseguimento"]
+    },
+    {
+      id: "circolazione-punto-af",
+      cat: "Messa a fuoco",
+      titolo: "Far passare il punto di fuoco da un bordo all'altro (Circ. pto ms. fco)",
+      chiavi: ["circ pto ms fco", "circolazione punto fuoco", "riquadro af passa da destra a sinistra", "spostare punto fuoco velocemente", "bordo opposto autofocus"],
+      breve: "Quando sposti il quadratino del fuoco fino al bordo destro e continui, salta subito sul bordo sinistro (e viceversa).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Circolaz. se vuoi che il punto di fuoco giri da un lato all'altro senza fermarsi ai bordi."
+      ],
+      dove: "MENU → Messa a fuoco → Area mes. a fuo. → Circ. pto ms. fco",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 11 (Circ. pto ms. fco)",
+      trucco: "Comodo quando usi Spot e il soggetto passa rapidamente da un lato all'altro dell'inquadratura.",
+      pagine: [195],
+      vedi: ["fuoco-area"]
+    },
+    {
+      id: "registra-area-af",
+      cat: "Messa a fuoco",
+      titolo: "Salvare un punto di fuoco preferito su un tasto (Registraz. area AF)",
+      chiavi: ["registraz area af", "memorizzare punto di fuoco", "richiamare punto af con un tasto", "salvare posizione fuoco", "punto fuoco su tasto"],
+      breve: "Salvi una posizione precisa del riquadro di fuoco e la richiami all'istante tenendo premuto un tasto personalizzato.",
+      passi: [
+        "Apri il percorso qui sotto e imposta su Attiv.",
+        "Scegli la posizione che vuoi e salva seguendo le istruzioni a schermo.",
+        "Assegna Area AF reg.+AF att. a un tasto personalizzato."
+      ],
+      dove: "MENU → Messa a fuoco → Area mes. a fuo. → Registraz. area AF",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 5 (Registraz. area AF)",
+      trucco: "Molto utile nello sport (es. sul canestro o sulla porta di calcio) per tornare al centro con un dito.",
+      pagine: [191],
+      vedi: ["tasti-personalizzati", "fuoco-area"]
+    },
+    {
+      id: "registra-visi",
+      cat: "Messa a fuoco",
+      titolo: "Far riconoscere per primi i visi della tua famiglia (Registrazione visi)",
+      chiavi: ["registrazione visi", "registrare volti", "priorita viso familiare", "riconoscere mia figlia prima degli altri", "memorizzare faccia"],
+      breve: "Puoi fotografare i volti delle persone a cui tieni così, in mezzo a un gruppo, la A7 V mette a fuoco loro per primi.",
+      passi: [
+        "Apri il percorso qui sotto e scegli Nuova registrazione.",
+        "Inquadra bene il viso della persona davanti e scatta per memorizzarlo.",
+        "Attiva Prior. viso regist. subito sotto nel menu."
+      ],
+      dove: "MENU → Messa a fuoco → Ricon. soggetto → Registrazione visi",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 3 (Ricon. soggetto) → Voce 6 (Registrazione visi)",
+      trucco: "Perfetto per feste, saggi o cerimonie con tante persone intorno al festeggiato.",
+      pagine: [184],
+      vedi: ["occhio", "ritratto"]
+    },
+    {
+      id: "back-button-focus",
+      cat: "Messa a fuoco",
+      titolo: "Mettere a fuoco solo col tasto AF-ON dietro (AF con p.scatto)",
+      chiavi: ["af con p scatto", "back button focus", "togliere autofocus dal pulsante di scatto", "fuoco solo con af-on", "separare fuoco dallo scatto"],
+      breve: "Disattivando l'autofocus dal pulsante di scatto principale, metti a fuoco solo quando premi AF-ON dietro col pollice.",
+      passi: [
+        "Apri il percorso qui sotto e imposta su Disattiv.",
+        "Da questo momento, il pulsante sopra serve solo a scattare; per mettere a fuoco premi AF-ON dietro."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → AF con p.scatto",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 9 (AF con p.scatto)",
+      trucco: "Amato da chi fotografa paesaggi o animali: metti a fuoco una volta con AF-ON e puoi riscattare senza che il fuoco riparta.",
+      pagine: [210],
+      vedi: ["tasti", "tasti-personalizzati"]
+    },
+    {
+      id: "fuoco-manuale-diretto-continuo",
+      cat: "Messa a fuoco",
+      titolo: "Ritoccare il fuoco a mano anche in AF continuo (F.co man. dir. cont.)",
+      chiavi: ["f co man dir cont", "ritoccare fuoco a mano in af-c", "anello fuoco funziona sempre", "full time dmf", "correggere fuoco dietro rami"],
+      breve: "Ti permette di girare l'anello dell'obiettivo per correggere il fuoco a mano in qualsiasi momento, anche in AF-C.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → F.co man. dir. cont.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 10 (F.co man. dir. cont.)",
+      trucco: "Utilissimo quando fotografi un uccello dietro ai rami e l'autofocus aggancia il ramo invece dell'uccello.",
+      pagine: [209],
+      vedi: ["fuoco-manuale", "fuoco-modo"]
+    },
+    {
+      id: "raggruppa-raffiche",
+      cat: "Primi passi",
+      titolo: "Raggruppare le foto della raffica in riproduzione (Visual. come gruppo)",
+      chiavi: ["visual come gruppo", "raggruppare raffiche", "troppe foto uguali quando rivedo", "vederne una per raffica", "cartella raffica"],
+      breve: "Mostra una sola immagine riassuntiva per ogni raffica invece di farti scorrere 50 scatti quasi identici.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. (poi in riproduzione premi al centro della rotellina su un gruppo per aprirlo)."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Visual. come gruppo",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.) → Voce 2 (Visual. come gruppo)",
+      trucco: "Rende comodissimo rivedere le foto dopo una giornata di sport o animali.",
+      pagine: [487],
+      vedi: ["raffica", "rivedere-cancellare"]
+    },
+    {
+      id: "salta-immagini",
+      cat: "Primi passi",
+      titolo: "Scorrere velocemente tra centinaia di foto (Impostaz. salto imm.)",
+      chiavi: ["impostaz salto imm", "saltare 10 foto alla volta", "scorrere velocemente le foto", "saltare per data", "troppe foto da sfogliare"],
+      breve: "Ti fa saltare di 10 o 100 foto alla volta (o da un giorno all'altro) girando la manopola anteriore mentre guardi le foto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli la manopola e imposta 10 immagini, 100 immagini oppure Per data."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Impostaz. salto imm.",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.) → Voce 7 (Impostaz. salto imm.)",
+      trucco: "Così quando hai 1.000 foto sulla scheda arrivi subito a quelle di ieri senza girare la rotellina all'infinito.",
+      pagine: [492],
+      vedi: ["rivedere-cancellare", "ritaglio-indice"]
+    },
+    {
+      id: "copia-tra-schede",
+      cat: "Primi passi",
+      titolo: "Copiare foto da una scheda all'altra in camera (Copia)",
+      chiavi: ["copiare foto tra schede", "copia slot 1 slot 2", "spostare foto sulla seconda sd", "duplicare foto su altra scheda", "copia su seconda scheda"],
+      breve: "Puoi copiare le foto dalla scheda nello Slot 1 alla scheda nello Slot 2 direttamente dentro la fotocamera, senza PC.",
+      passi: [
+        "Inserisci entrambe le schede negli slot.",
+        "Apri il percorso qui sotto, scegli le immagini o la data e conferma la copia."
+      ],
+      dove: "MENU → Riproduzione → Modifica → Copia",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 5 (Modifica) → Voce 3 (Copia)",
+      trucco: "Utile per fare al volo una copia delle foto migliori per un amico su una sua scheda SD.",
+      pagine: [506],
+      vedi: ["schede", "slot-registrazione"]
+    },
+    {
+      id: "modo-aeroplano",
+      cat: "Primi passi",
+      titolo: "Risparmiare batteria spegnendo Wi-Fi e Bluetooth (Modo Aeroplano)",
+      chiavi: ["modo aeroplano", "spegnere wifi bluetooth", "consuma batteria in borsa", "modalita aereo fotocamera", "disattivare wifi bluetooth"],
+      breve: "Spegne tutte le connessioni wireless (Wi-Fi e Bluetooth) quando non devi mandare foto al telefono.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. (ricorda di rimetterlo su Disattiv. quando vuoi collegare lo smartphone)."
+      ],
+      dove: "MENU → Rete → Opzione rete → Modo Aeroplano",
+      doveNum: "Scheda 7 · Rete (icona globo) → Gruppo 9 (Opzione rete) → Voce 1 (Modo Aeroplano)",
+      trucco: "In viaggio o in montagna allunga parecchio la durata della batteria.",
+      pagine: [545],
+      vedi: ["batteria", "telefono"]
+    },
+    {
+      id: "alimentazione-usb",
+      cat: "Primi passi",
+      titolo: "Usare la fotocamera collegata a una power bank (Alimentaz. con USB)",
+      chiavi: ["alimentaz con usb", "usare power bank mentre scatto", "alimentare fotocamera da usb", "lunghe sessioni senza scaricare batteria", "alimentazione continua usb"],
+      breve: "Permette di alimentare la fotocamera accesa tramite cavo USB-C collegato a una power bank o presa USB-PD.",
+      passi: [
+        "Assicurati che dentro ci sia comunque una batteria inserita.",
+        "Apri il percorso qui sotto e verifica che sia su Attiv.",
+        "Collega il cavo USB-C: la fotocamera usa la corrente esterna mentre scatti o filmi."
+      ],
+      dove: "MENU → Impostazione → USB → Alimentaz. con USB",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 11 (USB) → Voce 4 (Alimentaz. con USB)",
+      trucco: "Ricorda: finché la fotocamera è accesa si alimenta ma non ricarica la batteria interna; per ricaricarla spegnila.",
+      pagine: [566],
+      vedi: ["batteria", "intervallometro"]
+    },
+    {
+      id: "monitoraggio-luminoso",
+      cat: "Luce ed esposizione",
+      titolo: "Vedere al buio sullo schermo per inquadrare le stelle (Monitoraggio lumin.)",
+      chiavi: ["monitoraggio lumin", "bright monitoring", "schermo nero al buio totale", "vedere stelle sullo schermo", "inquadrare di notte"],
+      breve: "Aumenta al massimo la luminosità solo dell'anteprima sullo schermo (non della foto!) per permetterti di inquadrare nel buio totale.",
+      passi: [
+        "Assegna la funzione Monitoraggio lumin. a un tasto personalizzato (es. C1 o C4) dal percorso qui sotto.",
+        "Di notte, premi quel tasto per vedere alberi, montagne e orizzonte sullo schermo mentre inquadri.",
+        "Ripremi il tasto per tornare alla visione normale."
+      ],
+      dove: "MENU → Impostazione → Funz. personaliz. → Imp. T. pers./Man.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 3 (Funz. personaliz.) → Voce 2 (Imp. T. pers./Man.)",
+      trucco: "Funziona solo quando il modo di messa a fuoco è su manuale (MF) o in alcune condizioni specifiche.",
+      pagine: [401],
+      vedi: ["stelle", "tasti-personalizzati"]
+    },
+    {
+      id: "invertire-ghiere",
+      cat: "Primi passi",
+      titolo: "Invertire le manopole per diaframma e tempo (Ruota Av/Tv)",
+      chiavi: ["ruota av tv", "invertire manopole", "scambiare ghiera anteriore e posteriore", "cambiare diaframma con manopola dietro", "invertire ghiere"],
+      breve: "Puoi scambiare la funzione tra la manopola anteriore e quella posteriore L se sei abituato al contrario.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Normale oppure Invertita (o segui l'impostazione per ciascun modo)."
+      ],
+      dove: "MENU → Impostazione → Personalizz. man. → Ruota Av/Tv",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 4 (Personalizz. man.) → Voce 4 (Ruota Av/Tv)",
+      trucco: "Utile se arrivi da un'altra marca (es. Canon o Nikon) e sei abituato a girare la ghiera dietro per il diaframma.",
+      pagine: [452],
+      vedi: ["tasti", "tasti-personalizzati"]
+    },
+    {
+      id: "mia-manopola",
+      cat: "Primi passi",
+      titolo: "Dare una seconda funzione alle manopole (Imp. Mia manopola)",
+      chiavi: ["imp mia manopola", "mia manopola", "cambiare funzione ghiera temporaneamente", "personalizzare rotelline", "funzione temporanea manopola"],
+      breve: "Premendo un tasto personalizzato, le manopole cambiano funzione al volo (es. una regola subito gli ISO o il bilanciamento bianco).",
+      passi: [
+        "Apri il percorso qui sotto e imposta Mia manopola 1, 2 o 3.",
+        "Assegna Richiama Mia manopola 1 a un tasto personalizzato."
+      ],
+      dove: "MENU → Impostazione → Personalizz. man. → Imp. Mia manopola",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 4 (Personalizz. man.) → Voce 3 (Imp. Mia manopola)",
+      trucco: "Comodo per avere sempre a portata di dito una regolazione veloce senza aprire menu.",
+      pagine: [435],
+      vedi: ["tasti-personalizzati", "tasti"]
+    },
+    {
+      id: "mappatura-pixel",
+      cat: "Problemi",
+      titolo: "Puntini bianchi o rossi sempre nello stesso posto (Mappatura pixel)",
+      chiavi: ["mappatura pixel", "pixel bruciato", "puntino bianco fisso nelle foto", "puntino rosso sempre nello stesso punto", "hot pixel"],
+      breve: "Se vedi sempre un minuscolo puntino bianco, rosso o blu nello stesso identico punto di ogni foto, la fotocamera lo corregge da sola.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Seleziona Mappatura pixel e conferma (con obiettivo montato o tappo chiuso)."
+      ],
+      dove: "MENU → Impostazione → Opzione imp. → Mappatura pixel",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 13 (Opzione imp.) → Voce 4 (Mappatura pixel)",
+      trucco: "La fotocamera la fa anche in automatico ogni tanto quando la spegni (Mapp. pixel auto.).",
+      pagine: [582],
+      vedi: ["pulizia-sensore"]
+    },
+    {
+      id: "versione-firmware",
+      cat: "Primi passi",
+      titolo: "Controllare la versione del software / firmware (Versione)",
+      chiavi: ["versione firmware", "aggiornamento software a7 v", "che versione ho", "numero firmware corpo e obiettivo", "controllare firmware"],
+      breve: "Ti mostra la versione software della fotocamera e dell'obiettivo montato, per sapere se è aggiornata.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Leggi il numero indicato accanto a Corpo (e Obiettivo, se montato)."
+      ],
+      dove: "MENU → Impostazione → Opzione imp. → Versione",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 13 (Opzione imp.) → Voce 5 (Versione)",
+      trucco: "Prima di fare un aggiornamento firmware dal sito Sony, fai sempre un backup delle tue impostazioni sulla scheda SD.",
+      pagine: [583],
+      vedi: ["backup-impostazioni"]
+    },
+    {
+      id: "modo-flash",
+      cat: "File, video e telefono",
+      titolo: "Scegliere come scatta il flash: Auto, Riempimento, Sinc. lenta (Modo flash)",
+      chiavi: ["modo flash", "flash di riempimento", "sincronizzazione lenta", "flash seconda tendina", "flash disattivato", "impostazioni flash"],
+      breve: "Quando monti un flash sulla slitta sopra, qui scegli se usarlo sempre (Riempim.), al buio (Sinc. lenta) o sulla scia finale (Post.).",
+      passi: [
+        "Monta un flash compatibile sulla slitta superiore.",
+        "Apri il percorso qui sotto e scegli il modo desiderato (di base Riempim. o Auto)."
+      ],
+      dove: "MENU → Esposizione/Colore → Flash → Modo flash",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 6 (Flash) → Voce 1 (Modo flash)",
+      trucco: "Flash di riempimento (Riempim.) è ottimo di giorno in controluce per schiarire il viso senza cambiare la luce del cielo.",
+      pagine: [373],
+      vedi: ["flash", "controluce"]
+    },
+    {
+      id: "schermo-capovolto",
+      cat: "Primi passi",
+      titolo: "Capovolgere lo schermo per selfie o riprese dall'alto (Dir. monitor capov.)",
+      chiavi: ["dir monitor capov", "schermo capovolto", "monitor sottosopra", "schermo per selfie", "specchiare monitor"],
+      breve: "Decide se ruotare automaticamente l'immagine quando giri lo schermo snodabile verso di te.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Lascia su Automatico se vuoi che si giri da solo quando fai un autoritratto o vlog."
+      ],
+      dove: "MENU → Impostazione → Mirino/Monitor → Dir. monitor capov.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 7 (Mirino/Monitor) → Voce 7 (Dir. monitor capov.)",
+      trucco: "Lo schermo snodabile della A7 V si apre di lato e ruota in avanti: ottimo anche per inquadrare rasoterra o sopra la folla.",
+      pagine: [459],
+      vedi: ["mirino-monitor", "riflessi-acqua"]
+    },
+    {
+      id: "richiamare-impostazioni-al-volo",
+      cat: "Primi passi",
+      titolo: "Cambiare tutte le impostazioni tenendo premuto un tasto (Reg. imp. ripr. perso.)",
+      chiavi: ["reg imp ripr perso", "richiamare impostazioni con un tasto", "impostazioni temporanee su tasto", "passare subito a sport con un dito", "tasto impostazioni emergenza"],
+      breve: "Salvi un pacchetto di impostazioni (es. 1/2000, AF-C, raffica) e lo attivi all'istante solo finché tieni premuto un tasto personalizzato.",
+      passi: [
+        "Imposta modo, tempo, diaframma e fuoco come vuoi per le emergenze.",
+        "Apri il percorso qui sotto e salva in 1, 2 o 3.",
+        "Assegna Rich. imp. pers. a un tasto (es. AF-ON o C1)."
+      ],
+      dove: "MENU → Ripresa → Modo ripresa → Reg. imp. ripr. perso.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 4 (Modo ripresa) → Voce 6 (Reg. imp. ripr. perso.)",
+      trucco: "Appena lasci il tasto, la A7 V torna esattamente alle impostazioni di prima: perfetto se stai facendo un paesaggio e passa un'aquila.",
+      pagine: [432],
+      vedi: ["memorie", "tasti-personalizzati"]
     }
   ];
 
