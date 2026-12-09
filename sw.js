@@ -1,6 +1,6 @@
 // Fa funzionare l'app senza internet. Prima la rete (così gli aggiornamenti arrivano subito), poi la copia salvata.
 // Se aggiungi un file all'app, mettilo in FILE e aumenta il numero di versione.
-const CACHE = "a7v-gastone-v24";
+const CACHE = "a7v-gastone-v25";
 const FILE = ["./", "index.html", "css/stile.css", "js/app.js", "js/cerca.js", "js/voce.js", "data/schede.js",
   "img/sfondo.svg", "img/icona-192.png", "img/icona-512.png", "manifest.webmanifest",
   "img/guida/a7v-anteriore.png", "img/guida/a7v-posteriore.png", "img/guida/a7v-superiore.png",

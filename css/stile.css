@@ -26,7 +26,7 @@ body {
   position: fixed;
   inset: 0;
   top: calc(52px + env(safe-area-inset-top));
-  background: url("../img/sfondo.svg?v=24") center top / cover no-repeat;
+  background: url("../img/sfondo.svg?v=25") center top / cover no-repeat;
   z-index: -1;
   transition: opacity .4s;
 }
