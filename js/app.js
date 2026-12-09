@@ -5,12 +5,42 @@
   const SCHEDE = window.SCHEDE;
   const indice = window.Cerca.creaIndice(SCHEDE);
   const perId = new Map(SCHEDE.map(s => [s.id, s]));
-  const SUGGERITE = ["inizio", "iso-auto", "modi", "alte-luci", "ritratto", "mosso"];
+  const SUGGERITE = ["controllo-prima-di-uscire", "inizio", "iso-auto", "modi", "alte-luci", "ritratto"];
   const CHIAVE_SENZA = "a7v-domande-senza-risposta";
+  const CHIAVE_FAV = "a7v-preferiti";
 
   const $ = id => document.getElementById(id);
   const chat = $("chat"), scorri = $("scorri"), campo = $("domanda"), finestra = $("indice"), voceBtn = $("voce-btn");
+  const filtraIndice = $("filtra-indice"), visore = $("visore"), visoreImg = $("visore-img"), visoreDidascalia = $("visore-didascalia");
   let bottoneVoceAttivo = null, fermaAscolto = null;
+
+  function caricaPreferiti() {
+    try { return new Set(JSON.parse(localStorage.getItem(CHIAVE_FAV)) || []); } catch { return new Set(); }
+  }
+  const preferiti = caricaPreferiti();
+  function salvaPreferiti() {
+    try { localStorage.setItem(CHIAVE_FAV, JSON.stringify([...preferiti])); } catch { /* memoria non disponibile */ }
+  }
+  function bottonePreferito(id) {
+    const attivo = preferiti.has(id);
+    const b = el("button", "btn-fav" + (attivo ? " attivo" : ""), attivo ? "⭐" : "☆");
+    b.type = "button";
+    b.dataset.favId = id;
+    b.setAttribute("aria-label", attivo ? "Togli dai preferiti" : "Salva nei preferiti");
+    b.addEventListener("click", () => {
+      if (preferiti.has(id)) preferiti.delete(id);
+      else preferiti.add(id);
+      salvaPreferiti();
+      const ora = preferiti.has(id);
+      document.querySelectorAll(`[data-fav-id="${id}"]`).forEach(x => {
+        x.textContent = ora ? "⭐" : "☆";
+        x.classList.toggle("attivo", ora);
+        x.setAttribute("aria-label", ora ? "Togli dai preferiti" : "Salva nei preferiti");
+      });
+      if (finestra.open) riempiIndice(filtraIndice.value);
+    });
+    return b;
+  }
 
   function fermaLettura() {
     window.Voce?.ferma();
@@ -70,13 +100,16 @@
     const r = el("article", "msg risposta");
     const testa = el("div", "testa-risposta");
     testa.append(el("h3", "", s.titolo));
+    const azioni = el("div", "azioni-risposta");
+    azioni.append(bottonePreferito(s.id));
     if (window.Voce?.letturaSupportata()) {
       const btn = el("button", "btn-ascolta", "🔊 Ascolta");
       btn.type = "button";
       btn.addEventListener("click", () => avviaLettura(btn, testoDaLeggere(s)));
-      testa.append(btn);
+      azioni.append(btn);
       if (autoLeggi) setTimeout(() => avviaLettura(btn, testoDaLeggere(s)), 80);
     }
+    testa.append(azioni);
     r.append(testa, el("p", "breve", s.breve));
 
     if (s.immagini && s.immagini.length) {
@@ -86,6 +119,12 @@
         img.src = item.src;
         img.alt = item.didascalia || s.titolo;
         img.loading = "lazy";
+        img.addEventListener("click", () => {
+          visoreImg.src = item.src;
+          visoreImg.alt = img.alt;
+          visoreDidascalia.textContent = item.didascalia || s.titolo;
+          visore.showModal();
+        });
         fig.append(img);
         if (item.didascalia) fig.append(el("figcaption", "", item.didascalia));
         r.append(fig);
@@ -168,14 +207,35 @@
     }
   }
 
-  function riempiIndice() {
+  function rigaIndice(s) {
+    const riga = el("div", "riga-voce");
+    riga.append(bottoneScheda(s, "voce"), bottonePreferito(s.id));
+    return riga;
+  }
+
+  function riempiIndice(filtro) {
     const elenco = $("elenco");
     elenco.textContent = "";
-    for (const cat of new Set(SCHEDE.map(s => s.cat))) {
-      elenco.append(el("h3", "", cat));
-      SCHEDE.filter(s => s.cat === cat).forEach(s => elenco.append(bottoneScheda(s, "voce")));
+    const q = String(filtro || "").trim().toLowerCase();
+    const corrisponde = s => !q || s.titolo.toLowerCase().includes(q) || s.cat.toLowerCase().includes(q) || s.chiavi.some(c => c.toLowerCase().includes(q));
+
+    const fav = SCHEDE.filter(s => preferiti.has(s.id) && corrisponde(s));
+    if (fav.length) {
+      elenco.append(el("h3", "", "⭐ I tuoi preferiti"));
+      fav.forEach(s => elenco.append(rigaIndice(s)));
     }
-    const lista = senzaRisposta();
+
+    let trovate = fav.length;
+    for (const cat of new Set(SCHEDE.map(s => s.cat))) {
+      const voci = SCHEDE.filter(s => s.cat === cat && corrisponde(s));
+      if (!voci.length) continue;
+      trovate += voci.length;
+      elenco.append(el("h3", "", cat));
+      voci.forEach(s => elenco.append(rigaIndice(s)));
+    }
+    if (!trovate) elenco.append(el("p", "nota", "Nessun argomento trovato per questa ricerca."));
+
+    const lista = q ? [] : senzaRisposta();
     if (lista.length) {
       elenco.append(el("h3", "", "Domande senza risposta"));
       elenco.append(el("p", "nota", "Copiale e mandale a chi cura il manuale."));
@@ -199,14 +259,25 @@
     chiedi(domanda);
   });
 
-  $("apri-indice").addEventListener("click", () => { riempiIndice(); finestra.showModal(); finestra.scrollTop = 0; });
-  $("chiudi-indice").addEventListener("click", () => finestra.close());
-  $("home").addEventListener("click", () => {
+  function tornaHome() {
     fermaLettura();
     chat.textContent = "";
     document.body.classList.remove("in-chat");
     scorri.scrollTop = 0;
+  }
+
+  $("apri-indice").addEventListener("click", () => {
+    filtraIndice.value = "";
+    riempiIndice("");
+    finestra.showModal();
+    finestra.scrollTop = 0;
   });
+  filtraIndice.addEventListener("input", () => riempiIndice(filtraIndice.value));
+  $("chiudi-indice").addEventListener("click", () => finestra.close());
+  $("chiudi-visore").addEventListener("click", () => visore.close());
+  visore.addEventListener("click", e => { if (e.target === visore) visore.close(); });
+  $("home").addEventListener("click", tornaHome);
+  $("torna-home").addEventListener("click", tornaHome);
 
   if (voceBtn && window.Voce) {
     const statoVoce = $("stato-voce");

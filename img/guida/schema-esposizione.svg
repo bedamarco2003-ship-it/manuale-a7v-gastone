@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185">
+  <rect width="600" height="185" rx="12" fill="#ffffff"/>
+  <text x="300" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1a1a1f">ESPOSIMETRO (M.M. / COMPENSAZIONE): DOVE PUNTARE</text>
+
+  <rect x="40" y="54" width="520" height="58" rx="10" fill="#121318"/>
+  <!-- tacche -->
+  <g font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#b9b4a9">
+    <text x="90" y="88">−2</text>
+    <text x="195" y="88">−1</text>
+    <text x="300" y="88" fill="#4cd964" font-size="19">0</text>
+    <text x="405" y="88">+1</text>
+    <text x="510" y="88">+2</text>
+  </g>
+  <polygon points="300,58 293,48 307,48" fill="#4cd964"/>
+
+  <text x="95" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#1a1a1f">Troppo scura</text>
+  <text x="95" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555">Ombre nere</text>
+
+  <text x="300" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#218c3a">Esposizione giusta</text>
+  <text x="300" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555">Equilibrata</text>
+
+  <text x="505" y="140" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#c93b2b">Troppo chiara</text>
+  <text x="505" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#555">Zone bruciate</text>
+</svg>

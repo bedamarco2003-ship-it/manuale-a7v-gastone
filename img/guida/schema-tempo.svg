@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 215">
+  <rect width="600" height="215" rx="12" fill="#ffffff"/>
+  <text x="300" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1a1a1f">IL TEMPO DI SCATTO: FERMARE O MOSTRARE IL MOVIMENTO</text>
+
+  <!-- 1/1000 -->
+  <rect x="25" y="48" width="260" height="145" rx="12" fill="#f5f6fa" stroke="#d5d8e2"/>
+  <text x="155" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#f07a28">1/1000 s</text>
+  <circle cx="155" cy="116" r="20" fill="#1e2028"/>
+  <text x="155" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1a1a1f">Azione congelata</text>
+  <text x="155" y="179" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#555">Bambini, sport, cani, uccelli</text>
+
+  <!-- 1/15 -->
+  <rect x="315" y="48" width="260" height="145" rx="12" fill="#f5f6fa" stroke="#d5d8e2"/>
+  <text x="445" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#2c3e50">1/15 s – 2 s</text>
+  <ellipse cx="415" cy="116" rx="22" ry="15" fill="#b0b5c0" opacity=".45"/>
+  <ellipse cx="445" cy="116" rx="22" ry="15" fill="#6f7685" opacity=".65"/>
+  <circle cx="475" cy="116" r="18" fill="#1e2028"/>
+  <text x="445" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1a1a1f">Scia e movimento</text>
+  <text x="445" y="179" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#555">Cascate effetto seta (con treppiede)</text>
+</svg>

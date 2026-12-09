@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230">
+  <rect width="600" height="230" rx="12" fill="#ffffff"/>
+  <text x="300" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1a1a1f">IL DIAFRAMMA: NUMERO PICCOLO = BUCO GRANDE</text>
+
+  <!-- F1.8 -->
+  <g transform="translate(150,110)">
+    <circle r="58" fill="#1e2028" stroke="#f07a28" stroke-width="3"/>
+    <circle r="44" fill="#fff7e6"/>
+    <text y="6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1a1a1f">F1.8</text>
+  </g>
+  <text x="150" y="190" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1a1a1f">Entra tanta luce</text>
+  <text x="150" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#555">Sfondo molto sfocato (ritratti)</text>
+
+  <!-- F11 -->
+  <g transform="translate(450,110)">
+    <circle r="58" fill="#1e2028" stroke="#888" stroke-width="3"/>
+    <circle r="15" fill="#fff7e6"/>
+    <text y="-30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff">F11</text>
+  </g>
+  <text x="450" y="190" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1a1a1f">Entra poca luce</text>
+  <text x="450" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#555">Tutto nitido (paesaggi, gruppi)</text>
+</svg>

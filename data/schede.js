@@ -184,7 +184,7 @@
       id: "modi",
       cat: "Modi della manopola",
       titolo: "AUTO, P, A, S, M: quale modo uso e quando?",
-      chiavi: ["modi di scatto", "modo di scatto", "quale modo", "p a s m", "manopola del modo", "differenza tra a s m", "modalita"],
+      chiavi: ["modi di scatto", "modo di scatto", "quale modo", "auto quale modo uso", "p a s m", "manopola del modo", "differenza tra a s m", "modalita"],
       breve: "Scegli in base a cosa ti interessa controllare.",
       immagini: [
         { src: "img/guida/manopola-modi.png", didascalia: "Manopola del modo: AUTO, P, A, S, M e memorie 1, 2, 3 (Guida Sony, pag. 67)." }
@@ -390,6 +390,9 @@
       titolo: "La foto è troppo chiara o troppo scura: come correggo?",
       chiavi: ["troppo scura", "troppo chiara", "schiarire", "scurire", "compensazione esposizione", "esposizione", "sottoesposta", "piu luminosa"],
       breve: "Usa la compensazione dell'esposizione: + schiarisce, − scurisce.",
+      immagini: [
+        { src: "img/guida/schema-esposizione.svg", didascalia: "Scala dell'esposizione: 0 è il centro, − scurisce e + schiarisce." }
+      ],
       passi: [
         "Premi il tasto al centro della manopola posteriore R per sbloccarla.",
         "Girala verso + o − e guarda lo schermo.",
@@ -548,7 +551,7 @@
       id: "fuoco-manuale",
       cat: "Messa a fuoco",
       titolo: "Come metto a fuoco a mano?",
-      chiavi: ["fuoco manuale", "mf", "anello di messa a fuoco", "focus manuale", "dmf"],
+      chiavi: ["fuoco manuale", "a mano", "metto a fuoco a mano", "mf", "anello di messa a fuoco", "focus manuale", "dmf"],
       breve: "Scegli Mes. fuo. man. e gira l'anello dell'obiettivo.",
       passi: [
         "Modo messa a fuoco: Mes. fuo. man. (se l'obiettivo ha l'interruttore AF/MF, usa quello).",
@@ -1229,6 +1232,9 @@
       titolo: "Cos'è il diaframma (f/2.8, f/8...) e cosa cambia?",
       chiavi: ["cos'e il diaframma", "cosa significa f2.8", "numero f piccolo o grande", "apertura diaframma", "differenza tra f2.8 e f8", "piu piccolo il numero piu sfoca"],
       breve: "È l'apertura dentro l'obiettivo: regola quanta luce entra e quanto viene sfocato lo sfondo.",
+      immagini: [
+        { src: "img/guida/schema-diaframma.svg", didascalia: "F1.8 lascia passare tanta luce e sfoca lo sfondo; F11 tiene tutto nitido." }
+      ],
       impostazioni: [
         ["Numero piccolo (F1.8, F2.8)", "entra tanta luce e lo sfondo dietro si sfoca molto"],
         ["Numero medio (F5.6, F8)", "nitido quasi tutto, ideale per gruppi e paesaggi"],
@@ -1244,6 +1250,9 @@
       titolo: "Cos'è il tempo di scatto (1/1000, 1/30...)?",
       chiavi: ["cos'e il tempo di scatto", "velocita dell'otturatore", "cosa significa 1/1000", "tempo lungo o corto", "tempo veloce o lento", "frazioni di secondo"],
       breve: "È per quanto tempo resta aperto l'otturatore: decide se fermi il movimento o se viene mosso.",
+      immagini: [
+        { src: "img/guida/schema-tempo.svg", didascalia: "1/1000 congela chi corre; 1/15 mostra il movimento (serve treppiede)." }
+      ],
       impostazioni: [
         ["Tempo veloce (1/1000, 1/500)", "congela chi corre, bambini, sport e uccelli"],
         ["Tempo medio (1/125, 1/60)", "va bene per persone ferme e passeggiate"],
@@ -1949,6 +1958,87 @@
       trucco: "Se ti appoggi con i gomiti al busto o a una colonna riesci a scattare nitido anche a 1/30 o 1/15 con gli ISO più bassi.",
       consiglio: true,
       vedi: ["silenzioso", "illuminatore-af", "buio-interni"]
+    },
+    /* ───────────── CONTROLLI RAPIDI E DUBBI DA NEOFITA ───────────── */
+    {
+      id: "controllo-prima-di-uscire",
+      cat: "Primi passi",
+      titolo: "Prima di uscire: controllo lampo in 30 secondi",
+      chiavi: ["cosa controllo prima di uscire", "controllo prima di scattare", "checklist uscita", "preparare fotocamera prima di uscire", "errori da non fare prima di scattare", "impostazioni da controllare"],
+      breve: "Cinque controlli veloci per non rovinare un'intera uscita per un'impostazione dimenticata dal giorno prima.",
+      impostazioni: [
+        ["1. Batteria e scheda", "controlla carica e che la scheda SD sia dentro lo Slot 1"],
+        ["2. Manopola del modo", "su A (o su 1, se hai salvato le tue preferite)"],
+        ["3. ISO", "rimetti su ISO AUTO (non lasciarli fissi a 6400 dalla sera prima)"],
+        ["4. Compensazione (manopola R)", "rimetti su 0 (non lasciarla a −1.7 dal tramonto)"],
+        ["5. Fuoco e scatto", "AF continuo (non MF) e scatto Singolo (non autoscatto 10s)"]
+      ],
+      trucco: "Se ti abitui a controllare questi 5 punti appena accendi la A7 V, non sbagli mai una gita.",
+      consiglio: true,
+      vedi: ["inizio", "memorie", "scatta-senza-scheda"]
+    },
+    {
+      id: "rotellina-bloccata",
+      cat: "Problemi",
+      titolo: "La manopola destra dietro (R) è bloccata e non gira!",
+      chiavi: ["rotellina bloccata", "manopola destra non gira", "manopola r bloccata", "non riesco a girare la ghiera compensazione", "sbloccare manopola posteriore"],
+      breve: "È normale: quella manopola ha un tasto di blocco al centro per non spostarla per sbaglio.",
+      passi: [
+        "Premi una volta il tasto piccolo al centro della manopola posteriore R.",
+        "Quando il tasto è sollevato e vedi la linea bianca, la manopola è sbloccata e gira.",
+        "Quando hai finito, puoi ripremerlo per bloccarla di nuovo."
+      ],
+      trucco: "Se invece sono bloccate tutte le ghiere insieme, tieni premuto il tasto Fn (o MENU + Fn per 5 secondi) per sbloccare tutto.",
+      pagine: [47, 454],
+      vedi: ["tasti", "compensazione", "blocco-comandi"]
+    },
+    {
+      id: "esposimetro-mm",
+      cat: "Luce ed esposizione",
+      titolo: "Cos'è la scala −2 .. 0 .. +2 in basso sullo schermo (M.M.)?",
+      chiavi: ["scala -2 0 +2", "indicatore mm", "misurato manualmente", "cosa vuol dire m m", "esposimetro in manuale", "numerino che lampeggia in basso"],
+      breve: "È l'esposimetro quando scatti in Modo M: ti dice se la foto sta venendo troppo scura (−), giusta (0) o troppo chiara (+).",
+      immagini: [
+        { src: "img/guida/schema-esposizione.svg", didascalia: "0 indica esposizione equilibrata; verso + è più chiara, verso − è più scura." }
+      ],
+      impostazioni: [
+        ["Verso − (es. −1.7)", "foto scura: apri il diaframma, rallenta il tempo o alza gli ISO"],
+        ["Su 0", "luce equilibrata secondo la fotocamera"],
+        ["Verso + (es. +1.3)", "foto chiara o bruciata: chiudi il diaframma o velocizza il tempo"]
+      ],
+      trucco: "Se in Modo M hai impostato ISO AUTO, la scritta M.M. non compare perché ci pensa la fotocamera a portare la luce sullo zero.",
+      pagine: [143],
+      vedi: ["modo-m", "compensazione", "istogramma"]
+    },
+    {
+      id: "schermo-diverso-telefono",
+      cat: "Problemi",
+      titolo: "Sul display della fotocamera è bella, sul telefono sembra diversa",
+      chiavi: ["foto diversa sul telefono", "schermo troppo luminoso", "sul monitor della camera sembra piu chiara", "colori diversi sul pc", "luminosita display inganna"],
+      breve: "Lo schermo della fotocamera può ingannare se è regolato troppo luminoso (es. su Tempo soleggiato) o se guardi l'anteprima di un file RAW.",
+      passi: [
+        "Al chiuso imposta Luminosità monitor su Manuale (MENU → Impostazione → Mirino/Monitor → Luminosità monitor), non lasciarla su Tempo solegg.",
+        "Per giudicare la luce vera, fidati dell'istogramma più che dei tuoi occhi sullo schermo.",
+        "Ricorda che i file RAW sul PC o telefono appaiono più piatti finché non li regoli (i JPEG sono già pronti)."
+      ],
+      pagine: [307, 553],
+      vedi: ["mirino-monitor", "istogramma", "raw-jpeg"]
+    },
+    {
+      id: "backup-impostazioni",
+      cat: "Primi passi",
+      titolo: "Salvare tutte le impostazioni sulla scheda (Salv./Caric. impost.)",
+      chiavi: ["salvare configurazione su scheda", "salvo impostazioni sulla scheda", "salvare impostazioni sulla scheda sd", "backup impostazioni", "salv caric impost", "non perdere i menu impostati", "caricare impostazioni salvate"],
+      breve: "Quando hai sistemato menu, tasti e memorie come ti piacciono, puoi salvarli su un file nella scheda SD.",
+      passi: [
+        "Inserisci una scheda nello Slot 1 e apri il percorso qui sotto.",
+        "Scegli Salvare per creare una copia di sicurezza sulla scheda.",
+        "Se in futuro fai un reset o pasticci qualcosa, torna qui e scegli Caricare."
+      ],
+      dove: "MENU → Impostazione → Reim./Salva imp. → Salv./Caric. impost.",
+      trucco: "Nota: se poi formatti quella scheda SD, il file di backup sparisce insieme alle foto. Conservalo su una scheda di scorta o copialo sul PC.",
+      pagine: [592],
+      vedi: ["reset", "memorie", "tasti-personalizzati"]
     }
   ];
 

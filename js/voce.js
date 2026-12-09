@@ -95,7 +95,8 @@
     [/Tempo solegg\./gi, "Tempo soleggiato"],
     [/Istogramma & Liv\./gi, "Istogramma e livella"],
     [/Modo mes\. a fuo\./gi, "Modo messa a fuoco"],
-    [/Area mes\. a fuo\./gi, "Area messa a fuoco"]
+    [/Area mes\. a fuo\./gi, "Area messa a fuoco"],
+    [/M\.M\./g, "misurato manualmente"]
   ];
 
   const ABBREVIAZIONI_PAROLE = {
@@ -199,6 +200,7 @@
     let out = String(testo || "")
       .replace(/💡/g, "")
       .replace(/→/g, ", poi ")
+      .replace(/\s*\.\.+\s*/g, ", ")
       .replace(/\s·\s/g, ", ");
 
     for (const [re, espanso] of ABBREVIAZIONI_COMPOSTE) {

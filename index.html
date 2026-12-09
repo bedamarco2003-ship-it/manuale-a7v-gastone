@@ -11,14 +11,17 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="img/icona-192.png">
   <link rel="apple-touch-icon" href="img/icona-192.png">
-  <link rel="stylesheet" href="css/stile.css?v=18">
+  <link rel="stylesheet" href="css/stile.css?v=20">
 </head>
 <body>
   <div id="sfondo" aria-hidden="true"></div>
 
   <header>
     <button id="home" class="titolo" type="button">IL MANUALE A7 V <span>PER GASTONE</span></button>
-    <button id="apri-indice" class="chip" type="button">Argomenti</button>
+    <div class="azioni-testa">
+      <button id="torna-home" class="chip" type="button" aria-label="Torna alla schermata iniziale">‹ Home</button>
+      <button id="apri-indice" class="chip" type="button">Argomenti</button>
+    </div>
   </header>
 
   <main id="scorri">
@@ -43,12 +46,21 @@
       <h2>Argomenti</h2>
       <button id="chiudi-indice" class="chip" type="button">Chiudi</button>
     </div>
+    <input id="filtra-indice" type="search" placeholder="Cerca tra tutti gli argomenti…" aria-label="Cerca tra gli argomenti">
     <div id="elenco"></div>
   </dialog>
 
-  <script src="data/schede.js?v=18"></script>
-  <script src="js/cerca.js?v=18"></script>
-  <script src="js/voce.js?v=18"></script>
-  <script src="js/app.js?v=18"></script>
+  <dialog id="visore">
+    <div class="testa">
+      <span id="visore-didascalia"></span>
+      <button id="chiudi-visore" class="chip" type="button">Chiudi</button>
+    </div>
+    <img id="visore-img" alt="">
+  </dialog>
+
+  <script src="data/schede.js?v=20"></script>
+  <script src="js/cerca.js?v=20"></script>
+  <script src="js/voce.js?v=20"></script>
+  <script src="js/app.js?v=20"></script>
 </body>
 </html>
