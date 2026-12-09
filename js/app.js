@@ -55,7 +55,8 @@
     const parti = [s.titolo, s.breve];
     if (s.impostazioni) parti.push(s.impostazioni.map(([k, v]) => `${k}: ${v}`).join(". "));
     if (s.passi) parti.push(s.passi.join(" "));
-    if (s.dove) parti.push("Dove si trova: " + s.dove);
+    if (s.doveNum) parti.push("Dove si trova: " + s.doveNum);
+    else if (s.dove) parti.push("Dove si trova: " + s.dove);
     if (s.trucco) parti.push("Consiglio: " + s.trucco);
     return parti.join(". ");
   }
@@ -149,6 +150,7 @@
       r.append(ol);
     }
     if (s.dove) r.append(el("h4", "", "Dove si trova"), el("p", "dove", s.dove));
+    if (s.doveNum) r.append(el("p", "dove-num", "📍 " + s.doveNum));
     if (s.trucco) r.append(el("p", "trucco", "💡 " + s.trucco));
 
     const fonti = [];

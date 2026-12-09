@@ -26,7 +26,7 @@ body {
   position: fixed;
   inset: 0;
   top: calc(52px + env(safe-area-inset-top));
-  background: url("../img/sfondo.svg?v=23") center top / cover no-repeat;
+  background: url("../img/sfondo.svg?v=24") center top / cover no-repeat;
   z-index: -1;
   transition: opacity .4s;
 }
@@ -166,6 +166,16 @@ body.in-chat #benvenuto { display: none; }
   border-radius: 10px;
   padding: 10px 12px;
   font-size: 15px;
+}
+.risposta .dove-num {
+  margin-top: 6px;
+  background: rgba(240, 122, 40, .12);
+  border: 1px solid rgba(240, 122, 40, .35);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 14px;
+  color: var(--luce);
+  line-height: 1.4;
 }
 .risposta .trucco { margin-top: 14px; border-left: 3px solid var(--luce); padding-left: 10px; color: var(--luce); }
 .risposta .fonte { margin-top: 12px; font-size: 12px; color: var(--tenue); }

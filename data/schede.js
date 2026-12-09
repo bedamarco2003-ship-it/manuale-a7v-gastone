@@ -88,6 +88,7 @@
         "Scegli la nuova funzione."
       ],
       dove: "MENU → Impostazione → Funz. personaliz. → Imp. T. pers./Man.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 3 (Funz. personaliz.)",
       trucco: "Utile: assegnare 'AF ricon. soggetto' al tasto AEL, per agganciare l'occhio quando lo tieni premuto.",
       pagine: [79, 433],
       vedi: ["occhio"]
@@ -107,6 +108,7 @@
         "Quando serve, gira la manopola del modo su quel numero."
       ],
       dove: "MENU → Ripresa → Modo ripresa → Mem. imp. ripr.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 4 (Modo ripresa) → Voce 2 (Mem. imp. ripr.)",
       trucco: "Idea: 1 = ritratti, 2 = bambini e sport, 3 = paesaggi.",
       pagine: [437, 438],
       vedi: ["ritratto", "sport", "paesaggio"]
@@ -144,6 +146,7 @@
         "Con due schede puoi registrare la stessa foto su entrambe, come copia di sicurezza."
       ],
       dove: "MENU → Ripresa → Supporti → Imp. supp. registr.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 2 (Supporti) → Voce 4 (Imp. supp. registr.: Comm. aut. sc. mult.)",
       pagine: [99, 104, 105],
       vedi: ["formattare"]
     },
@@ -155,6 +158,7 @@
       breve: "Formattare cancella TUTTO per sempre: prima salva le foto sul computer.",
       passi: ["Salva le foto altrove.", "Apri il percorso qui sotto.", "Scegli lo slot e conferma."],
       dove: "MENU → Ripresa → Supporti → Formatta",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 2 (Supporti) → Voce 1 (Formatta)",
       trucco: "Formatta sempre nella fotocamera, non nel computer.",
       pagine: [516],
       vedi: ["schede"]
@@ -289,6 +293,7 @@
         ["Sera, concerti", "ISO 3200–12800"]
       ],
       dove: "Tasto ISO (lato destro della rotellina), oppure MENU → Esposizione/Colore → Esposizione → ISO",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 3 (Esposizione) → Voce 2 (ISO)",
       trucco: "Meglio una foto con un po' di grana che una foto mossa.",
       consiglio: true,
       pagine: [244],
@@ -311,6 +316,7 @@
         "Di fabbrica va da 100 a 12800: per iniziare va bene così."
       ],
       dove: "MENU → Esposizione/Colore → Esposizione → ISO → ISO AUTO",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 3 (Esposizione) → Voce 2 (ISO)",
       trucco: "Se le foto in A vengono mosse, alza la velocità con 'ISO AUTO Min. VO'.",
       consiglio: true,
       pagine: [244, 246, 247, 687],
@@ -327,6 +333,7 @@
         "Persone ferme: scegli Veloce. Bambini: scegli un tempo fisso, per esempio 1/500."
       ],
       dove: "MENU → Esposizione/Colore → Esposizione → ISO AUTO Min. VO",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 3 (Esposizione) → Voce 2 (ISO)",
       trucco: "Se la luce è pochissima e gli ISO arrivano al massimo, il tempo rallenta comunque.",
       pagine: [247],
       vedi: ["iso-auto", "mosso"]
@@ -349,6 +356,7 @@
         ["Formato", "RAW o RAW & JPEG"]
       ],
       dove: "Zebre: MENU → Esposizione/Colore → Vis. mot. zebrato. Misurazione: MENU → Esposizione/Colore → Misurazione esp. → Modo mis.esp.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 1 (Visualiz. simbolo)",
       trucco: "Con la misurazione Highlight il soggetto può venire scuro: è normale, lo schiarisci dopo. Il sole o un lampione possono restare bianchi.",
       consiglio: true,
       pagine: [229, 231, 236, 243],
@@ -362,6 +370,7 @@
       breve: "Righe a strisce che compaiono dove l'immagine è molto chiara. Nella foto non restano.",
       passi: ["Apri il percorso qui sotto.", "Metti Vis. mot. zebrato su Attiv.", "Scegli il livello: 100+ avvisa quando stai per bruciare."],
       dove: "MENU → Esposizione/Colore → Vis. mot. zebrato",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 1 (Visualiz. simbolo)",
       pagine: [243],
       vedi: ["alte-luci", "istogramma"]
     },
@@ -381,6 +390,7 @@
         "Per vederlo premi DISP finché compare."
       ],
       dove: "Se non compare: MENU → Impostazione → Funz. personaliz. → DISP (Vis. sch.) e metti la spunta su Istogramma.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 3 (Funz. personaliz.)",
       pagine: [80, 231],
       vedi: ["alte-luci"]
     },
@@ -399,6 +409,7 @@
         "Alla fine riportala a 0."
       ],
       dove: "MENU → Esposizione/Colore → Comp. esposiz.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 4 (Comp. esposiz.)",
       trucco: "Non funziona in AUTO. In M funziona solo con ISO AUTO.",
       pagine: [229, 230],
       vedi: ["alte-luci", "controluce"]
@@ -417,6 +428,7 @@
         ["Highlight", "protegge le parti chiare"]
       ],
       dove: "MENU → Esposizione/Colore → Misurazione esp. → Modo mis.esp.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 5 (Misurazione esp.)",
       pagine: [236],
       vedi: ["alte-luci", "concerto"]
     },
@@ -438,6 +450,7 @@
       breve: "DRO (Ottimizz. gm. din.) schiarisce da solo le ombre nelle foto JPEG.",
       passi: ["Lascia Automatico per iniziare.", "Se serve di più, prova i livelli da 1 a 5."],
       dove: "MENU → Esposizione/Colore → Colore/Tonalità → Ottimizz. gm. din.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 8 (Colore/Tonalità) → Voce 1 (Ottimizz. gm. din.)",
       trucco: "Livelli alti possono aumentare la grana.",
       pagine: [235],
       vedi: ["controluce", "alte-luci"]
@@ -456,6 +469,7 @@
         ["Lampadine calde", "A incandescenza"]
       ],
       dove: "MENU → Esposizione/Colore → Bilanc. bianco",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 7 (Bilanc. bianco)",
       trucco: "Scattando in RAW lo puoi correggere dopo senza problemi.",
       pagine: [249],
       vedi: ["raw-jpeg", "tramonto"]
@@ -476,6 +490,7 @@
         ["Mes. fuo. man.", "giri tu l'anello"]
       ],
       dove: "Tasto Fn, oppure MENU → Messa a fuoco → AF/MF → Modo mes. a fuo.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 1 (Modo mes. a fuo.)",
       trucco: "Se non vuoi pensarci: AF continuo.",
       consiglio: true,
       pagine: [159],
@@ -495,6 +510,7 @@
         ["Inseguimento", "aggancia il soggetto e lo segue (solo con AF continuo)"]
       ],
       dove: "Tasto C2, oppure MENU → Messa a fuoco → Area mes. a fuo.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 1 (Area mes. a fuoco)",
       trucco: "Se mette a fuoco lo sfondo o un ramo davanti: passa a Spot e mettilo sul soggetto.",
       pagine: [161, 162],
       vedi: ["inseguimento", "fuoco-modo"]
@@ -511,6 +527,7 @@
         "Premi a metà il pulsante: vedrai il riquadro sull'occhio."
       ],
       dove: "MENU → Messa a fuoco → Ricon. soggetto",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 3 (Ricon. soggetto) → Voce 1 (Ricon. sogg. in AF)",
       trucco: "Se aggancia il soggetto sbagliato, scegli il tipo preciso invece di Automatico. Occhiali da sole, capelli o poca luce lo mettono in difficoltà.",
       pagine: [170, 173, 174],
       vedi: ["ritratto", "animali", "tasti-personalizzati"]
@@ -527,6 +544,7 @@
         "Metti il riquadro sul soggetto, premi a metà e tieni premuto."
       ],
       dove: "MENU → Messa a fuoco → Area mes. a fuo.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 1 (Area mes. a fuoco)",
       trucco: "Con il tocco attivo puoi anche toccare il soggetto sullo schermo.",
       pagine: [161, 166],
       vedi: ["sport", "raffica", "occhio"]
@@ -559,6 +577,7 @@
         "Ingrandisci l'immagine per controllare il dettaglio."
       ],
       dove: "MENU → Messa a fuoco → AF/MF → Modo mes. a fuo.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 1 (Modo mes. a fuo.)",
       pagine: [159, 168],
       vedi: ["fuochi", "stelle", "macro"]
     },
@@ -578,6 +597,7 @@
         ["Forcella di messa a fuoco", "più foto con fuoco diverso, per macro"]
       ],
       dove: "Lato sinistro della rotellina, oppure MENU → Ripresa → Modo avanzam.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 5 (Modo avanzam.) → Voce 1 (Modo avanzam.)",
       pagine: [273],
       vedi: ["raffica", "autoscatto", "modi"]
     },
@@ -633,6 +653,7 @@
         "Inquadra tenendo premuto a metà; quando accade l'azione premi fino in fondo e trovi salvato anche l'attimo precedente."
       ],
       dove: "MENU → Ripresa → Modo avanzam. → Impost. pre-acquisiz.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 5 (Modo avanzam.)",
       trucco: "Perfetto per uccelli che decollano, tuffi o candeline. Spegnila quando non ti serve perché consuma più batteria, scalda prima e riempie la scheda in fretta.",
       pagine: [281, 282],
       vedi: ["raffica", "silenzioso", "animali"]
@@ -655,6 +676,7 @@
       breve: "Meccanico per l'uso normale e col flash; elettronico per il silenzio e la raffica veloce.",
       passi: ["Per il silenzio, attiva il Modo silenzioso."],
       dove: "MENU → Ripresa → Scatto/Silenz. → Impost. modo sil.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 7 (Scatto/Silenz.)",
       trucco: "Con l'elettronico non funziona il flash, e sotto luci al neon o LED possono comparire bande: in quel caso torna al meccanico.",
       pagine: [347, 349, 350],
       vedi: ["sfarfallio", "concerto"]
@@ -667,6 +689,7 @@
       breve: "Le luci artificiali lampeggiano: attiva l'anti-flicker.",
       passi: ["Usa l'otturatore meccanico.", "Attiva Ripr. anti-flicker.", "Premi a metà e controlla che compaia l'icona."],
       dove: "MENU → Ripresa → Scatto/Silenz. → Impost. anti-flicker",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 7 (Scatto/Silenz.)",
       pagine: [358],
       vedi: ["silenzioso"]
     },
@@ -677,6 +700,7 @@
       chiavi: ["stabilizzatore", "stabilizzazione", "steadyshot", "treppiede", "a cosa serve steadyshot", "togliere il tremolio", "quando disattivare stabilizzatore"],
       breve: "Acceso a mano libera, spento sul treppiede.",
       dove: "MENU → Ripresa → Stabilizz. imm. → SteadyShot (se l'obiettivo ha un interruttore, si usa quello)",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 8 (Stabilizz. imm.)",
       trucco: "Compensa il tremolio delle tue mani, NON il movimento del soggetto.",
       pagine: [383],
       vedi: ["mosso"]
@@ -1008,6 +1032,7 @@
       breve: "Puoi ripristinare: le foto sulla scheda NON si cancellano.",
       passi: ["Apri il percorso qui sotto.", "Scegli 'Riprist. impost. fotocamera' (azzera le impostazioni di ripresa).", "'Inizializzazione' azzera proprio tutto."],
       dove: "MENU → Impostazione → Reim./Salva imp. → Ripristino impostaz.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 2 (Reim./Salva imp.)",
       pagine: [594],
       vedi: ["inizio"]
     },
@@ -1025,6 +1050,7 @@
         ["Tipo di RAW", "Compresso(HQ) è un buon compromesso"]
       ],
       dove: "MENU → Ripresa → Qualità im./Reg. → Impostaz. qual. imm.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.)",
       trucco: "Per aprire i RAW serve un programma adatto (Sony offre Imaging Edge Desktop).",
       pagine: [307, 309],
       vedi: ["alte-luci"]
@@ -1041,6 +1067,7 @@
         "Apri l'app e segui le istruzioni per l'abbinamento."
       ],
       dove: "MENU → Rete → Coll/Ripr. rem. → Conn. smartphone",
+      doveNum: "Scheda 7 · Rete (icona globo) → Gruppo 1 (Coll/Ripr. rem.)",
       trucco: "L'app serve anche come telecomando.",
       pagine: [597, 600, 603],
       vedi: []
@@ -1065,6 +1092,7 @@
         ["4K a 120p", "possibile solo con inquadratura ritagliata (APS-C/S35)"]
       ],
       dove: "MENU → Ripresa → Qualità im./Reg.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.)",
       trucco: "In Italia usa PAL (25/50p) per evitare sfarfallii con le luci di casa.",
       consiglio: true,
       pagine: [115, 317, 331],
@@ -1085,6 +1113,7 @@
         "Premi MOVIE."
       ],
       dove: "MENU → Ripresa → Qualità im./Reg. → Impostazioni L&R",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.)",
       trucco: "Il rallentatore non registra l'audio.",
       pagine: [151, 322],
       vedi: ["video"]
@@ -1140,6 +1169,7 @@
       chiavi: ["data", "ora sbagliata", "orologio", "lingua", "fuso orario", "ora legale"],
       breve: "Sono nel menu Impostazione.",
       dove: "MENU → Impostazione → Fuso orario/Data",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 1 (Fuso orario/Data)",
       pagine: [573, 574],
       vedi: []
     },
@@ -1155,6 +1185,7 @@
         "Puoi allungare il tempo prima dello spegnimento dal menu qui sotto."
       ],
       dove: "MENU → Impostazione → Opzione imp. al. → Temp. ali. DIS. auto.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 9 (Opzione imp. al.)",
       trucco: "Se è nero solo lo schermo, guarda nel mirino o premi DISP.",
       pagine: [80, 561],
       vedi: ["batteria"]
@@ -1341,6 +1372,7 @@
         "Per la livella: mentre inquadri, premi in alto sulla rotellina dietro (DISP) finché compare l'indicatore di livellamento (diventa verde quando è dritto)."
       ],
       dove: "MENU → Ripresa → Visualizz. ripresa → Vis. linea griglia",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 10 (Visualizz. ripresa)",
       trucco: "La griglia dei terzi aiuta a non mettere sempre il soggetto al centro e a tenere dritto l'orizzonte.",
       pagine: [80, 395, 396],
       vedi: ["tasti", "architettura"]
@@ -1356,6 +1388,7 @@
         "Se fuori al sole non vedi bene lo schermo: imposta Luminosità monitor su Tempo solegg."
       ],
       dove: "MENU → Impostazione → Mirino/Monitor → Sel. mirino/monitor",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 7 (Mirino/Monitor) → Voce 1 (Sel. mirino/monitor)",
       trucco: "Ricorda di rimettere Luminosità monitor su Manuale quando rientri al chiuso, altrimenti consuma più batteria.",
       pagine: [457, 553],
       vedi: ["diottria", "si-spegne"]
@@ -1372,6 +1405,7 @@
         "Con la fotocamera rivolta verso il basso, togli l'obiettivo e soffia delicatamente con una pompetta ad aria (mai soffiare con la bocca)."
       ],
       dove: "MENU → Impostazione → Opzione imp. → Funz. anti-polvere → Pulizia del sensore",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 9 (Opzione imp. al.)",
       trucco: "Non toccare mai il sensore con le dita o con panni qualsiasi.",
       pagine: [38],
       vedi: ["obiettivo"]
@@ -1388,6 +1422,7 @@
         "Se vuoi, spingendo a destra sulla rotellina puoi regolare contrasto, saturazione e nitidezza."
       ],
       dove: "MENU → Esposizione/Colore → Colore/Tonalità → Asp. personale",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 8 (Colore/Tonalità) → Voce 2 (Asp. personale)",
       trucco: "Se scatti in RAW+JPEG, l'effetto si vede subito sul JPEG ma il RAW conserva comunque tutti i colori originali.",
       pagine: [264],
       vedi: ["raw-jpeg", "bianco"]
@@ -1403,6 +1438,7 @@
         "Imposta su Attiv. e scegli il livello: Basso, Medio o Alto."
       ],
       dove: "MENU → Esposizione/Colore → Colore/Tonalità → Effetto pelle morb.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 8 (Colore/Tonalità) → Voce 4 (Effetto pelle morb.)",
       trucco: "Funziona solo quando scatti in JPEG o HEIF (non si applica se scatti solo in RAW).",
       pagine: [272],
       vedi: ["ritratto", "raw-jpeg"]
@@ -1418,6 +1454,7 @@
         "Scegli tra 3:2 (usa tutto il sensore), 4:3, 16:9 (schermo TV/telefono) o 1:1 (quadrato)."
       ],
       dove: "MENU → Ripresa → Qualità im./Reg. → Rapp.aspetto",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.)",
       trucco: "Se scatti in 3:2 puoi sempre ritagliare dopo senza perdere nulla all'inizio; 16:9 e 1:1 tagliano già in ripresa.",
       pagine: [313],
       vedi: ["raw-jpeg", "ritaglio-indice"]
@@ -1433,6 +1470,7 @@
         "Scegli Slot 1, Slot 2, Registr. simult. (copia identica su tutte e due) oppure Ordin.to registr. (formati diversi sui due slot)."
       ],
       dove: "MENU → Ripresa → Supporti → Imp. supp. registr. → Supp. registraz.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 2 (Supporti) → Voce 4 (Imp. supp. registr.: Comm. aut. sc. mult.)",
       trucco: "Per eventi importanti come cerimonie o viaggi, Registr. simult. ti mette al sicuro se una scheda si guasta.",
       pagine: [517],
       vedi: ["schede", "formattare"]
@@ -1449,6 +1487,7 @@
         "Tieni premuto il pulsante di scatto finché non ha finito tutta la serie."
       ],
       dove: "MENU → Ripresa → Modo avanzam. → Modo avanzam.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 5 (Modo avanzam.) → Voce 6 (Impostaz. bracketing)",
       trucco: "Utile quando hai un cielo molto luminoso e un primo piano scuro e non sei sicuro dell'esposizione.",
       pagine: [286],
       vedi: ["avanzamento", "alte-luci"]
@@ -1465,6 +1504,7 @@
         "Premi il pulsante di scatto per avviare la sequenza."
       ],
       dove: "MENU → Ripresa → Modo avanzam. → Funz. ripr. interv.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 5 (Modo avanzam.)",
       trucco: "Se vuoi direttamente un video accelerato già pronto in camera, usa invece la manopola su S&Q (vedi Time-lapse).",
       pagine: [299],
       vedi: ["rallentatore"]
@@ -1481,6 +1521,7 @@
         "Scegli Eff. imp. disattiv. se usi un flash da studio in manuale e lo schermo diventa troppo buio per inquadrare."
       ],
       dove: "MENU → Ripresa → Visualizz. ripresa → Imp. vis. Live View",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 10 (Visualizz. ripresa)",
       trucco: "Se vedi l'icona VIEW barrata sullo schermo, la luminosità che vedi non corrisponde alla foto finale.",
       pagine: [397],
       vedi: ["modo-m", "flash"]
@@ -1497,6 +1538,7 @@
         "Scegli Col. eff. contorno (es. Rosso o Giallo, molto visibili) e Liv. eff. contorno su Medio."
       ],
       dove: "MENU → Messa a fuoco → Visual. eff. cont.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 5 (Visual. eff. cont.)",
       trucco: "Fantastico per macro, stelle, o obiettivi vintage messi a fuoco a mano.",
       pagine: [228],
       vedi: ["fuoco-manuale", "ingrandimento-fuoco"]
@@ -1513,6 +1555,7 @@
         "Gira l'anello dell'obiettivo finché il dettaglio è perfetto, poi scatta."
       ],
       dove: "MENU → Messa a fuoco → Assis. mes. a fuo. → Ingrandim. mes. fuo.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 4 (Assis. mes. a fuo.)",
       trucco: "Se attivi Ing. mes. fc. in MF, l'immagine si ingrandisce da sola appena tocchi l'anello del fuoco.",
       pagine: [222],
       vedi: ["fuoco-manuale", "focus-peaking"]
@@ -1531,6 +1574,7 @@
         "Scegli Automatico se vuoi aiuto al buio, oppure Disattiv. se dà fastidio alle persone (o a teatro/cerimonie)."
       ],
       dove: "MENU → Messa a fuoco → AF/MF → Illuminatore AF",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 6 (Illuminatore AF)",
       trucco: "Funziona solo in AF singolo (AF-S) o con soggetto fermo, non durante l'inseguimento in AF continuo.",
       pagine: [215],
       vedi: ["non-mette-a-fuoco", "silenzioso"]
@@ -1546,6 +1590,7 @@
         "Scegli Automatico (di solito prende l'occhio più vicino a te), Occhio destro oppure Occhio sinistro."
       ],
       dove: "MENU → Messa a fuoco → Ricon. soggetto → Sel. occh. dx/sx",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 3 (Ricon. soggetto)",
       trucco: "Nei ritratti di profilo, scegli l'occhio più vicino all'obiettivo.",
       pagine: [178],
       vedi: ["occhio", "ritratto"]
@@ -1561,6 +1606,7 @@
         "Sullo schermo di ripresa, l'icona in alto a destra ti fa scegliere tra Messa a fuoco tattile, Inseguim. tattile o Otturatore tattile."
       ],
       dove: "MENU → Impostazione → Funzion. tattile → Funzionamen. tattile",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 5 (Funzion. tattile)",
       trucco: "Se tocchi lo schermo per sbaglio col naso mentre guardi nel mirino, puoi disattivare il touch qui.",
       pagine: [334],
       vedi: ["fuoco-area", "inseguimento"]
@@ -1576,6 +1622,7 @@
         "Scegli 2 sec., 5 sec., 10 sec. oppure Disattiv."
       ],
       dove: "MENU → Impostazione → Opzione visualiz. → Revis.autom.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 8 (Opzione visualiz.)",
       trucco: "Mettere 2 sec. è comodo per controllare al volo; Disattiv. fa risparmiare batteria e ti lascia subito pronto a riscattare.",
       pagine: [393],
       vedi: ["rivedere-cancellare"]
@@ -1591,6 +1638,7 @@
         "Per il suono quando accendi o spegni: apri Segnale audio (i./f.) e scegli Disattiv."
       ],
       dove: "MENU → Impostazione → Opzione suono → Segnali audio (ripr.)",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 10 (Opzione suono) → Voce 3 (Segnali audio (ripr.))",
       trucco: "In AF continuo (AF-C) il bip di messa a fuoco non suona mai. Con Modo silenzioso attivo tutti i bip si spengono da soli.",
       pagine: [576, 577],
       vedi: ["silenzioso"]
@@ -1607,6 +1655,7 @@
         "Per sbloccare, tieni premuto di nuovo Fn."
       ],
       dove: "MENU → Impostazione → Personalizz. man. → Blocco parti operaz.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 4 (Personalizz. man.)",
       trucco: "Per bloccare quasi tutto subito, tieni premuti insieme MENU e Fn per 5 secondi.",
       pagine: [454],
       vedi: ["tasti", "menu-fn"]
@@ -1622,6 +1671,7 @@
         "Scegli le foto da proteggere e conferma."
       ],
       dove: "MENU → Riproduzione → Selez./Promem. → Proteggi",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 3 (Selez./Promem.)",
       trucco: "Attenzione: la formattazione della scheda cancella comunque tutto, anche le foto protette!",
       pagine: [494],
       vedi: ["rivedere-cancellare", "formattare"]
@@ -1637,6 +1687,7 @@
         "Per ritagliare un JPEG: apri MENU → Riproduzione → Modifica → Ritaglio, scegli la foto e inquadra il taglio."
       ],
       dove: "MENU → Riproduzione → Opzione ripr. → Indice immagini",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.)",
       trucco: "Il ritaglio salva una foto nuova e lascia intatto l'originale; non funziona sui file RAW.",
       pagine: [483, 501],
       vedi: ["rivedere-cancellare", "raw-jpeg"]
@@ -1652,6 +1703,7 @@
         "Scegli Normale (standard) o Basso (più dettagli, meno effetto 'plastica') oppure Disattiv."
       ],
       dove: "MENU → Ripresa → Qualità im./Reg. → ISO alta NR",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 1 (Qualità im./Reg.)",
       trucco: "Agisce sui file JPEG/HEIF; se scatti in RAW puoi pulire la grana molto meglio al computer.",
       pagine: [391],
       vedi: ["grana", "iso", "raw-jpeg"]
@@ -1667,6 +1719,7 @@
         "Imposta su Abilita."
       ],
       dove: "MENU → Ripresa → Scatto/Silenz. → Scatta senza ob.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 7 (Scatto/Silenz.)",
       trucco: "Con obiettivi completamente manuali dovrai regolare diaframma sull'obiettivo e messa a fuoco a mano.",
       pagine: [356],
       vedi: ["non-scatta", "focus-peaking"]
@@ -1682,6 +1735,7 @@
         "Imposta su Disabilita: così se manca la scheda non ti fa scattare e te ne accorgi subito."
       ],
       dove: "MENU → Ripresa → Scatto/Silenz. → Scatta senza scheda",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 7 (Scatto/Silenz.)",
       trucco: "Tienilo sempre su Disabilita per non rischiare di fare un'intera uscita convinto di salvare le foto.",
       pagine: [357],
       vedi: ["schede", "non-scatta"]
@@ -1697,6 +1751,7 @@
         "Se usi tempi molto veloci (es. 1/4000) a F1.4 o F1.8 e vedi lo sfocato tagliato, imposta su Disattiv. oppure usa Ottur.re elettron."
       ],
       dove: "MENU → Ripresa → Scatto/Silenz. → Ottur. a tend. ant. el.",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 7 (Scatto/Silenz.)",
       trucco: "Disattivalo anche se monti obiettivi di altre marche con adattatore e vedi la foto esposta a metà.",
       pagine: [355],
       vedi: ["silenzioso", "sfondo-sfocato"]
@@ -2036,6 +2091,7 @@
         "Se in futuro fai un reset o pasticci qualcosa, torna qui e scegli Caricare."
       ],
       dove: "MENU → Impostazione → Reim./Salva imp. → Salv./Caric. impost.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 2 (Reim./Salva imp.)",
       trucco: "Nota: se poi formatti quella scheda SD, il file di backup sparisce insieme alle foto. Conservalo su una scheda di scorta o copialo sul PC.",
       pagine: [592],
       vedi: ["reset", "memorie", "tasti-personalizzati"]
