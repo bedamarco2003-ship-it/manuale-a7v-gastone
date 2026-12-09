@@ -10,7 +10,8 @@
     "quanto quello quella questo questa se si sia sono su sul sulla sui te ti tu tra fra un una uno uso usare usa uso " +
     "va vanno viene vengono vorrei voglio devo deve serve meglio bene sempre mai molto tanto troppo cioe gastone ciao " +
     "impostazioni impostazione impostare imposto settaggi settaggio consigli consiglio ottenere scattare scatto scatti " +
-    "foto fotografia fotografare fotocamera macchina sony a7 a7v v mettere metto metti funziona perche sola solo vedo attivo").split(" "));
+    "foto fotografia fotografare fotocamera macchina sony a7 a7v v mettere metto metti funziona perche sola solo vedo attivo " +
+    "scusa dimmi spiegami capire sapere aiuto aiutami favore").split(" "));
 
   // parola scritta dall'utente -> parola usata nelle schede
   const SINONIMI = {

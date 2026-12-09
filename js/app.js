@@ -55,6 +55,7 @@
     const parti = [s.titolo, s.breve];
     if (s.impostazioni) parti.push(s.impostazioni.map(([k, v]) => `${k}: ${v}`).join(". "));
     if (s.passi) parti.push(s.passi.join(" "));
+    if (s.dove) parti.push("Dove si trova: " + s.dove);
     if (s.trucco) parti.push("Consiglio: " + s.trucco);
     return parti.join(". ");
   }
@@ -278,6 +279,13 @@
   visore.addEventListener("click", e => { if (e.target === visore) visore.close(); });
   $("home").addEventListener("click", tornaHome);
   $("torna-home").addEventListener("click", tornaHome);
+
+  window._chiudiLivello = () => {
+    if (visore.open) { visore.close(); return true; }
+    if (finestra.open) { finestra.close(); return true; }
+    if (document.body.classList.contains("in-chat")) { tornaHome(); return true; }
+    return false;
+  };
 
   if (voceBtn && window.Voce) {
     const statoVoce = $("stato-voce");
