@@ -397,8 +397,8 @@
     {
       id: "compensazione",
       cat: "Luce ed esposizione",
-      titolo: "La foto è troppo chiara o troppo scura: come correggo?",
-      chiavi: ["troppo scura", "troppo chiara", "schiarire", "scurire", "compensazione esposizione", "esposizione", "sottoesposta", "piu luminosa"],
+      titolo: "Esposizione: foto troppo chiara o troppo scura, come correggo?",
+      chiavi: ["foto chiara", "troppo scura", "troppo chiara", "immagine troppo chiara", "schiarire", "scurire", "compensazione esposizione", "esposizione", "sottoesposta", "piu luminosa"],
       breve: "Usa la compensazione dell'esposizione: + schiarisce, − scurisce.",
       immagini: [
         { src: "img/guida/schema-esposizione.svg", didascalia: "Scala dell'esposizione: 0 è il centro, − scurisce e + schiarisce." }
@@ -500,7 +500,7 @@
       id: "fuoco-area",
       cat: "Messa a fuoco",
       titolo: "Area di messa a fuoco: Ampia, Zona, Spot?",
-      chiavi: ["area di messa a fuoco", "area fuoco", "punto di fuoco", "ampia", "zona", "spot di fuoco", "mette a fuoco la cosa sbagliata", "mette a fuoco lo sfondo", "spostare il punto di fuoco"],
+      chiavi: ["area di messa a fuoco", "area fuoco", "punto di fuoco", "trovare punto di fuoco", "ampia", "zona", "spot di fuoco", "mette a fuoco la cosa sbagliata", "mette a fuoco lo sfondo", "spostare il punto di fuoco"],
       breve: "Decidi dove la fotocamera deve cercare il fuoco.",
       impostazioni: [
         ["Ampia", "sceglie lei in tutto lo schermo"],
@@ -519,7 +519,7 @@
       id: "occhio",
       cat: "Messa a fuoco",
       titolo: "Come metto a fuoco l'occhio (persone, animali, uccelli)?",
-      chiavi: ["occhio", "occhi", "eye af", "riconoscimento soggetto", "riconoscimento uccello", "riconoscimento volatile", "riconoscimento animale", "riconoscimento persone", "af-c riconoscimento", "riconosce il viso", "volto", "faccia", "soggetto da riconoscere"],
+      chiavi: ["occhio", "occhi", "eye af", "riconoscimento soggetto", "riconoscimento uccello", "riconoscimento volatile", "riconoscimento animale", "occhio del cane", "riconoscimento persone", "af-c riconoscimento", "riconosce il viso", "volto", "faccia", "soggetto da riconoscere"],
       breve: "La A7 V riconosce da sola il soggetto: basta attivarlo e dirle cosa cercare.",
       passi: [
         "Metti Ricon. sogg. in AF su Attiv.",
@@ -811,7 +811,7 @@
       id: "sport",
       cat: "Come ottenere...",
       titolo: "Bambini che corrono, sport: soggetto fermo nella foto",
-      chiavi: ["sport", "bambini che corrono", "bambino", "figlio", "nipote", "calcio", "movimento", "bloccare il movimento", "partita", "corsa"],
+      chiavi: ["sport", "bambini che corrono", "bambino", "figlio", "nipote", "calcio", "movimento", "tasto menu movimento", "bloccare il movimento", "partita", "corsa"],
       breve: "Tempo veloce, fuoco continuo, raffica.",
       impostazioni: [
         ["Modo", "S"],
@@ -1530,7 +1530,7 @@
       id: "focus-peaking",
       cat: "Messa a fuoco",
       titolo: "Evidenziare a colori cosa è a fuoco in manuale (Visual. eff. cont.)",
-      chiavi: ["focus peaking", "contorni colorati fuoco", "visual eff cont", "vedere cosa e a fuoco in manuale", "picco messa a fuoco", "aiuto fuoco manuale"],
+      chiavi: ["focus peaking", "contorni colorati fuoco", "visual eff cont", "vedere cosa e a fuoco in manuale", "picco messa a fuoco", "aiuto fuoco manuale", "trovare aiuto fuoco manuale"],
       breve: "Colora di rosso, giallo o blu i bordi delle cose che sono esattamente a fuoco mentre giri l'anello sull'obiettivo.",
       passi: [
         "Apri il percorso qui sotto.",
@@ -2570,6 +2570,455 @@
       trucco: "Appena lasci il tasto, la A7 V torna esattamente alle impostazioni di prima: perfetto se stai facendo un paesaggio e passa un'aquila.",
       pagine: [432],
       vedi: ["memorie", "tasti-personalizzati"]
+    },
+    /* ───────────── ULTERIORI FUNZIONI UFFICIALI A7 V ───────────── */
+    {
+      id: "passo-esposizione",
+      cat: "Luce ed esposizione",
+      titolo: "Regolare gli scatti di luce EV: 0.3 EV o 0.5 EV (Passo esposiz.)",
+      chiavi: ["passo esposiz", "incremento stop 0.3 0.5", "passi diaframma tempo", "mezzi stop o terzi di stop", "regolazione fine stop"],
+      breve: "Sceglie di quanto cambia la luce ogni volta che giri di uno scatto le manopole (0.3 EV è più preciso, 0.5 EV più veloce).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Lascia 0.3EV (impostazione standard più precisa) oppure scegli 0.5EV."
+      ],
+      dove: "MENU → Esposizione/Colore → Comp. esposiz. → Passo esposiz.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 4 (Comp. esposiz.) → Voce 2 (Passo esposiz.)",
+      trucco: "Con 0.3EV tre scatti della manopola equivalgono a raddoppiare o dimezzare la luce (1 stop).",
+      pagine: [233],
+      vedi: ["compensazione", "modo-m"]
+    },
+    {
+      id: "taratura-esposimetro",
+      cat: "Luce ed esposizione",
+      titolo: "Taratura fine dell'esposimetro (Rettifica std. esp.)",
+      chiavi: ["rettifica std esp", "tarare esposimetro", "foto sempre leggermente scure", "calibrazione esposizione", "correzione permanente esposimetro"],
+      breve: "Permette di spostare in modo fisso il punto zero dell'esposimetro se trovi che la camera tende sempre a schiarire o scurire.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli il modo di misurazione e regola da -1 EV a +1 EV (di base va lasciato a 0)."
+      ],
+      dove: "MENU → Esposizione/Colore → Comp. esposiz. → Rettifica std. esp.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 4 (Comp. esposiz.) → Voce 3 (Rettifica std. esp.)",
+      trucco: "Per schiarire o scurire una singola scena usa sempre la manopola R (Comp. esposiz.), non questa voce fissa.",
+      pagine: [234],
+      vedi: ["compensazione", "misurazione"]
+    },
+    {
+      id: "visi-misurazione-multipla",
+      cat: "Luce ed esposizione",
+      titolo: "Dare priorità al viso quando misura la luce (Visi mis. es. multi.)",
+      chiavi: ["visi mis es multi", "luce sul viso in multipla", "esposizione sui volti", "viso scuro in gruppo", "priorita volto esposimetro"],
+      breve: "Quando la misurazione è su Multipla, dà più importanza alla luminosità dei visi riconosciuti rispetto allo sfondo.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Tieni su Attiv. se fotografi spesso persone: evita che un cielo chiaro faccia venire scuro il volto."
+      ],
+      dove: "MENU → Esposizione/Colore → Misurazione esp. → Visi mis. es. multi.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 5 (Misurazione esp.) → Voce 2 (Visi mis. es. multi.)",
+      trucco: "Funziona insieme al riconoscimento del soggetto in AF quando il modo di misurazione è Multipla.",
+      pagine: [238],
+      vedi: ["misurazione", "controluce", "ritratto"]
+    },
+    {
+      id: "punto-spot-af",
+      cat: "Luce ed esposizione",
+      titolo: "Misurare la luce proprio sul punto di fuoco (Pto di espo. spot)",
+      chiavi: ["pto di espo spot", "esposizione spot collegata al fuoco", "misura luce sul riquadro af", "spot al centro o punto fuoco", "collegamento punto fuoco esposimetro"],
+      breve: "Quando usi la misurazione Spot, decide se misurare la luce sempre al centro oppure esattamente dove hai spostato il riquadro AF.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Colleg. pto m. fco (segue il quadratino del fuoco) invece di Centro."
+      ],
+      dove: "MENU → Esposizione/Colore → Misurazione esp. → Pto di espo. spot",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 5 (Misurazione esp.) → Voce 3 (Pto di espo. spot)",
+      trucco: "Comodissimo se metti a fuoco un soggetto laterale su uno sfondo molto più chiaro o più scuro.",
+      pagine: [239],
+      vedi: ["misurazione", "fuoco-area"]
+    },
+    {
+      id: "compensazione-flash",
+      cat: "File, video e telefono",
+      titolo: "Regolare la potenza del flash (Compens.flash)",
+      chiavi: ["compens flash", "flash troppo forte", "abbassare potenza flash", "viso bruciato dal flash", "schiarire con flash"],
+      breve: "Aumenta o diminuisce la forza del lampo del flash senza cambiare l'esposizione dello sfondo.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli un valore negativo (es. −0.7 o −1.0) per un flash più delicato, oppure positivo (+0.7) per più luce."
+      ],
+      dove: "MENU → Esposizione/Colore → Flash → Compens.flash",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 6 (Flash) → Voce 2 (Compens.flash)",
+      trucco: "Per un leggero riempimento naturale nei ritratti di giorno, prova −1.0 EV sul flash.",
+      pagine: [374],
+      vedi: ["flash", "modo-flash"]
+    },
+    {
+      id: "occhi-rossi-flash",
+      cat: "File, video e telefono",
+      titolo: "Evitare gli occhi rossi con il flash (Rid.occ.rossi.)",
+      chiavi: ["rid occ rossi", "togliere occhi rossi flash", "pre lampo flash", "occhi rossi nelle foto", "riduzione occhi rossi"],
+      breve: "Fa emettere un piccolo pre-lampo prima dello scatto per stringere le pupille ed evitare gli occhi rossi al buio.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. quando usi il flash di sera in stanze buie."
+      ],
+      dove: "MENU → Esposizione/Colore → Flash → Rid.occ.rossi.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 6 (Flash) → Voce 5 (Rid.occ.rossi.)",
+      trucco: "Se vedi che le persone chiudono gli occhi per il pre-lampo, disattivalo e fai rimbalzare il flash sul soffitto.",
+      pagine: [377],
+      vedi: ["flash", "modo-flash"]
+    },
+    {
+      id: "blocco-awb-raffica",
+      cat: "Luce ed esposizione",
+      titolo: "Colori identici in tutta la raffica (Bloc. AWB ottur.)",
+      chiavi: ["bloc awb ottur", "colori diversi nella raffica", "bilanciamento bianco raffica", "mantenere colori uguali scatto continuo", "bloccare awb tra uno scatto e altro"],
+      breve: "Blocca il bilanciamento del bianco automatico mentre tieni premuto il pulsante di scatto, così le foto della raffica hanno tutte lo stesso colore.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Ott. prem. metà o Scatto cont. per bloccare i colori durante la raffica."
+      ],
+      dove: "MENU → Esposizione/Colore → Bilanc. bianco → Bloc. AWB ottur.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 7 (Bilanc. bianco) → Voce 3 (Bloc. AWB ottur.)",
+      trucco: "Utilissimo quando scatti a raffica sotto luci miste o in campo aperto e non vuoi foto una più gialla e una più blu.",
+      pagine: [255],
+      vedi: ["bianco", "raffica"]
+    },
+    {
+      id: "inseguimento-cambio-veloce",
+      cat: "Messa a fuoco",
+      titolo: "Non far saltare il fuoco se passa qualcosa davanti (Inseg. AF per cb. vel.)",
+      chiavi: ["inseg af per cb vel", "sensibilita inseguimento af", "passa qualcuno davanti e perde il fuoco", "reattivita autofocus movimento", "bloccato o reattivo af"],
+      breve: "Regola quanto velocemente l'autofocus in AF-C cambia bersaglio se un ostacolo passa tra te e il soggetto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli 1 (Bloccato) se segui un atleta o animale e non vuoi che salti su chi passa davanti; 5 (Reattivo) se cambi spesso soggetto."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → Inseg. AF per cb. vel.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 5 (Inseg. AF per cb. vel.)",
+      trucco: "Per calcio, basket o corse con altri giocatori in mezzo, prova 2 o 1 (Bloccato).",
+      pagine: [204],
+      vedi: ["inseguimento", "sport"]
+    },
+    {
+      id: "avanzamento-diaframma-af",
+      cat: "Messa a fuoco",
+      titolo: "Messa a fuoco più veloce o silenziosa con l'obiettivo (Avanz. diafr. in AF)",
+      chiavi: ["avanz diafr in af", "velocita diaframma autofocus", "priorita messa a fuoco diaframma", "rumore lamelle obiettivo af", "avanzamento diaframma af"],
+      breve: "Regola come l'obiettivo muove il diaframma durante l'autofocus: Standard, Prior. messa a fuoc. (più rapido) o Silenzioso.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Usa Prior. messa a fuoc. per sport/azione oppure Silenzioso se non vuoi sentire il ticchettio dell'obiettivo."
+      ],
+      dove: "MENU → Messa a fuoco → AF/MF → Avanz. diafr. in AF",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 1 (AF/MF) → Voce 7 (Avanz. diafr. in AF)",
+      trucco: "In luoghi silenziosi con obiettivi a diaframma chiuso, Silenzioso riduce anche i piccoli rumori meccanici.",
+      pagine: [216],
+      vedi: ["silenzioso", "fuoco-modo"]
+    },
+    {
+      id: "colore-riquadro-af",
+      cat: "Messa a fuoco",
+      titolo: "Cambiare il colore del quadratino di fuoco (Col. fotog. ms. fco)",
+      chiavi: ["col fotog ms fco", "colore riquadro messa a fuoco", "quadratino bianco o rosso af", "non vedo il punto di fuoco sullo schermo", "cambiare colore fotogramma af"],
+      breve: "Cambia il colore del riquadro dell'area di messa a fuoco tra Bianco e Rosso per vederlo meglio sulla scena.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Rosso se fotografi sulla neve, nuvole o vestiti bianchi dove il riquadro bianco si confonde."
+      ],
+      dove: "MENU → Messa a fuoco → Area mes. a fuo. → Col. fotog. ms. fco",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 4 (Col. fotog. ms. fco)",
+      trucco: "Piccolo trucco da neve e spiaggia: col riquadro Rosso trovi subito dove stai puntando.",
+      pagine: [198],
+      vedi: ["fuoco-area", "neve-spiaggia"]
+    },
+    {
+      id: "visualizza-area-afc",
+      cat: "Messa a fuoco",
+      titolo: "Mostrare i quadratini che seguono il soggetto in AF-C (Visual. area AF-C)",
+      chiavi: ["visual area af-c", "quadratini verdi mentre seguo", "vedere punti autofocus in movimento", "nascondere punti af-c", "visualizzazione area af continuo"],
+      breve: "Mostra sullo schermo i piccoli riquadri che indicano quali punti stanno mettendo a fuoco in AF continuo.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. per vedere dal vivo cosa sta agganciando l'autofocus."
+      ],
+      dove: "MENU → Messa a fuoco → Area mes. a fuo. → Visual. area AF-C",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 2 (Area mes. a fuo.) → Voce 9 (Visual. area AF-C)",
+      trucco: "Se ti distraggono troppo mentre inquadri, puoi spegnerli scegliendo Disattiv.",
+      pagine: [201],
+      vedi: ["fuoco-modo", "inseguimento"]
+    },
+    {
+      id: "riquadro-riconoscimento-soggetto",
+      cat: "Messa a fuoco",
+      titolo: "Mostrare il riquadro intorno a visi, occhi e animali (Vis. fot. ric. sogg.)",
+      chiavi: ["vis fot ric sogg", "riquadro intorno al viso", "cornice riconoscimento occhio", "non vedo rettangolo su occhio", "visualizza fotogramma riconoscimento"],
+      breve: "Attiva o nasconde la cornicetta che appare intorno al viso, all'occhio o all'animale riconosciuto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. per vedere sempre la conferma visiva che la A7 V ha agganciato il soggetto giusto."
+      ],
+      dove: "MENU → Messa a fuoco → Ricon. soggetto → Vis. fot. ric. sogg.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 3 (Ricon. soggetto) → Voce 5 (Vis. fot. ric. sogg.)",
+      trucco: "Tienila sempre su Attiv.: ti dà subito la certezza che il fuoco è sull'occhio e non sullo sfondo.",
+      pagine: [180],
+      vedi: ["occhio", "registra-visi"]
+    },
+    {
+      id: "priorita-visi-registrati",
+      cat: "Messa a fuoco",
+      titolo: "Attivare la precedenza ai visi salvati (Prior. viso regist.)",
+      chiavi: ["prior viso regist", "precedenza volti registrati", "mettere a fuoco prima persona salvata", "disattivare priorita viso", "priorita volto registrato"],
+      breve: "Decide se la fotocamera deve dare davvero precedenza ai volti che hai salvato in Registrazione visi rispetto agli altri.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. quando sei a una festa o recita e vuoi puntare subito su tuo figlio o sul festeggiato."
+      ],
+      dove: "MENU → Messa a fuoco → Ricon. soggetto → Prior. viso regist.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 3 (Ricon. soggetto) → Voce 7 (Prior. viso regist.)",
+      trucco: "Ricorda di spegnerla quando fotografi sconosciuti in giro, così riconosce tutti allo stesso modo.",
+      pagine: [185],
+      vedi: ["registra-visi", "occhio"]
+    },
+    {
+      id: "tempo-ingrandimento-fuoco",
+      cat: "Messa a fuoco",
+      titolo: "Quanto resta ingrandito il dettaglio in fuoco manuale (Tem. ing. ms. fco)",
+      chiavi: ["tem ing ms fco", "tempo ingrandimento messa a fuoco", "zoom fuoco manuale sparisce subito", "tenere ingrandito fuoco mf", "durata ingrandimento manuale"],
+      breve: "Imposta per quanti secondi l'immagine resta ingrandita sullo schermo mentre regoli il fuoco a mano (2 sec, 5 sec o Nessun limite).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Nessun limite se fai macro o stelle su treppiede e vuoi prenderti tutto il tempo per focheggiare."
+      ],
+      dove: "MENU → Messa a fuoco → Assis. mes. a fuo. → Tem. ing. ms. fco",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 4 (Assis. mes. a fuo.) → Voce 3 (Tem. ing. ms. fco)",
+      trucco: "Anche con Nessun limite, appena premi a metà per scattare lo schermo torna normale.",
+      pagine: [224],
+      vedi: ["ingrandimento-fuoco", "fuoco-manuale"]
+    },
+    {
+      id: "ingrandimento-iniziale-fuoco",
+      cat: "Messa a fuoco",
+      titolo: "Scegliere lo zoom iniziale per il fuoco manuale (Ing. mes. fuo. iniz.)",
+      chiavi: ["ing mes fuo iniz", "ingrandimento iniziale fuoco", "quanto zooma quando metto a fuoco", "zoom x1 o x4.7 mf", "fattore ingrandimento iniziale mf"],
+      breve: "Decide se quando attivi Ingrandim. mes. fuo. parte da x1.0 (normale, poi premi ancora per zoomare) o subito molto vicino (x4.7).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli x4.7 per controllare subito un occhio o una stella, oppure x1.0 per scegliere prima il punto col joystick."
+      ],
+      dove: "MENU → Messa a fuoco → Assis. mes. a fuo. → Ing. mes. fuo. iniz.",
+      doveNum: "Scheda 5 · Messa a fuoco (icona AF/MF) → Gruppo 4 (Assis. mes. a fuo.) → Voce 4 (Ing. mes. fuo. iniz.)",
+      trucco: "Con x4.7 risparmi una pressione di tasto quando sei già sicuro del punto al centro.",
+      pagine: [225],
+      vedi: ["ingrandimento-fuoco", "tempo-ingrandimento-fuoco"]
+    },
+    {
+      id: "nr-raw-composito",
+      cat: "Scatto",
+      titolo: "Ridurre il rumore al buio unendo più scatti RAW (Impostaz. ripr. NR)",
+      chiavi: ["impostaz ripr nr", "riduzione rumore multi scatto raw", "foto notturna pulita senza grana", "unire raw al pc meno rumore", "ripresa raw composita riduzione rumore"],
+      breve: "Scatta una raffica di 4, 8, 16 o 32 foto RAW da fondere poi al computer (Imaging Edge Desktop) per abbattere la grana al buio.",
+      passi: [
+        "Apri il percorso qui sotto e imposta Ripresa NR su Attiv.",
+        "Scegli quanti scatti fare (es. 4 o 8 scatti) e scatta su soggetto fermo (meglio su treppiede)."
+      ],
+      dove: "MENU → Ripresa → Ripr. RAW comp. → Impostaz. ripr. NR",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 6 (Ripr. RAW comp.) → Voce 1 (Impostaz. ripr. NR)",
+      trucco: "Come per l'HDR composito, i file RAW vanno poi uniti sul PC con Imaging Edge Desktop.",
+      pagine: [301],
+      vedi: ["hdr-raw-composito", "grana"]
+    },
+    {
+      id: "otturatore-lento-auto",
+      cat: "File, video e telefono",
+      titolo: "Otturatore lento automatico nei video al buio (Otturat. lento aut.)",
+      chiavi: ["otturat lento aut", "video al buio troppo scuri", "rallentare otturatore video buio", "luminosita video poca luce", "otturatore lento automatico filmati"],
+      breve: "Nei video e in S&Q in automatico, permette alla camera di rallentare il tempo al buio per rendere il filmato più luminoso.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Attiv.: video più luminosi al buio (ma chi si muove viene leggermente più mosso); Disattiv.: movimento più fluido ma immagine più scura."
+      ],
+      dove: "MENU → Esposizione/Colore → Esposizione → Otturat. lento aut.",
+      doveNum: "Scheda 4 · Esposizione/Colore (icona +/-) → Gruppo 3 (Esposizione) → Voce 2 (Otturat. lento aut., visibile in Filmato/S&Q)",
+      trucco: "Se filmi in casa la sera in automatico, Attiv. aiuta molto a non avere video neri.",
+      pagine: [242],
+      vedi: ["video", "buio-interni"]
+    },
+    {
+      id: "nome-file-foto",
+      cat: "File, video e telefono",
+      titolo: "Cambiare le prime 3 lettere dei nomi dei file (Imp. file/cartella)",
+      chiavi: ["imp file cartella", "cambiare nome file dsc", "rinominare file foto in camera", "prefisso file foto personali", "personalizzare nome file foto"],
+      breve: "Al posto del solito 'DSC', puoi mettere le tue iniziali (es. 'GAS') all'inizio del nome di tutte le foto che scatti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Vai su Impostaz. nome file e scrivi 3 lettere o numeri a tua scelta."
+      ],
+      dove: "MENU → Ripresa → File → Imp. file/cartella",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 3 (File) → Voce 1 (Imp. file/cartella)",
+      trucco: "Comodo se hai due fotocamere o vuoi riconoscere subito le tue foto sul computer.",
+      pagine: [523],
+      vedi: ["copyright-exif", "nuova-cartella"]
+    },
+    {
+      id: "nuova-cartella",
+      cat: "Primi passi",
+      titolo: "Creare una nuova cartella sulla scheda SD (Nuova cartella)",
+      chiavi: ["nuova cartella", "creare cartella sulla scheda", "separare foto per gita", "organizzare cartelle sd", "crea cartella nuova foto"],
+      breve: "Crea una cartella vuota sulla scheda di memoria così tutte le foto successive finiscono separate dalle precedenti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Conferma: da questo momento le nuove foto vengono salvate nella nuova cartella."
+      ],
+      dove: "MENU → Ripresa → File → Nuova cartella",
+      doveNum: "Scheda 3 · Ripresa (icona fotocamera) → Gruppo 3 (File) → Voce 3 (Nuova cartella)",
+      trucco: "Ottimo se fai due eventi diversi nello stesso giorno e vuoi ritrovarli già divisi sul computer.",
+      pagine: [525],
+      vedi: ["nome-file-foto", "schede"]
+    },
+    {
+      id: "rotazione-riproduzione",
+      cat: "Primi passi",
+      titolo: "Ruotare automaticamente le foto verticali sullo schermo (Rotazione schermo)",
+      chiavi: ["rotazione schermo", "foto verticali girate", "non ruota foto in verticale", "riproduzione verticale", "rotazione automatica riproduzione"],
+      breve: "Decide se mostrare già raddrizzate le foto scattate in verticale quando le rivedi sullo schermo della fotocamera.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Manuale (consigliato per iniziare): ruota solo su PC/TV o con Ruota; Automatico: le gira subito sul display."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Rotazione schermo",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.) → Voce 3 (Rotazione schermo)",
+      trucco: "Se lasci Manuale, le foto verticali riempiono tutto lo schermo orizzontale e le vedi più grandi girando la macchina.",
+      pagine: [475],
+      vedi: ["rivedere-cancellare", "visualizzazione-verticale"]
+    },
+    {
+      id: "vedere-punto-fuoco-riproduzione",
+      cat: "Primi passi",
+      titolo: "Vedere dov'era il punto di fuoco sulle foto già scattate (Vis. fot. mes. fuo.)",
+      chiavi: ["vis fot mes fuo", "vedere punto di fuoco in riproduzione", "dove ha messo a fuoco la foto", "controllare fuoco foto scattata", "mostrare riquadro fuoco in riproduzione"],
+      breve: "Quando rivedi una foto sullo schermo, mostra un quadratino verde o grigio esattamente nel punto dove la A7 V aveva messo a fuoco.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Vis. fot. mes. fuo.",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.) → Voce 4 (Vis. fot. mes. fuo.)",
+      trucco: "Utilissimo per capire subito se una foto è venuta sfocata perché avevi puntato sullo sfondo invece che sugli occhi.",
+      pagine: [489],
+      vedi: ["non-mette-a-fuoco", "rivedere-cancellare"]
+    },
+    {
+      id: "vedere-dati-scatto",
+      cat: "Primi passi",
+      titolo: "Vedere data, ora e impostazioni della foto in riproduzione (Vis. im. data/ora sp.)",
+      chiavi: ["vis im data ora sp", "vedere iso tempo diaframma foto scattata", "mostrare data e ora in riproduzione", "info scatto riproduzione", "vedere dati esposizione foto"],
+      breve: "Mostra o nasconde la data, l'ora e i dati di scatto mentre sfogli le foto; in riproduzione puoi anche premere DISP per vedere tutto.",
+      passi: [
+        "Apri il percorso qui sotto e scegli Attiv. o Disattiv.",
+        "Mentre guardi una foto, premi in alto sulla rotellina (DISP) per vedere istogramma, tempo, F e ISO usati."
+      ],
+      dove: "MENU → Riproduzione → Opzione ripr. → Vis. im. data/ora sp.",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 7 (Opzione ripr.) → Voce 6 (Vis. im. data/ora sp.)",
+      trucco: "Guardare tempo, F e ISO sulle foto venute bene o male è il modo più veloce per imparare.",
+      pagine: [491],
+      vedi: ["rivedere-cancellare", "istogramma"]
+    },
+    {
+      id: "conferma-cancellazione",
+      cat: "Primi passi",
+      titolo: "Mettere 'Elimina' o 'Annulla' per primo quando cancelli (Canc.conferma)",
+      chiavi: ["canc conferma", "cancellazione veloce o sicura", "conferma elimina foto", "non cancellare foto per sbaglio", "ordine elimina annulla"],
+      breve: "Sceglie se nella finestra del cestino è già evidenziato 'Annulla' (più sicuro) oppure 'Elimina' (più veloce).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Tieni su Annulla prima per sicurezza, oppure su Elimina prima se cancelli spesso al volo."
+      ],
+      dove: "MENU → Riproduzione → Elimina → Canc.conferma",
+      doveNum: "Scheda 6 · Riproduzione (icona Play) → Gruppo 4 (Elimina) → Voce 3 (Canc.conferma)",
+      trucco: "Se vuoi cancellare velocemente con due tocchi del cestino, esiste anche la voce Canc. prem. 2x nello stesso gruppo.",
+      pagine: [511],
+      vedi: ["rivedere-cancellare", "proteggi-foto"]
+    },
+    {
+      id: "luminosita-mirino",
+      cat: "Primi passi",
+      titolo: "Regolare la luminosità dentro il mirino (Luminosità mirino)",
+      chiavi: ["luminosita mirino", "mirino troppo buio o troppo luminoso", "regolare luce dentro oculare", "mirino elettronico scuro", "luminosita mirino evf"],
+      breve: "Regola quanto è luminoso lo schermo interno del mirino (Automatico oppure Manuale da −2 a +2).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Di solito Automatico si adatta bene tra sole e buio; se lo vuoi fisso scegli Manuale."
+      ],
+      dove: "MENU → Impostazione → Mirino/Monitor → Luminosità mirino",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 7 (Mirino/Monitor) → Voce 3 (Luminosità mirino)",
+      trucco: "Nello stesso gruppo c'è anche Temp. colore mirino se trovi il mirino troppo freddo o troppo caldo.",
+      pagine: [554],
+      vedi: ["mirino-monitor", "diottria"]
+    },
+    {
+      id: "fluidita-mirino",
+      cat: "Primi passi",
+      titolo: "Rendere più fluido il mirino per sport e uccelli (Mirino Fr. fotog.)",
+      chiavi: ["mirino fr fotog", "fluidita mirino 120fps", "mirino a scatti in movimento", "frequenza fotogrammi mirino", "mirino 120 fps fluido"],
+      breve: "Imposta il mirino su Standard (60 fps, risparmia batteria) oppure Alto (120 fps, immagine fluidissima mentre segui soggetti veloci).",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Scegli Alto (120fps) per sport e uccelli in volo, oppure Standard per risparmiare batteria nei viaggi."
+      ],
+      dove: "MENU → Impostazione → Mirino/Monitor → Mirino Fr. fotog.",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 7 (Mirino/Monitor) → Voce 6 (Mirino Fr. fotog.)",
+      trucco: "A 120 fps seguire un uccello o un'auto in corsa è molto più naturale e stanca meno l'occhio.",
+      pagine: [556],
+      vedi: ["sport", "animali"]
+    },
+    {
+      id: "visualizzazione-verticale",
+      cat: "Primi passi",
+      titolo: "Ruotare le scritte quando giri la fotocamera in verticale (Visualizzaz. verticale)",
+      chiavi: ["visualizzaz verticale", "scritte dritte in verticale", "numeri girati quando scatto in verticale", "orientamento info schermo", "ruotare info schermo verticale"],
+      breve: "Fa ruotare i numeri (tempo, F, ISO) sul monitor quando tieni la fotocamera in verticale per ritratti.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Imposta su Attiv. (oppure Disattiv. se preferisci che non ruotino)."
+      ],
+      dove: "MENU → Impostazione → Mirino/Monitor → Visualizzaz. verticale",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 7 (Mirino/Monitor) → Voce 8 (Visualizzaz. verticale)",
+      trucco: "Molto comodo quando scatti tanti ritratti in verticale guardando lo schermo.",
+      pagine: [460],
+      vedi: ["ritratto", "rotazione-riproduzione"]
+    },
+    {
+      id: "volume-bip",
+      cat: "Primi passi",
+      titolo: "Abbassare o alzare il volume del 'bip' (Vol. segnale audio)",
+      chiavi: ["vol segnale audio", "volume del bip", "abbassare suono messa a fuoco", "bip troppo forte", "regolare volume bip"],
+      breve: "Regola il volume del segnale acustico di messa a fuoco e autoscatto invece di spegnerlo del tutto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Regola il livello da 1 (molto basso) a 7."
+      ],
+      dove: "MENU → Impostazione → Opzione suono → Vol. segnale audio",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 10 (Opzione suono) → Voce 5 (Vol. segnale audio)",
+      trucco: "Mettere su 1 o 2 ti fa sentire la conferma dell'autoscatto senza dare fastidio a chi ti sta vicino.",
+      pagine: [578],
+      vedi: ["suoni-bip", "autoscatto"]
+    },
+    {
+      id: "numero-serie",
+      cat: "Primi passi",
+      titolo: "Leggere il numero di serie della fotocamera sullo schermo (Visualizza n. di serie)",
+      chiavi: ["visualizza n di serie", "numero di serie fotocamera", "seriale sony a7 v", "dove trovo il seriale nel menu", "trovare seriale sony a7 v"],
+      breve: "Mostra sullo schermo il numero di serie della tua A7 V senza dover togliere la piastra del treppiede sotto.",
+      passi: [
+        "Apri il percorso qui sotto.",
+        "Leggi il codice sullo schermo (utile per registrazione Sony o assicurazione)."
+      ],
+      dove: "MENU → Impostazione → Opzione imp. → Visualizza n. di serie",
+      doveNum: "Scheda 8 · Impostazione (icona valigetta) → Gruppo 13 (Opzione imp.) → Voce 6 (Visualizza n. di serie)",
+      trucco: "Fai una foto allo schermo col telefono appena la compri, così hai sempre il seriale salvato.",
+      pagine: [584],
+      vedi: ["versione-firmware"]
     }
   ];
 

@@ -12,7 +12,10 @@
     "impostazioni impostazione impostare imposto settaggi settaggio consigli consiglio ottenere scattare scatto scatti " +
     "foto fotografia fotografare fotocamera macchina sony a7 a7v v mettere metto metti funziona perche sola solo vedo attivo " +
     "scusa dimmi spiegami capire capisco sapere aiuto aiutami favore trovo trova regolo " +
-    "spiegazione semplice chiede bisogno esattamente rapida conviene configura italiano fammi dici tutto fara").split(" "));
+    "spiegazione semplice chiede bisogno esattamente rapida conviene configura italiano fammi dici tutto fara " +
+    "parole povere pratica voce riguarda significano significa opzioni senso regola passo istruzioni chiarisci " +
+    "cambia cambiare modifica modificare succede disattivo disattivare attivare evitare errori sistemare puoi riassunto " +
+    "ideale parametri cercare funzione sezione partendo zero significato guida facile poche spiegato dettagliata").split(" "));
 
   // parola scritta dall'utente -> parola usata nelle schede
   const SINONIMI = {
